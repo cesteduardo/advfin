@@ -57,7 +57,15 @@ export function ListaEspera() {
       });
       const j = await r.json().catch(() => ({}));
       // FormSubmit responde 200 com success "false" quando recusa o envio.
-      if (!r.ok || String(j.success) === "false") throw new Error(j.erro ?? "Não foi possível registrar agora. Tente em instantes.");
+      if (!r.ok || String(j.success) === "false") {
+        // Antes da ativação, o FormSubmit recusa o envio com um aviso em inglês ("needs Activation").
+        const aguardandoAtivacao = /activat/i.test(String(j.message ?? ""));
+        throw new Error(
+          aguardandoAtivacao
+            ? "A lista de espera está sendo ativada. Tente de novo em alguns minutos."
+            : (j.erro ?? "Não foi possível registrar agora. Tente em instantes."),
+        );
+      }
       setEstado("ok");
     } catch (err) {
       setMensagem((err as Error).message);

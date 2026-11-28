@@ -19,6 +19,19 @@ describe("leitura do Planalto", () => {
     expect(lista.some((a: any) => a.texto.includes("revogado"))).toBe(false);
   });
 
+  it("separa \"Art . 2º\" no meio da linha (LC 214), mas não a remissão \"art. 2º\"", () => {
+    const lista = artigos("Art. 1º Ficam instituídos o IBS e a CBS. Art . 2º O IBS e a CBS são informados pela neutralidade, nos termos do art. 3º. Art . 15. O valor tributável.");
+    expect(lista.map((a: any) => a.rotulo)).toEqual(["art. 1º", "art. 2º", "art. 15"]);
+    expect(lista[1].texto).toBe("O IBS e a CBS são informados pela neutralidade, nos termos do art. 3º.");
+  });
+
+  it("lê \"Art. 8º -A.\" como art. 8º-A, sem apagar o art. 8º", () => {
+    const lista = artigos("Art. 8º As alíquotas máximas são as seguintes.\nArt. 8º -A. A alíquota mínima é de 2%.\nArt. 9º - A base de cálculo é o preço.");
+    expect(lista.map((a: any) => a.rotulo)).toEqual(["art. 8º", "art. 8º-A", "art. 9º"]);
+    expect(lista[1].texto).toBe("A alíquota mínima é de 2%.");
+    expect(lista[2].texto).toBe("A base de cálculo é o preço.");
+  });
+
   it("decodifica windows-1252", () => {
     const bytes = new Uint8Array([0x3c, 0x6d, 0x65, 0x74, 0x61, 0x20, 0x63, 0x68, 0x61, 0x72, 0x73, 0x65, 0x74, 0x3d, 0x22, 0x77, 0x69, 0x6e, 0x64, 0x6f, 0x77, 0x73, 0x2d, 0x31, 0x32, 0x35, 0x32, 0x22, 0x3e, 0xe7, 0xe3, 0xba]);
     expect(decodificar(bytes)).toMatch(/çãº$/);

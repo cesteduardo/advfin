@@ -6,7 +6,7 @@ Cinco frentes antes de abrir o AdvFin ao público. O código das cinco está pro
 |---|---|---|---|
 | 1 | App no ar | Vercel em São Paulo, banco com isolamento por escritório | Criar as contas, colar o SQL, configurar as variáveis |
 | 2 | Base normativa real | `scripts/carregar-base.mjs` lê do Planalto a Reforma e a legislação federal (CF, CTN, PIS/Cofins, IPI, IRPJ/CSLL, regulamentos, LCs 87, 116 e 123); Receita e São Paulo por páginas salvas; tudo na fila do curador | Rodar os comandos do seu computador; o curador revisar |
-| 3 | Avaliação | 100 perguntas em `avaliacao/perguntas.json` e `npm run avaliar` | Rodar com a base real e a IA; o curador conferir os gabaritos |
+| 3 | Avaliação | 189 perguntas em `avaliacao/perguntas.json` e `npm run avaliar` | Rodar com a base real e a IA; o curador conferir os gabaritos |
 | 4 | Termos e privacidade | `/termos`, `/privacidade`, aceite com versão no cadastro, aviso da OAB em toda resposta | Advogado revisar; preencher CNPJ e encarregado |
 | 5 | Limites, erros, relatos | Cotas por pessoa e escritório, registro de erros, botão "Relatar citação errada", abas novas em `/admin` | Só configurar os limites, se quiser outros |
 
@@ -131,19 +131,25 @@ O mesmo `--pasta` serve para o Planalto, se ele recusar o download: salve a pág
 
 ## 3. Avaliação: precisão de citação ≥ 98%
 
-O banco tem **100 perguntas** em `avaliacao/perguntas.json`: 33 de transição, 19 de regimes diferenciados, 20 da LC 214, 9 de instituição e competência, 3 de vigência e 16 fora do escopo (o produto precisa se abster). O script roda cada uma pelo mesmo caminho do app e mede a precisão de citação.
+O banco (versão 2026-11-28) tem **189 perguntas** em `avaliacao/perguntas.json`: 33 de transição, 19 de regimes diferenciados, 28 da LC 214, 9 de instituição, 25 do CTN, 8 de PIS/Cofins, 9 de ICMS, 7 de ISS, 12 de processo e cobrança (PAF, LEF, mandado de segurança, transação), 9 de tributos federais, 6 da Constituição, 2 de apoio (CC e CPC), 5 de vigência e 17 sobre fontes que a base ainda não tem (o produto precisa se abster). Cada gabarito lista os pares norma + dispositivo aceitos, lidos no texto oficial carregado, com a data da pergunta. O script roda cada uma pelo mesmo caminho do app e mede a precisão de citação.
 
 ```bash
-npm run avaliar                                                     # base embutida, sem IA
-AVALIAR_BASE=banco DATABASE_URL="..." npm run avaliar               # base real, sem IA
-AVALIAR_BASE=banco AVALIAR_LLM=anthropic DATABASE_URL="..." LLM_CHAVE="..." npm run avaliar   # produto completo
+npm run avaliar                                                     # base ampliada (public/base, a da demonstração), sem IA
+AVALIAR_BASE=local npm run avaliar                                  # só a semente embutida
+AVALIAR_LLM=configurado LLM_PROVEDOR=anthropic LLM_CHAVE="..." npm run avaliar               # base ampliada com a IA
+AVALIAR_BASE=banco AVALIAR_LLM=anthropic DATABASE_URL="..." LLM_CHAVE="..." npm run avaliar   # produto completo no servidor
 ```
 
-O relatório sai em `avaliacao/resultados/`. A linha de base de hoje (`linha-de-base-2026-11-27-local-extrativo.md`, só com a semente de 9 artigos e sem IA) deu **50,9%**: a semente não cobre a LC 214, e o modo sem IA cita o que a busca acha. A meta de 98% vale para o produto completo, com a base oficial carregada e a IA ligada. Cada rodada completa com a IA custa poucos reais.
+Antes de pontuar, o script confere que todo gabarito aponta para um dispositivo que existe na base; se não existir, a rodada falha e aponta a pergunta.
 
-Duas tarefas do curador: conferir os gabaritos (marcar `gabarito_conferido: true`) e fixar os artigos das perguntas da LC 214, que hoje são julgadas por termo.
+O relatório sai em `avaliacao/resultados/`. Linhas de base versionadas:
 
----
+- `linha-de-base-2026-11-27-local-extrativo.md`: semente de 9 artigos, sem IA: **50,9%**.
+- `linha-de-base-2026-11-28-ampliada-extrativo.md`: base oficial (38 normas), sem IA: **17,9%** (84 de 469 citações), com cobertura de 41,3% e abstenção de 18,2%. Das 98 perguntas do escopo sem citação correta, em 63 a busca nem abriu a norma do gabarito (a escolha das partes favorece normas longas, como a LC 214 e o RIR, que contêm quase toda palavra); nas outras 35 abriu e o dispositivo certo perdeu no ranking. O modo sem IA ainda cita até três fontes por resposta, o que derruba a precisão.
+
+A meta de 98% vale para o produto completo, com a IA ligada. O próximo passo é a busca: escolher a norma pelo tema (ICMS → LC 87, ISS → LC 116, mandado de segurança → Lei 12.016) e pesar termos raros. Cada rodada completa com a IA custa poucos reais.
+
+Tarefa do curador: conferir cada gabarito e marcar `gabarito_conferido: true`. Hoje são 0 de 189.
 
 ## 4. Termos, privacidade e avisos
 

@@ -22,7 +22,11 @@ export interface PerguntaAvaliacao {
   pergunta: string;
   data: string;
   esperado: "responder" | "sem_base";
-  gabarito: { normas: string[]; rotulos: string[]; termos: string[] } | null;
+  /**
+   * dispositivos: cada par norma + rótulo é uma citação aceita (forma preferida, mais
+   * estrita). Sem ela, valem normas e rótulos independentes (bancos antigos).
+   */
+  gabarito: { normas: string[]; rotulos: string[]; termos: string[]; dispositivos?: { norma: string; rotulo: string }[] } | null;
   gabarito_conferido: boolean;
   conferir_numeracao: boolean;
   nota?: string;
@@ -61,6 +65,14 @@ export function motivoDoErro(p: PerguntaAvaliacao, c: CitacaoVerificada): string
   if (p.esperado === "sem_base" || !p.gabarito) return "pergunta fora do escopo recebeu citação";
   if (!vigenteEm(c, p.data)) return "dispositivo fora de vigência na data";
   const g = p.gabarito;
+  if (g.dispositivos?.length) {
+    const texto = normalizar(c.dispositivo.texto);
+    if (g.dispositivos.some((d) => d.norma === c.dispositivo.norma && rotuloConfere(c.dispositivo.rotulo, d.rotulo))) return null;
+    if (g.termos.some((t) => texto.includes(normalizar(t)))) return null;
+    return g.normas.includes(c.dispositivo.norma)
+      ? `dispositivo fora do gabarito (${g.dispositivos.filter((d) => d.norma === c.dispositivo.norma).map((d) => d.rotulo).join(" ou ")})`
+      : `norma fora do gabarito (${g.normas.join(" ou ")})`;
+  }
   if (g.normas.length && !g.normas.includes(c.dispositivo.norma)) return `norma fora do gabarito (${g.normas.join(" ou ")})`;
   const porRotulo = g.rotulos.some((r) => rotuloConfere(c.dispositivo.rotulo, r));
   const texto = normalizar(c.dispositivo.texto);

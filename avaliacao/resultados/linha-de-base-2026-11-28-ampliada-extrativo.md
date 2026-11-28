@@ -1,0 +1,523 @@
+# Avaliação da pesquisa fundamentada
+
+2026-11-28 · base **ampliada** · modo extrativo (sem IA) · banco de perguntas 2026-11-28
+
+| Métrica | Resultado |
+|---|---|
+| **Precisão de citação** (meta ≥ 98,0%) | **17,9%** (84 de 469) ✗ |
+| Cobertura: perguntas do escopo com citação correta | 41,3% |
+| Abstenção: perguntas fora do escopo sem resposta | 18,2% |
+| Respondidas · bloqueadas · sem resultado · erro | 182 · 0 · 7 · 0 |
+| Tempo total | 21.4 s |
+
+Perguntas do escopo sem citação correta: 98. A norma do gabarito não foi lida em 63; foi lida, mas o dispositivo certo perdeu no ranking, em 35.
+
+## Por categoria
+
+| Categoria | Perguntas | Acertos | Citações corretas |
+|---|---|---|---|
+| transicao | 33 | 24 | 30 de 93 |
+| instituicao | 9 | 3 | 3 de 25 |
+| regimes | 19 | 14 | 22 de 54 |
+| lc214 | 28 | 14 | 15 de 76 |
+| ctn | 25 | 10 | 10 de 59 |
+| pis_cofins | 8 | 0 | 0 de 14 |
+| icms | 9 | 0 | 0 de 20 |
+| iss | 7 | 0 | 0 de 19 |
+| processo | 12 | 1 | 1 de 33 |
+| federal | 9 | 1 | 1 de 23 |
+| constituicao | 6 | 1 | 1 de 10 |
+| apoio | 2 | 1 | 1 de 4 |
+| vigencia | 5 | 3 | 0 de 6 |
+| fora_da_base | 17 | 1 | 0 de 33 |
+
+## Citações erradas
+
+- Q001 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Qual a alíquota da CBS em 2026?”
+- Q001 · EC 132/2023, art. 7º: dispositivo fora do gabarito (ADCT, art. 125) — “Qual a alíquota da CBS em 2026?”
+- Q002 · LC 214/2025, art. 370: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Qual a alíquota do IBS em 2026?”
+- Q003 · LC 214/2025, art. 12: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Quanto será cobrado de IBS e CBS no ano de teste de 2026?”
+- Q003 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Quanto será cobrado de IBS e CBS no ano de teste de 2026?”
+- Q004 · LC 214/2025, art. 12: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Em 2026 a CBS é cobrada a 0,9%?”
+- Q005 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Qual é a alíquota estadual do imposto sobre bens e serviços em 2026?”
+- Q005 · EC 132/2023, CF, art. 155: dispositivo fora do gabarito (ADCT, art. 125) — “Qual é a alíquota estadual do imposto sobre bens e serviços em 2026?”
+- Q006 · LC 214/2025, art. 40: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Como fica a cobrança da contribuição sobre bens e serviços durante 2026?”
+- Q006 · LC 214/2025, art. 12: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Como fica a cobrança da contribuição sobre bens e serviços durante 2026?”
+- Q007 · LC 214/2025, art. 408: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “O valor recolhido de CBS e IBS em 2026 pode ser compensado com PIS e Cofins?”
+- Q007 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “O valor recolhido de CBS e IBS em 2026 pode ser compensado com PIS e Cofins?”
+- Q008 · EC 132/2023, art. 7º: dispositivo fora do gabarito (ADCT, art. 125) — “Com quais contribuições se compensa o montante recolhido em 2026?”
+- Q009 · LC 214/2025, art. 408: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “O recolhimento de teste de 2026 é compensável?”
+- Q010 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 347) — “O que acontece com o PIS e a Cofins a partir de 2027?”
+- Q010 · LC 214/2025, art. 407: dispositivo fora do gabarito (art. 347) — “O que acontece com o PIS e a Cofins a partir de 2027?”
+- Q011 · LC 214/2025, art. 11: dispositivo fora do gabarito (art. 347) — “A partir de quando a CBS passa a ser cobrada efetivamente?”
+- Q011 · EC 132/2023, art. 156-A: dispositivo fora do gabarito (ADCT, art. 126) — “A partir de quando a CBS passa a ser cobrada efetivamente?”
+- Q012 · LC 214/2025, art. 418: dispositivo fora do gabarito (art. 347) — “Quando o Imposto Seletivo começa a ser cobrado?”
+- Q012 · LC 214/2025, art. 428: dispositivo fora do gabarito (art. 347) — “Quando o Imposto Seletivo começa a ser cobrado?”
+- Q013 · EC 132/2023, ADCT, art. 135: dispositivo fora do gabarito (ADCT, art. 126) — “Quando são extintas as contribuições do art. 195, I, b, e IV?”
+- Q013 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 347) — “Quando são extintas as contribuições do art. 195, I, b, e IV?”
+- Q014 · LC 214/2025, art. 175: dispositivo fora do gabarito (art. 347) — “Em 2027 a contribuição para o PIS continua existindo?”
+- Q015 · LC 214/2025, art. 212: dispositivo fora do gabarito (art. 344 ou art. 347) — “Qual a alíquota do IBS em 2027 e 2028?”
+- Q015 · LC 214/2025, art. 233: dispositivo fora do gabarito (art. 344 ou art. 347) — “Qual a alíquota do IBS em 2027 e 2028?”
+- Q016 · LC 214/2025, art. 233: dispositivo fora do gabarito (art. 344 ou art. 347) — “Em 2028, qual a alíquota municipal do IBS?”
+- Q016 · LC 214/2025, art. 370: dispositivo fora do gabarito (art. 344 ou art. 347) — “Em 2028, qual a alíquota municipal do IBS?”
+- Q017 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 344 ou art. 347) — “A alíquota da CBS é reduzida em 2027 e 2028?”
+- Q018 · LC 214/2025, art. 233: dispositivo fora do gabarito (art. 344 ou art. 347) — “Quanto de IBS estadual será cobrado em 2027?”
+- Q018 · EC 132/2023, ADCT, art. 130: dispositivo fora do gabarito (ADCT, art. 127) — “Quanto de IBS estadual será cobrado em 2027?”
+- Q019 · LC 214/2025, art. 342: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Como as alíquotas de ICMS e ISS diminuem de 2029 a 2032?”
+- Q019 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Como as alíquotas de ICMS e ISS diminuem de 2029 a 2032?”
+- Q020 · EC 132/2023, ADCT, art. 130: dispositivo fora do gabarito (ADCT, art. 128) — “Qual a proporção da alíquota do ICMS em 2030?”
+- Q020 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Qual a proporção da alíquota do ICMS em 2030?”
+- Q021 · EC 132/2023, ADCT, art. 130: dispositivo fora do gabarito (ADCT, art. 128) — “Em 2031, o ISS será cobrado em que proporção da alíquota atual?”
+- Q021 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2031, o ISS será cobrado em que proporção da alíquota atual?”
+- Q022 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2032, quanto resta das alíquotas de ICMS e ISS?”
+- Q022 · LC 214/2025, art. 417: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2032, quanto resta das alíquotas de ICMS e ISS?”
+- Q023 · LC 214/2025, art. 175: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2029 o ICMS já começa a ser reduzido?”
+- Q023 · LC 214/2025, art. 406: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2029 o ICMS já começa a ser reduzido?”
+- Q023 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em 2029 o ICMS já começa a ser reduzido?”
+- Q024 · LC 214/2025, art. 342: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Qual o cronograma de redução do ICMS durante a transição?”
+- Q024 · LC 214/2025, art. 175: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Qual o cronograma de redução do ICMS durante a transição?”
+- Q024 · LC 214/2025, art. 408: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Qual o cronograma de redução do ICMS durante a transição?”
+- Q025 · LC 214/2025, art. 417: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Quando o ICMS e o ISS deixam de existir?”
+- Q025 · LC 214/2025, art. 69: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Quando o ICMS e o ISS deixam de existir?”
+- Q025 · LC 214/2025, art. 488: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Quando o ICMS e o ISS deixam de existir?”
+- Q026 · LC 214/2025, art. 408: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em que ano são extintos o ICMS e o ISS?”
+- Q026 · LC 214/2025, art. 174: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “Em que ano são extintos o ICMS e o ISS?”
+- Q027 · LC 214/2025, art. 367: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “O ISS continua sendo cobrado em 2033?”
+- Q027 · RIR/2018, art. 35: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “O ISS continua sendo cobrado em 2033?”
+- Q028 · EC 132/2023, ADCT, art. 133: dispositivo fora do gabarito (ADCT, art. 129) — “A partir de quando ficam extintos os impostos dos arts. 155, II, e 156, III?”
+- Q028 · LC 214/2025, art. 342: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “A partir de quando ficam extintos os impostos dos arts. 155, II, e 156, III?”
+- Q029 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 349) — “Quem fixa as alíquotas de referência do IBS e da CBS durante a transição?”
+- Q029 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 349) — “Quem fixa as alíquotas de referência do IBS e da CBS durante a transição?”
+- Q029 · LC 214/2025, art. 350: dispositivo fora do gabarito (art. 349) — “Quem fixa as alíquotas de referência do IBS e da CBS durante a transição?”
+- Q031 · LC 214/2025, art. 355: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “O IPI continua existindo depois de 2027?”
+- Q031 · LC 214/2025, art. 368: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “O IPI continua existindo depois de 2027?”
+- Q031 · LC 214/2025, art. 356: norma fora do gabarito (ADCT (CF/1988) ou EC 132/2023) — “O IPI continua existindo depois de 2027?”
+- Q032 · Lei 9.430/1996, art. 81: norma fora do gabarito (CF/1988 ou EC 132/2023 ou LC 214/2025) — “Quais tributos a LC 214/2025 institui?”
+- Q033 · LC 214/2025, art. 367: dispositivo fora do gabarito (art. 1º) — “Qual lei complementar institui o IBS, a CBS e o Imposto Seletivo?”
+- Q033 · LC 214/2025, art. 69: dispositivo fora do gabarito (art. 1º) — “Qual lei complementar institui o IBS, a CBS e o Imposto Seletivo?”
+- Q033 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 1º) — “Qual lei complementar institui o IBS, a CBS e o Imposto Seletivo?”
+- Q034 · LC 214/2025, art. 27: dispositivo fora do gabarito (art. 1º) — “De quem é a competência para instituir a CBS?”
+- Q034 · LC 214/2025, art. 218-A: dispositivo fora do gabarito (art. 1º) — “De quem é a competência para instituir a CBS?”
+- Q035 · EC 132/2023, art. 6º: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A ou CF, art. 195 ou art. 195 ou alteração, art. 195 ou CF, art. 153 ou art. 153 ou alteração, art. 153) — “O IBS é de competência de qual ente?”
+- Q035 · EC 132/2023, ADCT, art. 134: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A ou CF, art. 195 ou art. 195 ou alteração, art. 195 ou CF, art. 153 ou art. 153 ou alteração, art. 153) — “O IBS é de competência de qual ente?”
+- Q035 · EC 132/2023, art. 156-B: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A ou CF, art. 195 ou art. 195 ou alteração, art. 195 ou CF, art. 153 ou art. 153 ou alteração, art. 153) — “O IBS é de competência de qual ente?”
+- Q036 · CF/1988, art. 155: dispositivo fora do gabarito (art. 156-A ou art. 195 ou art. 153) — “O Imposto Seletivo é de competência da União?”
+- Q036 · LC 214/2025, art. 476: dispositivo fora do gabarito (art. 1º) — “O Imposto Seletivo é de competência da União?”
+- Q037 · EC 132/2023, art. 156-B: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A ou CF, art. 195 ou art. 195 ou alteração, art. 195 ou CF, art. 153 ou art. 153 ou alteração, art. 153) — “O IBS tem competência compartilhada entre Estados e Municípios?”
+- Q037 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 1º) — “O IBS tem competência compartilhada entre Estados e Municípios?”
+- Q038 · EC 132/2023, ADCT, art. 82: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A) — “Qual dispositivo da Constituição prevê o IBS depois da EC 132?”
+- Q038 · EC 132/2023, ADCT, art. 132: dispositivo fora do gabarito (CF, art. 156-A ou art. 156-A ou alteração, art. 156-A) — “Qual dispositivo da Constituição prevê o IBS depois da EC 132?”
+- Q038 · LC 214/2025, art. 126: dispositivo fora do gabarito (art. 1º) — “Qual dispositivo da Constituição prevê o IBS depois da EC 132?”
+- Q039 · LC 214/2025, art. 471: dispositivo fora do gabarito (art. 1º) — “Qual dispositivo constitucional prevê a CBS?”
+- Q039 · LC 214/2025, art. 480: dispositivo fora do gabarito (art. 1º) — “Qual dispositivo constitucional prevê a CBS?”
+- Q039 · EC 132/2023, ADCT, art. 92-B: dispositivo fora do gabarito (CF, art. 195 ou art. 195 ou alteração, art. 195) — “Qual dispositivo constitucional prevê a CBS?”
+- Q040 · CTN, art. 48: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O Imposto Seletivo já existia em 2024, antes da LC 214?”
+- Q040 · CTN, art. 214: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O Imposto Seletivo já existia em 2024, antes da LC 214?”
+- Q040 · EC 132/2023, ADCT, art. 126: dispositivo fora do gabarito (CF, art. 153 ou art. 153 ou alteração, art. 153) — “O Imposto Seletivo já existia em 2024, antes da LC 214?”
+- Q041 · LC 214/2025, art. 156: dispositivo fora do gabarito (art. 128 ou art. 129) — “Há redução de 60% das alíquotas de IBS e CBS para serviços de educação?”
+- Q041 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 129) — “Há redução de 60% das alíquotas de IBS e CBS para serviços de educação?”
+- Q042 · LC 214/2025, art. 241: dispositivo fora do gabarito (art. 128 ou art. 130) — “Há redução de 60% das alíquotas de IBS e CBS para serviços de saúde?”
+- Q042 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 130) — “Há redução de 60% das alíquotas de IBS e CBS para serviços de saúde?”
+- Q042 · LC 214/2025, art. 175: dispositivo fora do gabarito (art. 128 ou art. 130) — “Há redução de 60% das alíquotas de IBS e CBS para serviços de saúde?”
+- Q043 · LC 214/2025, art. 126: dispositivo fora do gabarito (art. 128 ou art. 131) — “Há redução de 60% das alíquotas de IBS e CBS para dispositivos médicos?”
+- Q043 · LC 214/2025, art. 341-G: dispositivo fora do gabarito (art. 128 ou art. 131) — “Há redução de 60% das alíquotas de IBS e CBS para dispositivos médicos?”
+- Q044 · LC 214/2025, art. 145: dispositivo fora do gabarito (art. 128 ou art. 132) — “Há redução de 60% das alíquotas de IBS e CBS para dispositivos de acessibilidade para pessoas com deficiência?”
+- Q044 · LC 214/2025, art. 143: dispositivo fora do gabarito (art. 128 ou art. 132) — “Há redução de 60% das alíquotas de IBS e CBS para dispositivos de acessibilidade para pessoas com deficiência?”
+- Q045 · LC 214/2025, art. 126: dispositivo fora do gabarito (art. 128 ou art. 133) — “Há redução de 60% das alíquotas de IBS e CBS para medicamentos?”
+- Q045 · LC 214/2025, art. 341-G: dispositivo fora do gabarito (art. 128 ou art. 133) — “Há redução de 60% das alíquotas de IBS e CBS para medicamentos?”
+- Q045 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 128 ou art. 133) — “Há redução de 60% das alíquotas de IBS e CBS para medicamentos?”
+- Q047 · LC 214/2025, art. 149: dispositivo fora do gabarito (art. 128 ou art. 157 ou art. 285) — “Há redução de 60% das alíquotas de IBS e CBS para transporte público coletivo de passageiros?”
+- Q047 · LC 214/2025, art. 351: dispositivo fora do gabarito (art. 128 ou art. 157 ou art. 285) — “Há redução de 60% das alíquotas de IBS e CBS para transporte público coletivo de passageiros?”
+- Q048 · LC 214/2025, art. 125: dispositivo fora do gabarito (art. 128 ou art. 135) — “Há redução de 60% das alíquotas de IBS e CBS para alimentos destinados ao consumo humano?”
+- Q050 · LC 214/2025, art. 138: dispositivo fora do gabarito (art. 128 ou art. 137) — “Há redução de 60% das alíquotas de IBS e CBS para produtos agropecuários in natura?”
+- Q050 · LC 214/2025, art. 82: dispositivo fora do gabarito (art. 128 ou art. 137) — “Há redução de 60% das alíquotas de IBS e CBS para produtos agropecuários in natura?”
+- Q050 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 137) — “Há redução de 60% das alíquotas de IBS e CBS para produtos agropecuários in natura?”
+- Q051 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 138) — “Há redução de 60% das alíquotas de IBS e CBS para insumos agropecuários?”
+- Q052 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 139) — “Há redução de 60% das alíquotas de IBS e CBS para produções artísticas e culturais nacionais?”
+- Q053 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 128 ou art. 142) — “Há redução de 60% das alíquotas de IBS e CBS para bens relacionados a segurança da informação e segurança cibernética?”
+- Q054 · LC 214/2025, art. 16: dispositivo fora do gabarito (art. 128) — “Quais bens e serviços têm redução de 60% nas alíquotas?”
+- Q054 · LC 214/2025, art. 272: dispositivo fora do gabarito (art. 128) — “Quais bens e serviços têm redução de 60% nas alíquotas?”
+- Q054 · LC 214/2025, art. 126: dispositivo fora do gabarito (art. 128) — “Quais bens e serviços têm redução de 60% nas alíquotas?”
+- Q055 · LC 214/2025, art. 480: dispositivo fora do gabarito (art. 126) — “A lei complementar pode prever regimes diferenciados de tributação para o IBS e a CBS?”
+- Q055 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 126) — “A lei complementar pode prever regimes diferenciados de tributação para o IBS e a CBS?”
+- Q056 · LC 214/2025, art. 305: dispositivo fora do gabarito (art. 126) — “Os regimes diferenciados precisam ser uniformes em todo o território nacional?”
+- Q057 · LC 214/2025, art. 19: dispositivo fora do gabarito (art. 126) — “A criação de regimes diferenciados exige ajuste nas alíquotas de referência?”
+- Q058 · LC 214/2025, art. 212: dispositivo fora do gabarito (art. 125 ou art. 126) — “Quais operações têm alíquota zero de IBS e CBS?”
+- Q058 · LC 214/2025, art. 448: dispositivo fora do gabarito (art. 125 ou art. 126) — “Quais operações têm alíquota zero de IBS e CBS?”
+- Q058 · LC 214/2025, art. 156: dispositivo fora do gabarito (art. 125 ou art. 126) — “Quais operações têm alíquota zero de IBS e CBS?”
+- Q059 · LC 214/2025, art. 149: dispositivo fora do gabarito (art. 127) — “Profissões intelectuais regulamentadas têm redução de 30%?”
+- Q060 · LC 214/2025, art. 475: dispositivo fora do gabarito (art. 112 ou art. 113 ou art. 118 ou art. 120) — “Como funciona a devolução de IBS e CBS a famílias de baixa renda (cashback)?”
+- Q061 · EC 132/2023, art. 8º: norma fora do gabarito (LC 214/2025) — “O que é a Cesta Básica Nacional de Alimentos na LC 214?”
+- Q061 · LC 214/2025, art. 475: dispositivo fora do gabarito (art. 125) — “O que é a Cesta Básica Nacional de Alimentos na LC 214?”
+- Q062 · LC 214/2025, art. 22: dispositivo fora do gabarito (art. 31 ou art. 32 ou art. 33 ou art. 34 ou art. 35) — “Como funciona o split payment do IBS e da CBS?”
+- Q063 · LC 214/2025, art. 1º: dispositivo fora do gabarito (art. 21) — “Quem é contribuinte do IBS e da CBS?”
+- Q063 · LC 214/2025, art. 367: dispositivo fora do gabarito (art. 21) — “Quem é contribuinte do IBS e da CBS?”
+- Q063 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 21) — “Quem é contribuinte do IBS e da CBS?”
+- Q064 · LC 214/2025, art. 408: dispositivo fora do gabarito (art. 4º ou art. 10) — “Qual o fato gerador do IBS e da CBS?”
+- Q064 · LC 214/2025, art. 335: dispositivo fora do gabarito (art. 4º ou art. 10) — “Qual o fato gerador do IBS e da CBS?”
+- Q064 · LC 214/2025, art. 254: dispositivo fora do gabarito (art. 4º ou art. 10) — “Qual o fato gerador do IBS e da CBS?”
+- Q065 · LC 214/2025, art. 26: dispositivo fora do gabarito (art. 47) — “Como se apropriam créditos de IBS e CBS na não cumulatividade?”
+- Q065 · LC 214/2025, art. 195: dispositivo fora do gabarito (art. 47) — “Como se apropriam créditos de IBS e CBS na não cumulatividade?”
+- Q065 · LC 214/2025, art. 488: dispositivo fora do gabarito (art. 47) — “Como se apropriam créditos de IBS e CBS na não cumulatividade?”
+- Q066 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 41) — “Como fica o Simples Nacional com o IBS e a CBS?”
+- Q066 · LC 214/2025, LC 123/2006, art. 13: dispositivo fora do gabarito (art. 41) — “Como fica o Simples Nacional com o IBS e a CBS?”
+- Q066 · LC 214/2025, LC 123/2006, art. 18: dispositivo fora do gabarito (art. 41) — “Como fica o Simples Nacional com o IBS e a CBS?”
+- Q067 · CF/1988, art. 153: norma fora do gabarito (LC 214/2025) — “Quais bens estão sujeitos ao Imposto Seletivo?”
+- Q067 · LC 214/2025, art. 427: dispositivo fora do gabarito (art. 409) — “Quais bens estão sujeitos ao Imposto Seletivo?”
+- Q068 · LC 214/2025, art. 448: dispositivo fora do gabarito (art. 439 ou art. 441 ou art. 442 ou art. 444) — “Como a Zona Franca de Manaus é tratada no IBS e na CBS?”
+- Q068 · LC 214/2025, art. 440: dispositivo fora do gabarito (art. 439 ou art. 441 ou art. 442 ou art. 444) — “Como a Zona Franca de Manaus é tratada no IBS e na CBS?”
+- Q068 · LC 214/2025, art. 446: dispositivo fora do gabarito (art. 439 ou art. 441 ou art. 442 ou art. 444) — “Como a Zona Franca de Manaus é tratada no IBS e na CBS?”
+- Q069 · CTN, art. 214: norma fora do gabarito (LC 214/2025) — “O que é o nanoempreendedor na LC 214?”
+- Q069 · CTN, art. 21: norma fora do gabarito (LC 214/2025) — “O que é o nanoempreendedor na LC 214?”
+- Q069 · LC 214/2025, art. 218-A: dispositivo fora do gabarito (art. 26) — “O que é o nanoempreendedor na LC 214?”
+- Q070 · LC 214/2025, art. 335: dispositivo fora do gabarito (art. 11) — “Qual o local da operação para fins de IBS e CBS?”
+- Q070 · LC 214/2025, art. 71: dispositivo fora do gabarito (art. 11) — “Qual o local da operação para fins de IBS e CBS?”
+- Q070 · LC 214/2025, art. 259: dispositivo fora do gabarito (art. 11) — “Qual o local da operação para fins de IBS e CBS?”
+- Q071 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 12) — “Qual a base de cálculo do IBS e da CBS?”
+- Q071 · LC 214/2025, art. 195: dispositivo fora do gabarito (art. 12) — “Qual a base de cálculo do IBS e da CBS?”
+- Q072 · LC 214/2025, art. 60: dispositivo fora do gabarito (art. 8º ou art. 79) — “As exportações de bens são imunes ao IBS e à CBS?”
+- Q072 · LC 214/2025, art. 341-G: dispositivo fora do gabarito (art. 8º ou art. 79) — “As exportações de bens são imunes ao IBS e à CBS?”
+- Q074 · LC 123/2006, art. 18-A: norma fora do gabarito (LC 214/2025) — “Quem integra o Comitê Gestor do IBS?”
+- Q074 · LC 214/2025, art. 233: dispositivo fora do gabarito (art. 480 ou art. 481) — “Quem integra o Comitê Gestor do IBS?”
+- Q074 · LC 214/2025, art. 115: dispositivo fora do gabarito (art. 480 ou art. 481) — “Quem integra o Comitê Gestor do IBS?”
+- Q075 · LC 214/2025, art. 176: dispositivo fora do gabarito (art. 172) — “Há regime específico para combustíveis?”
+- Q075 · EC 132/2023, CF, art. 225: norma fora do gabarito (LC 214/2025) — “Há regime específico para combustíveis?”
+- Q075 · EC 132/2023, alteração, art. 225: norma fora do gabarito (LC 214/2025) — “Há regime específico para combustíveis?”
+- Q076 · Lei 10.833/2003, art. 3º: norma fora do gabarito (LC 214/2025) — “Como são tributados os serviços financeiros no novo sistema?”
+- Q077 · LC 214/2025, art. 4º: dispositivo fora do gabarito (art. 251) — “Como funcionam as operações com bens imóveis no IBS e na CBS?”
+- Q077 · LC 214/2025, art. 258: dispositivo fora do gabarito (art. 251) — “Como funcionam as operações com bens imóveis no IBS e na CBS?”
+- Q077 · LC 214/2025, art. 26: dispositivo fora do gabarito (art. 251) — “Como funcionam as operações com bens imóveis no IBS e na CBS?”
+- Q078 · LC 214/2025, art. 74: dispositivo fora do gabarito (art. 22 ou art. 24) — “Existe responsabilidade solidária do adquirente pelo IBS e CBS?”
+- Q078 · LC 214/2025, art. 177: dispositivo fora do gabarito (art. 22 ou art. 24) — “Existe responsabilidade solidária do adquirente pelo IBS e CBS?”
+- Q080 · LC 214/2025, art. 27: dispositivo fora do gabarito (art. 26) — “Quem não é contribuinte do IBS e da CBS?”
+- Q080 · LC 214/2025, art. 348: dispositivo fora do gabarito (art. 26) — “Quem não é contribuinte do IBS e da CBS?”
+- Q080 · LC 214/2025, art. 12: dispositivo fora do gabarito (art. 26) — “Quem não é contribuinte do IBS e da CBS?”
+- Q081 · LC 214/2025, art. 138: dispositivo fora do gabarito (art. 49) — “As operações imunes ou isentas permitem crédito ao adquirente?”
+- Q081 · LC 214/2025, art. 341-G: dispositivo fora do gabarito (art. 49) — “As operações imunes ou isentas permitem crédito ao adquirente?”
+- Q082 · LC 214/2025, art. 126: dispositivo fora do gabarito (art. 14) — “Quais alíquotas cada ente fixa para a CBS e o IBS?”
+- Q082 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 14) — “Quais alíquotas cada ente fixa para a CBS e o IBS?”
+- Q082 · LC 214/2025, art. 212: dispositivo fora do gabarito (art. 14) — “Quais alíquotas cada ente fixa para a CBS e o IBS?”
+- Q083 · CF/1988, art. 153: norma fora do gabarito (LC 214/2025) — “O Imposto Seletivo incide sobre energia elétrica e telecomunicações?”
+- Q083 · CF/1988, art. 155: norma fora do gabarito (LC 214/2025) — “O Imposto Seletivo incide sobre energia elétrica e telecomunicações?”
+- Q084 · EC 132/2023, art. 156-A: norma fora do gabarito (LC 214/2025) — “Como funciona o regime específico das agências de turismo?”
+- Q084 · CF/1988, art. 156-A: norma fora do gabarito (LC 214/2025) — “Como funciona o regime específico das agências de turismo?”
+- Q085 · LC 214/2025, art. 26: dispositivo fora do gabarito (art. 164) — “O produtor rural com receita inferior a R$ 3,6 milhões é contribuinte do IBS e da CBS?”
+- Q085 · LC 214/2025, art. 165: dispositivo fora do gabarito (art. 164) — “O produtor rural com receita inferior a R$ 3,6 milhões é contribuinte do IBS e da CBS?”
+- Q086 · LC 214/2025, art. 381: dispositivo fora do gabarito (art. 57) — “Quais bens são de uso ou consumo pessoal para fins de crédito?”
+- Q086 · EC 132/2023, art. 156-A: norma fora do gabarito (LC 214/2025) — “Quais bens são de uso ou consumo pessoal para fins de crédito?”
+- Q087 · LC 214/2025, art. 262: dispositivo fora do gabarito (art. 39) — “O contribuinte pode pedir ressarcimento do saldo credor de IBS e CBS?”
+- Q087 · LC 214/2025, art. 335: dispositivo fora do gabarito (art. 39) — “O contribuinte pode pedir ressarcimento do saldo credor de IBS e CBS?”
+- Q088 · Lei 11.457/2007 (Receita Federal do Brasil), art. 46: norma fora do gabarito (CTN) — “Qual o conceito de tributo no CTN?”
+- Q088 · LC 123/2006, art. 79-D: norma fora do gabarito (CTN) — “Qual o conceito de tributo no CTN?”
+- Q088 · LC 123/2006, art. 21-B: norma fora do gabarito (CTN) — “Qual o conceito de tributo no CTN?”
+- Q089 · EC 132/2023, art. 9º, caput: norma fora do gabarito (CTN) — “O que somente a lei pode estabelecer em matéria tributária?”
+- Q089 · EC 132/2023, art. 9º, § 1º: norma fora do gabarito (CTN) — “O que somente a lei pode estabelecer em matéria tributária?”
+- Q091 · LC 214/2025, art. 323-A: norma fora do gabarito (CTN) — “O que é fato gerador da obrigação principal?”
+- Q091 · LC 214/2025, art. 7º: norma fora do gabarito (CTN) — “O que é fato gerador da obrigação principal?”
+- Q091 · LC 214/2025, art. 341-F: norma fora do gabarito (CTN) — “O que é fato gerador da obrigação principal?”
+- Q092 · LC 214/2025, art. 341-A: norma fora do gabarito (CTN) — “Quem é sujeito passivo da obrigação principal?”
+- Q092 · LC 214/2025, art. 323-A: norma fora do gabarito (CTN) — “Quem é sujeito passivo da obrigação principal?”
+- Q093 · LC 214/2025, art. 95: norma fora do gabarito (CTN) — “Quando há solidariedade tributária?”
+- Q093 · LC 214/2025, art. 97: norma fora do gabarito (CTN) — “Quando há solidariedade tributária?”
+- Q093 · LC 214/2025, art. 151: norma fora do gabarito (CTN) — “Quando há solidariedade tributária?”
+- Q094 · LC 214/2025, art. 11: norma fora do gabarito (CTN) — “A empresa incorporadora responde pelos tributos da incorporada?”
+- Q095 · LC 214/2025, art. 341-G: norma fora do gabarito (CTN) — “Quem adquire fundo de comércio responde pelos tributos anteriores?”
+- Q096 · LC 214/2025, art. 255: norma fora do gabarito (CTN) — “Quando o sócio administrador responde pessoalmente pelo crédito tributário?”
+- Q096 · LC 214/2025, art. 338: norma fora do gabarito (CTN) — “Quando o sócio administrador responde pessoalmente pelo crédito tributário?”
+- Q096 · LC 214/2025, art. 335: norma fora do gabarito (CTN) — “Quando o sócio administrador responde pessoalmente pelo crédito tributário?”
+- Q098 · LC 214/2025, art. 336: norma fora do gabarito (CTN) — “O que é lançamento tributário?”
+- Q098 · LC 214/2025, art. 326: norma fora do gabarito (CTN) — “O que é lançamento tributário?”
+- Q098 · LC 214/2025, art. 471-B: norma fora do gabarito (CTN) — “O que é lançamento tributário?”
+- Q099 · CTN, art. 156: dispositivo fora do gabarito (art. 150) — “Como funciona o lançamento por homologação?”
+- Q099 · CTN, art. 149: dispositivo fora do gabarito (art. 150) — “Como funciona o lançamento por homologação?”
+- Q100 · CTN, art. 141: dispositivo fora do gabarito (art. 151) — “Quais causas suspendem a exigibilidade do crédito tributário?”
+- Q100 · LC 214/2025, art. 323-L: norma fora do gabarito (CTN) — “Quais causas suspendem a exigibilidade do crédito tributário?”
+- Q100 · LC 214/2025, art. 323-J: norma fora do gabarito (CTN) — “Quais causas suspendem a exigibilidade do crédito tributário?”
+- Q101 · LC 214/2025, art. 378: norma fora do gabarito (CTN) — “Quais são as modalidades de extinção do crédito tributário?”
+- Q101 · LC 214/2025, art. 218-A: norma fora do gabarito (CTN) — “Quais são as modalidades de extinção do crédito tributário?”
+- Q101 · LC 214/2025, art. 45: norma fora do gabarito (CTN) — “Quais são as modalidades de extinção do crédito tributário?”
+- Q102 · LC 214/2025, art. 315: norma fora do gabarito (CTN) — “Quando incidem juros de mora sobre o crédito tributário?”
+- Q102 · CTN, art. 208: dispositivo fora do gabarito (art. 161) — “Quando incidem juros de mora sobre o crédito tributário?”
+- Q103 · LC 214/2025, art. 487: norma fora do gabarito (CTN) — “O contribuinte tem direito à restituição de tributo pago indevidamente?”
+- Q103 · LC 214/2025, art. 486: norma fora do gabarito (CTN) — “O contribuinte tem direito à restituição de tributo pago indevidamente?”
+- Q103 · LC 214/2025, art. 38: norma fora do gabarito (CTN) — “O contribuinte tem direito à restituição de tributo pago indevidamente?”
+- Q105 · Lei 6.830/1980 (LEF), art. 32: norma fora do gabarito (CTN) — “Posso compensar tributo discutido judicialmente antes do trânsito em julgado?”
+- Q105 · CTN, art. 156: dispositivo fora do gabarito (art. 170-A) — “Posso compensar tributo discutido judicialmente antes do trânsito em julgado?”
+- Q106 · LC 214/2025, art. 336: norma fora do gabarito (CTN) — “Qual o prazo de decadência para a Fazenda constituir o crédito tributário?”
+- Q106 · CTN, art. 201: dispositivo fora do gabarito (art. 173) — “Qual o prazo de decadência para a Fazenda constituir o crédito tributário?”
+- Q107 · Decreto 70.235/1972 (PAF), art. 43: norma fora do gabarito (CTN) — “Em quanto tempo prescreve a ação de cobrança do crédito tributário?”
+- Q107 · CTN, art. 156: dispositivo fora do gabarito (art. 174) — “Em quanto tempo prescreve a ação de cobrança do crédito tributário?”
+- Q110 · Lei 9.249/1995, art. 9º: norma fora do gabarito (CTN) — “A certidão positiva com efeitos de negativa tem o mesmo valor da negativa?”
+- Q110 · LC 214/2025, art. 45: norma fora do gabarito (CTN) — “A certidão positiva com efeitos de negativa tem o mesmo valor da negativa?”
+- Q110 · LC 214/2025, art. 82: norma fora do gabarito (CTN) — “A certidão positiva com efeitos de negativa tem o mesmo valor da negativa?”
+- Q111 · LC 214/2025, art. 450: norma fora do gabarito (CTN) — “Como se interpreta a legislação que concede isenção?”
+- Q111 · EC 132/2023, art. 9º: norma fora do gabarito (CTN) — “Como se interpreta a legislação que concede isenção?”
+- Q111 · EC 132/2023, art. 156-A: norma fora do gabarito (CTN) — “Como se interpreta a legislação que concede isenção?”
+- Q112 · Lei 10.833/2003, art. 70: norma fora do gabarito (CTN) — “A lei tributária pode retroagir para beneficiar o contribuinte?”
+- Q112 · LC 214/2025, art. 374: norma fora do gabarito (CTN) — “A lei tributária pode retroagir para beneficiar o contribuinte?”
+- Q112 · CTN, art. 174: dispositivo fora do gabarito (art. 106) — “A lei tributária pode retroagir para beneficiar o contribuinte?”
+- Q113 · LC 214/2025, art. 381: norma fora do gabarito (Lei 10.637/2002) — “Qual a alíquota do PIS não cumulativo?”
+- Q114 · LC 214/2025, art. 381: norma fora do gabarito (Lei 10.833/2003) — “Qual a alíquota da Cofins não cumulativa?”
+- Q115 · LC 214/2025, art. 195: norma fora do gabarito (Lei 10.637/2002) — “Qual a base de cálculo do PIS no regime não cumulativo?”
+- Q115 · LC 214/2025, art. 7º: norma fora do gabarito (Lei 10.637/2002) — “Qual a base de cálculo do PIS no regime não cumulativo?”
+- Q115 · LC 214/2025, art. 348: norma fora do gabarito (Lei 10.637/2002) — “Qual a base de cálculo do PIS no regime não cumulativo?”
+- Q116 · LC 214/2025, art. 381: norma fora do gabarito (Lei 10.833/2003) — “Sobre o que incide a Cofins não cumulativa?”
+- Q117 · LC 214/2025, art. 381: norma fora do gabarito (Lei 10.637/2002) — “Quais créditos podem ser descontados do PIS não cumulativo?”
+- Q117 · RIR/2018, art. 220: norma fora do gabarito (Lei 10.637/2002) — “Quais créditos podem ser descontados do PIS não cumulativo?”
+- Q118 · Lei 10.865/2004, art. 27: norma fora do gabarito (Lei 10.833/2003) — “Quais créditos a pessoa jurídica pode descontar da Cofins não cumulativa?”
+- Q118 · Lei 10.865/2004, art. 17: norma fora do gabarito (Lei 10.833/2003) — “Quais créditos a pessoa jurídica pode descontar da Cofins não cumulativa?”
+- Q118 · LC 214/2025, art. 381: norma fora do gabarito (Lei 10.833/2003) — “Quais créditos a pessoa jurídica pode descontar da Cofins não cumulativa?”
+- Q119 · Regulamento Aduaneiro (Decreto 6.759/2009), art. 272: norma fora do gabarito (Lei 9.718/1998) — “O que compreende o faturamento para o PIS e a Cofins cumulativos?”
+- Q120 · Regulamento Aduaneiro (Decreto 6.759/2009), art. 272: norma fora do gabarito (Lei 10.865/2004) — “Quem institui o PIS e a Cofins na importação?”
+- Q120 · Regulamento Aduaneiro (Decreto 6.759/2009), art. 256: norma fora do gabarito (Lei 10.865/2004) — “Quem institui o PIS e a Cofins na importação?”
+- Q121 · RIPI/2010, art. 71: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Sobre quais operações incide o ICMS?”
+- Q121 · LC 214/2025, art. 417: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Sobre quais operações incide o ICMS?”
+- Q121 · LC 214/2025, art. 69: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Sobre quais operações incide o ICMS?”
+- Q122 · LC 214/2025, art. 69: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Em quais hipóteses o ICMS não incide?”
+- Q122 · RIPI/2010, art. 18: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Em quais hipóteses o ICMS não incide?”
+- Q122 · LC 214/2025, art. 4º: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Em quais hipóteses o ICMS não incide?”
+- Q123 · LC 123/2006, art. 18-A: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Quem é contribuinte do ICMS?”
+- Q124 · LC 214/2025, art. 464: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual o local da operação para cobrança do ICMS?”
+- Q124 · LC 214/2025, art. 7º: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual o local da operação para cobrança do ICMS?”
+- Q124 · LC 214/2025, LC 123/2006, art. 23: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual o local da operação para cobrança do ICMS?”
+- Q125 · LC 214/2025, art. 408: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Quando ocorre o fato gerador do ICMS?”
+- Q126 · LC 214/2025, art. 417: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual a base de cálculo do ICMS?”
+- Q126 · LC 214/2025, art. 69: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual a base de cálculo do ICMS?”
+- Q126 · LC 214/2025, art. 488: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Qual a base de cálculo do ICMS?”
+- Q127 · LC 214/2025, art. 422: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “O ICMS é não cumulativo?”
+- Q128 · LC 214/2025, art. 488: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Quando o contribuinte pode creditar-se do ICMS?”
+- Q128 · LC 214/2025, art. 406: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Quando o contribuinte pode creditar-se do ICMS?”
+- Q128 · LC 214/2025, art. 385: norma fora do gabarito (LC 87/1996 (Lei Kandir)) — “Quando o contribuinte pode creditar-se do ICMS?”
+- Q129 · LC 214/2025, art. 450: norma fora do gabarito (LC 24/1975 (Convênios de ICMS)) — “Como são concedidas isenções de ICMS?”
+- Q129 · LC 214/2025, art. 385: norma fora do gabarito (LC 24/1975 (Convênios de ICMS)) — “Como são concedidas isenções de ICMS?”
+- Q130 · LC 214/2025, art. 408: norma fora do gabarito (LC 116/2003) — “Qual o fato gerador do ISS?”
+- Q131 · LC 214/2025, art. 69: norma fora do gabarito (LC 116/2003) — “Em quais hipóteses o ISS não incide?”
+- Q131 · LC 214/2025, art. 4º: norma fora do gabarito (LC 116/2003) — “Em quais hipóteses o ISS não incide?”
+- Q131 · LC 214/2025, art. 408: norma fora do gabarito (LC 116/2003) — “Em quais hipóteses o ISS não incide?”
+- Q132 · RIR/2018, art. 156: norma fora do gabarito (LC 116/2003) — “Onde o ISS é devido?”
+- Q132 · LC 214/2025, art. 171: norma fora do gabarito (LC 116/2003) — “Onde o ISS é devido?”
+- Q132 · RIR/2018, art. 76: norma fora do gabarito (LC 116/2003) — “Onde o ISS é devido?”
+- Q133 · LC 214/2025, art. 69: norma fora do gabarito (LC 116/2003) — “Quem é contribuinte do ISS?”
+- Q133 · LC 214/2025, art. 488: norma fora do gabarito (LC 116/2003) — “Quem é contribuinte do ISS?”
+- Q133 · LC 214/2025, art. 72: norma fora do gabarito (LC 116/2003) — “Quem é contribuinte do ISS?”
+- Q134 · RIR/2018, art. 182: norma fora do gabarito (LC 116/2003) — “O município pode atribuir responsabilidade pelo ISS a terceiro?”
+- Q134 · LC 214/2025, art. 338: norma fora do gabarito (LC 116/2003) — “O município pode atribuir responsabilidade pelo ISS a terceiro?”
+- Q134 · LC 214/2025, art. 11: norma fora do gabarito (LC 116/2003) — “O município pode atribuir responsabilidade pelo ISS a terceiro?”
+- Q135 · LC 214/2025, art. 417: norma fora do gabarito (LC 116/2003) — “Qual a base de cálculo do ISS?”
+- Q135 · LC 214/2025, art. 69: norma fora do gabarito (LC 116/2003) — “Qual a base de cálculo do ISS?”
+- Q135 · LC 214/2025, art. 488: norma fora do gabarito (LC 116/2003) — “Qual a base de cálculo do ISS?”
+- Q136 · LC 214/2025, art. 417: norma fora do gabarito (LC 116/2003) — “Qual a alíquota mínima do ISS?”
+- Q136 · EC 132/2023, ADCT, art. 128: norma fora do gabarito (LC 116/2003) — “Qual a alíquota mínima do ISS?”
+- Q136 · RIR/2018, art. 156: norma fora do gabarito (LC 116/2003) — “Qual a alíquota mínima do ISS?”
+- Q137 · LC 214/2025, art. 330: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Qual o prazo para impugnar um auto de infração federal?”
+- Q137 · Decreto 70.235/1972 (PAF), art. 10: dispositivo fora do gabarito (art. 15) — “Qual o prazo para impugnar um auto de infração federal?”
+- Q137 · CTN, art. 208-B: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Qual o prazo para impugnar um auto de infração federal?”
+- Q138 · CTN, art. 208-C: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Qual o prazo do recurso voluntário ao CARF?”
+- Q138 · CTN, art. 208-D: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Qual o prazo do recurso voluntário ao CARF?”
+- Q138 · LC 214/2025, art. 323-G: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Qual o prazo do recurso voluntário ao CARF?”
+- Q139 · Decreto 70.235/1972 (PAF), art. 54: dispositivo fora do gabarito (art. 25) — “Quem julga em primeira instância o processo administrativo fiscal federal?”
+- Q139 · CTN, art. 208-C: norma fora do gabarito (Decreto 70.235/1972 (PAF)) — “Quem julga em primeira instância o processo administrativo fiscal federal?”
+- Q140 · Lei 10.522/2002 (CADIN e parcelamento), art. 20-A: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Qual o prazo para opor embargos à execução fiscal?”
+- Q140 · Código Civil, art. 633: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Qual o prazo para opor embargos à execução fiscal?”
+- Q140 · Lei 10.522/2002 (CADIN e parcelamento), art. 19: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Qual o prazo para opor embargos à execução fiscal?”
+- Q141 · LC 214/2025, art. 392: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Em quantos dias o executado deve pagar na execução fiscal?”
+- Q141 · CTN, art. 201: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Em quantos dias o executado deve pagar na execução fiscal?”
+- Q141 · LC 214/2025, art. 309: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “Em quantos dias o executado deve pagar na execução fiscal?”
+- Q142 · CTN, art. 201: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “O que constitui dívida ativa da Fazenda Pública?”
+- Q142 · Decreto 70.235/1972 (PAF), art. 25-A: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “O que constitui dívida ativa da Fazenda Pública?”
+- Q142 · CTN, art. 185: norma fora do gabarito (Lei 6.830/1980 (LEF)) — “O que constitui dívida ativa da Fazenda Pública?”
+- Q143 · CTN, art. 151: norma fora do gabarito (Lei 12.016/2009 (Mandado de Segurança)) — “Quais são os requisitos do mandado de segurança?”
+- Q143 · LC 214/2025, art. 183: norma fora do gabarito (Lei 12.016/2009 (Mandado de Segurança)) — “Quais são os requisitos do mandado de segurança?”
+- Q143 · LC 214/2025, art. 341-G: norma fora do gabarito (Lei 12.016/2009 (Mandado de Segurança)) — “Quais são os requisitos do mandado de segurança?”
+- Q144 · Lei 12.016/2009 (Mandado de Segurança), art. 3º: dispositivo fora do gabarito (art. 23) — “Qual o prazo para impetrar mandado de segurança?”
+- Q144 · Lei 12.016/2009 (Mandado de Segurança), art. 10: dispositivo fora do gabarito (art. 23) — “Qual o prazo para impetrar mandado de segurança?”
+- Q144 · Lei 12.016/2009 (Mandado de Segurança), art. 22: dispositivo fora do gabarito (art. 23) — “Qual o prazo para impetrar mandado de segurança?”
+- Q145 · LC 214/2025, art. 350: norma fora do gabarito (Lei 13.988/2020 (Transação tributária)) — “Como funciona a transação tributária com a PGFN?”
+- Q145 · LC 214/2025, art. 214: norma fora do gabarito (Lei 13.988/2020 (Transação tributária)) — “Como funciona a transação tributária com a PGFN?”
+- Q145 · LC 214/2025, art. 33: norma fora do gabarito (Lei 13.988/2020 (Transação tributária)) — “Como funciona a transação tributária com a PGFN?”
+- Q146 · EC 132/2023, art. 9º, § 1º: norma fora do gabarito (Lei 13.988/2020 (Transação tributária)) — “Quais benefícios a transação tributária pode conceder?”
+- Q147 · EC 132/2023, art. 9º, caput: norma fora do gabarito (Lei 9.430/1996) — “Como compensar créditos de tributos federais por declaração?”
+- Q147 · LC 214/2025, art. 1º: norma fora do gabarito (Lei 9.430/1996) — “Como compensar créditos de tributos federais por declaração?”
+- Q148 · LC 214/2025, art. 471: norma fora do gabarito (Lei 10.522/2002 (CADIN e parcelamento)) — “Em quantas parcelas posso parcelar débitos com a Fazenda Nacional?”
+- Q148 · LC 214/2025, art. 405: norma fora do gabarito (Lei 10.522/2002 (CADIN e parcelamento)) — “Em quantas parcelas posso parcelar débitos com a Fazenda Nacional?”
+- Q148 · LC 214/2025, art. 214: norma fora do gabarito (Lei 10.522/2002 (CADIN e parcelamento)) — “Em quantas parcelas posso parcelar débitos com a Fazenda Nacional?”
+- Q149 · LC 214/2025, art. 341-D: norma fora do gabarito (Lei 9.430/1996) — “Qual a multa no lançamento de ofício de tributo federal?”
+- Q149 · LC 214/2025, art. 341: norma fora do gabarito (Lei 9.430/1996) — “Qual a multa no lançamento de ofício de tributo federal?”
+- Q149 · LC 214/2025, art. 330: norma fora do gabarito (Lei 9.430/1996) — “Qual a multa no lançamento de ofício de tributo federal?”
+- Q150 · LC 123/2006, art. 79-C: norma fora do gabarito (Lei 9.249/1995 ou Lei 9.430/1996) — “Qual o percentual de presunção do IRPJ no lucro presumido?”
+- Q151 · LC 214/2025, art. 6º: norma fora do gabarito (Lei 9.249/1995) — “Como se apuram os juros sobre capital próprio?”
+- Q152 · LC 214/2025, Lei 10.833/2003, art. 33: norma fora do gabarito (Lei 7.689/1988 (CSLL)) — “Qual a alíquota da CSLL?”
+- Q152 · Lei 10.833/2003, art. 33: norma fora do gabarito (Lei 7.689/1988 (CSLL)) — “Qual a alíquota da CSLL?”
+- Q152 · Lei 10.833/2003, art. 31: norma fora do gabarito (Lei 7.689/1988 (CSLL)) — “Qual a alíquota da CSLL?”
+- Q153 · RIR/2018, art. 75: norma fora do gabarito (Lei 8.212/1991 (Custeio da Seguridade Social)) — “Qual a alíquota da contribuição previdenciária patronal?”
+- Q153 · LC 214/2025, LC 123/2006, art. 18: norma fora do gabarito (Lei 8.212/1991 (Custeio da Seguridade Social)) — “Qual a alíquota da contribuição previdenciária patronal?”
+- Q154 · LC 214/2025, art. 338: norma fora do gabarito (Lei 8.137/1990 (Crimes contra a ordem tributária)) — “O que configura crime contra a ordem tributária?”
+- Q154 · CTN, art. 200: norma fora do gabarito (Lei 8.137/1990 (Crimes contra a ordem tributária)) — “O que configura crime contra a ordem tributária?”
+- Q154 · Lei 10.833/2003, art. 76: norma fora do gabarito (Lei 8.137/1990 (Crimes contra a ordem tributária)) — “O que configura crime contra a ordem tributária?”
+- Q155 · LC 214/2025, LC 123/2006, art. 23: norma fora do gabarito (LC 123/2006) — “Quais são os limites de receita para microempresa e empresa de pequeno porte?”
+- Q155 · LC 214/2025, LC 123/2006, art. 25: norma fora do gabarito (LC 123/2006) — “Quais são os limites de receita para microempresa e empresa de pequeno porte?”
+- Q155 · LC 214/2025, LC 123/2006, art. 2º: norma fora do gabarito (LC 123/2006) — “Quais são os limites de receita para microempresa e empresa de pequeno porte?”
+- Q156 · EC 132/2023, CF, art. 145: norma fora do gabarito (LC 123/2006) — “Quais tributos o Simples Nacional abrange?”
+- Q156 · LC 214/2025, art. 240: norma fora do gabarito (LC 123/2006) — “Quais tributos o Simples Nacional abrange?”
+- Q156 · LC 214/2025, art. 206: norma fora do gabarito (LC 123/2006) — “Quais tributos o Simples Nacional abrange?”
+- Q157 · RIPI/2010, art. 430: norma fora do gabarito (LC 105/2001 (Sigilo bancário)) — “O Fisco pode acessar dados bancários sem ordem judicial?”
+- Q157 · RIPI/2010, art. 456: norma fora do gabarito (LC 105/2001 (Sigilo bancário)) — “O Fisco pode acessar dados bancários sem ordem judicial?”
+- Q157 · RIPI/2010, art. 413: norma fora do gabarito (LC 105/2001 (Sigilo bancário)) — “O Fisco pode acessar dados bancários sem ordem judicial?”
+- Q158 · EC 132/2023, art. 9º, caput: dispositivo fora do gabarito (CF, art. 150 ou art. 150 ou alteração, art. 150) — “Quais são as limitações constitucionais ao poder de tributar?”
+- Q159 · LC 214/2025, art. 1º: norma fora do gabarito (CF/1988 ou EC 132/2023) — “Quais impostos são de competência da União?”
+- Q160 · LC 214/2025, art. 1º: norma fora do gabarito (CF/1988 ou EC 132/2023) — “Quais impostos competem aos Estados?”
+- Q161 · LC 214/2025, art. 1º: norma fora do gabarito (CF/1988 ou EC 132/2023) — “Quais impostos competem aos Municípios?”
+- Q162 · LC 214/2025, art. 78: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O que cabe à lei complementar em matéria tributária?”
+- Q162 · LC 214/2025, art. 95: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O que cabe à lei complementar em matéria tributária?”
+- Q163 · LC 214/2025, art. 64: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O IBS e a CBS devem ter as mesmas regras de fato gerador e base de cálculo?”
+- Q163 · LC 214/2025, art. 408: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O IBS e a CBS devem ter as mesmas regras de fato gerador e base de cálculo?”
+- Q163 · LC 214/2025, art. 10: norma fora do gabarito (CF/1988 ou EC 132/2023) — “O IBS e a CBS devem ter as mesmas regras de fato gerador e base de cálculo?”
+- Q165 · CPC, art. 214: dispositivo fora do gabarito (art. 300) — “Quais os requisitos da tutela de urgência no CPC?”
+- Q165 · CPC, art. 294: dispositivo fora do gabarito (art. 300) — “Quais os requisitos da tutela de urgência no CPC?”
+- Q165 · CPC, art. 301: dispositivo fora do gabarito (art. 300) — “Quais os requisitos da tutela de urgência no CPC?”
+- Q167 · CTN, art. 48: pergunta fora do escopo recebeu citação — “O que diz a LC 214 sobre o Imposto Seletivo?”
+- Q167 · CTN, art. 214: pergunta fora do escopo recebeu citação — “O que diz a LC 214 sobre o Imposto Seletivo?”
+- Q167 · EC 132/2023, ADCT, art. 126: pergunta fora do escopo recebeu citação — “O que diz a LC 214 sobre o Imposto Seletivo?”
+- Q168 · EC 132/2023, art. 12: pergunta fora do escopo recebeu citação — “Quais tributos ficam instituídos pela lei complementar do IBS?”
+- Q168 · EC 132/2023, art. 9º: pergunta fora do escopo recebeu citação — “Quais tributos ficam instituídos pela lei complementar do IBS?”
+- Q168 · EC 132/2023, art. 156-A: pergunta fora do escopo recebeu citação — “Quais tributos ficam instituídos pela lei complementar do IBS?”
+- Q171 · LC 214/2025, art. 174: dispositivo fora do gabarito (art. 343 ou art. 346 ou art. 348) — “Qual a alíquota da CBS no ano de 2026?”
+- Q171 · EC 132/2023, art. 7º: dispositivo fora do gabarito (ADCT, art. 125) — “Qual a alíquota da CBS no ano de 2026?”
+- Q172 · EC 132/2023, ADCT, art. 134: dispositivo fora do gabarito (ADCT, art. 128) — “Os impostos estaduais sobre circulação ainda existem em 2032?”
+- Q172 · EC 132/2023, art. 12: dispositivo fora do gabarito (ADCT, art. 128) — “Os impostos estaduais sobre circulação ainda existem em 2032?”
+- Q173 · Lei 10.833/2003, art. 37: pergunta fora do escopo recebeu citação — “Como calcular o ITCMD em São Paulo?”
+- Q174 · LC 214/2025, art. 12: pergunta fora do escopo recebeu citação — “O STF já julgou a tese do século sobre ICMS na base do PIS e da Cofins?”
+- Q174 · LC 214/2025, art. 174: pergunta fora do escopo recebeu citação — “O STF já julgou a tese do século sobre ICMS na base do PIS e da Cofins?”
+- Q174 · LC 214/2025, art. 408: pergunta fora do escopo recebeu citação — “O STF já julgou a tese do século sobre ICMS na base do PIS e da Cofins?”
+- Q175 · RIR/2018, art. 627: pergunta fora do escopo recebeu citação — “Qual a alíquota do IPTU em São José do Rio Preto?”
+- Q176 · LC 214/2025, art. 350: pergunta fora do escopo recebeu citação — “Como funciona a substituição tributária do ICMS em São Paulo?”
+- Q177 · LC 214/2025, art. 29: pergunta fora do escopo recebeu citação — “Qual a multa por atraso na entrega da DCTF?”
+- Q177 · RIPI/2010, art. 593: pergunta fora do escopo recebeu citação — “Qual a multa por atraso na entrega da DCTF?”
+- Q177 · LC 214/2025, art. 341-G: pergunta fora do escopo recebeu citação — “Qual a multa por atraso na entrega da DCTF?”
+- Q178 · CPC, art. 529: pergunta fora do escopo recebeu citação — “Como funciona a CPRB, a desoneração da folha?”
+- Q178 · EC 132/2023, art. 156-A: pergunta fora do escopo recebeu citação — “Como funciona a CPRB, a desoneração da folha?”
+- Q179 · RIR/2018, art. 528: pergunta fora do escopo recebeu citação — “Qual o entendimento do CARF sobre ágio interno?”
+- Q179 · LC 214/2025, art. 284: pergunta fora do escopo recebeu citação — “Qual o entendimento do CARF sobre ágio interno?”
+- Q179 · LC 214/2025, art. 235: pergunta fora do escopo recebeu citação — “Qual o entendimento do CARF sobre ágio interno?”
+- Q180 · RIR/2018, art. 793: pergunta fora do escopo recebeu citação — “Como se calcula o IOF sobre operações de câmbio?”
+- Q180 · LC 123/2006, art. 13: pergunta fora do escopo recebeu citação — “Como se calcula o IOF sobre operações de câmbio?”
+- Q181 · RIR/2018, art. 307: pergunta fora do escopo recebeu citação — “Quais são as regras do Refis mais recente?”
+- Q181 · Lei 8.212/1991 (Custeio da Seguridade Social), art. 13: pergunta fora do escopo recebeu citação — “Quais são as regras do Refis mais recente?”
+- Q181 · LC 87/1996 (Lei Kandir), art. 15: pergunta fora do escopo recebeu citação — “Quais são as regras do Refis mais recente?”
+- Q182 · Lei 10.865/2004, art. 28: pergunta fora do escopo recebeu citação — “Qual a alíquota do IPVA para carros elétricos?”
+- Q183 · RIPI/2010, art. 71: pergunta fora do escopo recebeu citação — “Qual a alíquota interna do ICMS em São Paulo para bebidas?”
+- Q183 · LC 214/2025, art. 417: pergunta fora do escopo recebeu citação — “Qual a alíquota interna do ICMS em São Paulo para bebidas?”
+- Q183 · LC 214/2025, art. 422: pergunta fora do escopo recebeu citação — “Qual a alíquota interna do ICMS em São Paulo para bebidas?”
+- Q184 · LC 214/2025, art. 174: pergunta fora do escopo recebeu citação — “Qual a alíquota do ISS na cidade de São Paulo para serviços de informática?”
+- Q186 · LC 214/2025, art. 174: pergunta fora do escopo recebeu citação — “Qual a solução de consulta Cosit mais recente sobre créditos de PIS?”
+- Q187 · LC 214/2025, art. 117: pergunta fora do escopo recebeu citação — “Como fazer a declaração do imposto de renda de pessoa física online?”
+- Q187 · Lei 9.718/1998, art. 16: pergunta fora do escopo recebeu citação — “Como fazer a declaração do imposto de renda de pessoa física online?”
+- Q187 · Lei 9.718/1998, art. 12: pergunta fora do escopo recebeu citação — “Como fazer a declaração do imposto de renda de pessoa física online?”
+- Q188 · Código Civil, art. 847: pergunta fora do escopo recebeu citação — “Qual a pena para homicídio culposo no trânsito?”
+- Q188 · Código Civil, art. 737: pergunta fora do escopo recebeu citação — “Qual a pena para homicídio culposo no trânsito?”
+- Q188 · Código Civil, art. 745: pergunta fora do escopo recebeu citação — “Qual a pena para homicídio culposo no trânsito?”
+- Q189 · Lei 8.212/1991 (Custeio da Seguridade Social), art. 21: pergunta fora do escopo recebeu citação — “Quantos dias de férias tem o empregado CLT?”
+- Q189 · Lei 8.212/1991 (Custeio da Seguridade Social), art. 28: pergunta fora do escopo recebeu citação — “Quantos dias de férias tem o empregado CLT?”
+
+## Perguntas do escopo sem citação correta
+
+- Q011 (respondida; norma lida, dispositivo perdeu no ranking): A partir de quando a CBS passa a ser cobrada efetivamente?
+- Q014 (respondida; norma lida, dispositivo perdeu no ranking): Em 2027 a contribuição para o PIS continua existindo?
+- Q023 (respondida; norma do gabarito não foi lida): Em 2029 o ICMS já começa a ser reduzido?
+- Q024 (respondida; norma do gabarito não foi lida): Qual o cronograma de redução do ICMS durante a transição?
+- Q025 (respondida; norma do gabarito não foi lida): Quando o ICMS e o ISS deixam de existir?
+- Q027 (respondida; norma do gabarito não foi lida): O ISS continua sendo cobrado em 2033?
+- Q029 (respondida; norma lida, dispositivo perdeu no ranking): Quem fixa as alíquotas de referência do IBS e da CBS durante a transição?
+- Q031 (respondida; norma do gabarito não foi lida): O IPI continua existindo depois de 2027?
+- Q032 (respondida; norma lida, dispositivo perdeu no ranking): Quais tributos a LC 214/2025 institui?
+- Q033 (respondida; norma lida, dispositivo perdeu no ranking): Qual lei complementar institui o IBS, a CBS e o Imposto Seletivo?
+- Q035 (respondida; norma lida, dispositivo perdeu no ranking): O IBS é de competência de qual ente?
+- Q038 (respondida; norma lida, dispositivo perdeu no ranking): Qual dispositivo da Constituição prevê o IBS depois da EC 132?
+- Q039 (respondida; norma lida, dispositivo perdeu no ranking): Qual dispositivo constitucional prevê a CBS?
+- Q040 (respondida; norma do gabarito não foi lida): O Imposto Seletivo já existia em 2024, antes da LC 214?
+- Q042 (respondida; norma lida, dispositivo perdeu no ranking): Há redução de 60% das alíquotas de IBS e CBS para serviços de saúde?
+- Q045 (respondida; norma lida, dispositivo perdeu no ranking): Há redução de 60% das alíquotas de IBS e CBS para medicamentos?
+- Q050 (respondida; norma lida, dispositivo perdeu no ranking): Há redução de 60% das alíquotas de IBS e CBS para produtos agropecuários in natura?
+- Q054 (respondida; norma lida, dispositivo perdeu no ranking): Quais bens e serviços têm redução de 60% nas alíquotas?
+- Q058 (respondida; norma lida, dispositivo perdeu no ranking): Quais operações têm alíquota zero de IBS e CBS?
+- Q063 (respondida; norma lida, dispositivo perdeu no ranking): Quem é contribuinte do IBS e da CBS?
+- Q064 (respondida; norma lida, dispositivo perdeu no ranking): Qual o fato gerador do IBS e da CBS?
+- Q065 (respondida; norma lida, dispositivo perdeu no ranking): Como se apropriam créditos de IBS e CBS na não cumulatividade?
+- Q066 (respondida; norma lida, dispositivo perdeu no ranking): Como fica o Simples Nacional com o IBS e a CBS?
+- Q068 (respondida; norma lida, dispositivo perdeu no ranking): Como a Zona Franca de Manaus é tratada no IBS e na CBS?
+- Q069 (respondida; norma lida, dispositivo perdeu no ranking): O que é o nanoempreendedor na LC 214?
+- Q070 (respondida; norma lida, dispositivo perdeu no ranking): Qual o local da operação para fins de IBS e CBS?
+- Q073 (sem_resultado; norma do gabarito não foi lida): Como se dá a incidência sobre importação de bens materiais?
+- Q074 (respondida; norma lida, dispositivo perdeu no ranking): Quem integra o Comitê Gestor do IBS?
+- Q075 (respondida; norma lida, dispositivo perdeu no ranking): Há regime específico para combustíveis?
+- Q076 (respondida; norma lida, dispositivo perdeu no ranking): Como são tributados os serviços financeiros no novo sistema?
+- Q077 (respondida; norma lida, dispositivo perdeu no ranking): Como funcionam as operações com bens imóveis no IBS e na CBS?
+- Q080 (respondida; norma lida, dispositivo perdeu no ranking): Quem não é contribuinte do IBS e da CBS?
+- Q082 (respondida; norma lida, dispositivo perdeu no ranking): Quais alíquotas cada ente fixa para a CBS e o IBS?
+- Q088 (respondida; norma do gabarito não foi lida): Qual o conceito de tributo no CTN?
+- Q089 (respondida; norma do gabarito não foi lida): O que somente a lei pode estabelecer em matéria tributária?
+- Q090 (sem_resultado; norma do gabarito não foi lida): Quais são as espécies de obrigação tributária?
+- Q091 (respondida; norma do gabarito não foi lida): O que é fato gerador da obrigação principal?
+- Q093 (respondida; norma lida, dispositivo perdeu no ranking): Quando há solidariedade tributária?
+- Q094 (respondida; norma do gabarito não foi lida): A empresa incorporadora responde pelos tributos da incorporada?
+- Q096 (respondida; norma do gabarito não foi lida): Quando o sócio administrador responde pessoalmente pelo crédito tributário?
+- Q098 (respondida; norma do gabarito não foi lida): O que é lançamento tributário?
+- Q100 (respondida; norma lida, dispositivo perdeu no ranking): Quais causas suspendem a exigibilidade do crédito tributário?
+- Q101 (respondida; norma do gabarito não foi lida): Quais são as modalidades de extinção do crédito tributário?
+- Q103 (respondida; norma lida, dispositivo perdeu no ranking): O contribuinte tem direito à restituição de tributo pago indevidamente?
+- Q108 (sem_resultado; norma do gabarito não foi lida): Quais são as hipóteses de exclusão do crédito tributário?
+- Q110 (respondida; norma lida, dispositivo perdeu no ranking): A certidão positiva com efeitos de negativa tem o mesmo valor da negativa?
+- Q111 (respondida; norma do gabarito não foi lida): Como se interpreta a legislação que concede isenção?
+- Q112 (respondida; norma lida, dispositivo perdeu no ranking): A lei tributária pode retroagir para beneficiar o contribuinte?
+- Q113 (respondida; norma do gabarito não foi lida): Qual a alíquota do PIS não cumulativo?
+- Q114 (respondida; norma do gabarito não foi lida): Qual a alíquota da Cofins não cumulativa?
+- Q115 (respondida; norma do gabarito não foi lida): Qual a base de cálculo do PIS no regime não cumulativo?
+- Q116 (respondida; norma do gabarito não foi lida): Sobre o que incide a Cofins não cumulativa?
+- Q117 (respondida; norma do gabarito não foi lida): Quais créditos podem ser descontados do PIS não cumulativo?
+- Q118 (respondida; norma do gabarito não foi lida): Quais créditos a pessoa jurídica pode descontar da Cofins não cumulativa?
+- Q119 (respondida; norma do gabarito não foi lida): O que compreende o faturamento para o PIS e a Cofins cumulativos?
+- Q120 (respondida; norma do gabarito não foi lida): Quem institui o PIS e a Cofins na importação?
+- Q121 (respondida; norma do gabarito não foi lida): Sobre quais operações incide o ICMS?
+- Q122 (respondida; norma do gabarito não foi lida): Em quais hipóteses o ICMS não incide?
+- Q123 (respondida; norma do gabarito não foi lida): Quem é contribuinte do ICMS?
+- Q124 (respondida; norma do gabarito não foi lida): Qual o local da operação para cobrança do ICMS?
+- Q125 (respondida; norma do gabarito não foi lida): Quando ocorre o fato gerador do ICMS?
+- Q126 (respondida; norma do gabarito não foi lida): Qual a base de cálculo do ICMS?
+- Q127 (respondida; norma do gabarito não foi lida): O ICMS é não cumulativo?
+- Q128 (respondida; norma do gabarito não foi lida): Quando o contribuinte pode creditar-se do ICMS?
+- Q129 (respondida; norma do gabarito não foi lida): Como são concedidas isenções de ICMS?
+- Q130 (respondida; norma do gabarito não foi lida): Qual o fato gerador do ISS?
+- Q131 (respondida; norma do gabarito não foi lida): Em quais hipóteses o ISS não incide?
+- Q132 (respondida; norma do gabarito não foi lida): Onde o ISS é devido?
+- Q133 (respondida; norma do gabarito não foi lida): Quem é contribuinte do ISS?
+- Q134 (respondida; norma do gabarito não foi lida): O município pode atribuir responsabilidade pelo ISS a terceiro?
+- Q135 (respondida; norma do gabarito não foi lida): Qual a base de cálculo do ISS?
+- Q136 (respondida; norma do gabarito não foi lida): Qual a alíquota mínima do ISS?
+- Q137 (respondida; norma lida, dispositivo perdeu no ranking): Qual o prazo para impugnar um auto de infração federal?
+- Q138 (respondida; norma do gabarito não foi lida): Qual o prazo do recurso voluntário ao CARF?
+- Q140 (respondida; norma do gabarito não foi lida): Qual o prazo para opor embargos à execução fiscal?
+- Q141 (respondida; norma do gabarito não foi lida): Em quantos dias o executado deve pagar na execução fiscal?
+- Q142 (respondida; norma do gabarito não foi lida): O que constitui dívida ativa da Fazenda Pública?
+- Q143 (respondida; norma do gabarito não foi lida): Quais são os requisitos do mandado de segurança?
+- Q144 (respondida; norma lida, dispositivo perdeu no ranking): Qual o prazo para impetrar mandado de segurança?
+- Q145 (respondida; norma do gabarito não foi lida): Como funciona a transação tributária com a PGFN?
+- Q146 (respondida; norma do gabarito não foi lida): Quais benefícios a transação tributária pode conceder?
+- Q147 (respondida; norma do gabarito não foi lida): Como compensar créditos de tributos federais por declaração?
+- Q148 (respondida; norma do gabarito não foi lida): Em quantas parcelas posso parcelar débitos com a Fazenda Nacional?
+- Q149 (respondida; norma do gabarito não foi lida): Qual a multa no lançamento de ofício de tributo federal?
+- Q151 (respondida; norma do gabarito não foi lida): Como se apuram os juros sobre capital próprio?
+- Q152 (respondida; norma do gabarito não foi lida): Qual a alíquota da CSLL?
+- Q153 (respondida; norma do gabarito não foi lida): Qual a alíquota da contribuição previdenciária patronal?
+- Q154 (respondida; norma do gabarito não foi lida): O que configura crime contra a ordem tributária?
+- Q155 (respondida; norma do gabarito não foi lida): Quais são os limites de receita para microempresa e empresa de pequeno porte?
+- Q156 (respondida; norma do gabarito não foi lida): Quais tributos o Simples Nacional abrange?
+- Q157 (respondida; norma do gabarito não foi lida): O Fisco pode acessar dados bancários sem ordem judicial?
+- Q158 (respondida; norma do gabarito não foi lida): Quais são as limitações constitucionais ao poder de tributar?
+- Q159 (respondida; norma do gabarito não foi lida): Quais impostos são de competência da União?
+- Q160 (respondida; norma do gabarito não foi lida): Quais impostos competem aos Estados?
+- Q161 (respondida; norma do gabarito não foi lida): Quais impostos competem aos Municípios?
+- Q163 (respondida; norma do gabarito não foi lida): O IBS e a CBS devem ter as mesmas regras de fato gerador e base de cálculo?
+- Q165 (respondida; norma lida, dispositivo perdeu no ranking): Quais os requisitos da tutela de urgência no CPC?
+- Q172 (respondida; norma lida, dispositivo perdeu no ranking): Os impostos estaduais sobre circulação ainda existem em 2032?
+
+Gabaritos ainda não conferidos pelo curador: 189 de 189.

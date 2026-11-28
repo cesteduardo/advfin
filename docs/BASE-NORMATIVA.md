@@ -80,3 +80,21 @@ Lei 8.212 art. 80.
 
 Ficam para a próxima rodada: atos da Receita (INs, soluções de consulta), CARF, PGFN, ICMS e
 ISS de São Paulo, e a jurisprudência do STF e do STJ.
+
+## Correções de 28/11/2026 (avaliação de citações)
+
+O banco de avaliação revelou duas falhas do leitor, corrigidas em `scripts/planalto.mjs` (com
+testes) e aplicadas à base já gravada por `node scripts/reparticionar-base.mjs`, que só divide o
+texto existente nos cabeçalhos, sem baixar nada:
+
+- "Art . 2º" no meio da linha (com espaço antes do ponto) não abria artigo novo: os arts. 1º a 4º
+  da LC 214 viraram um só, e a Lei 4.502 tinha 14 dispositivos para mais de 100 artigos. Foram
+  recuperados 106 artigos (8.393 dispositivos no total).
+- "Art. 8º -A." era lido como art. 8º e apagava a redação do próprio art. 8º. Agora é o art. 8º-A.
+  A redação original de quatro artigos se perdeu na primeira carga e volta na próxima, no
+  ambiente **advfin**: LC 116, art. 8º (alíquota máxima do ISS); Lei 9.718, art. 8º; Lei 11.457,
+  art. 7º; Lei 6.404, art. 4º.
+
+Outra pendência vista na avaliação: na EC 132, alguns artigos inseridos na Constituição saem como
+"art. 156-A" ou "alteração, art. 195" em vez de "CF, art. ...". O gabarito aceita as duas formas
+até o leitor reconhecer o destino.

@@ -7,6 +7,7 @@
  *   AVALIAR_BASE=banco DATABASE_URL=... npm run avaliar               base real, modo extrativo
  *   AVALIAR_BASE=banco AVALIAR_LLM=anthropic LLM_CHAVE=... npm run avaliar   produto completo
  *
+ * AVALIAR_BANCO=controle roda as perguntas de controle (controle.json), nunca usadas para ajustar a busca.
  * Outras variáveis: AVALIAR_LIMITE=10 (só as N primeiras), AVALIAR_CATEGORIA=transicao,
  * AVALIAR_EXIGIR=1 (falha abaixo da meta), BASE_INCLUIR_NAO_REVISADOS=0 (só o publicado).
  * O relatório vai para avaliacao/resultados/, em Markdown e JSON.
@@ -16,7 +17,7 @@ import { join } from "node:path";
 import { Pool } from "pg";
 import { expect, it } from "vitest";
 import { ProvedorExtrativo, provedor } from "@/lib/llm/provedores";
-import { pontuar, resumir, type Entrega, type NotaPergunta, type PerguntaAvaliacao } from "@/lib/pesquisa/avaliacao";
+import { motivoDoErro, pontuar, resumir, type Entrega, type NotaPergunta, type PerguntaAvaliacao } from "@/lib/pesquisa/avaliacao";
 import { carregarIndice, escolherPartes, recuperarAmpliada } from "@/lib/pesquisa/base-ampliada";
 import { recuperarLocal } from "@/lib/pesquisa/base-local";
 import { responder } from "@/lib/pesquisa/responder";
@@ -47,7 +48,8 @@ function gabaritosSemDispositivo(): string[] {
 const LLM = process.env.AVALIAR_LLM === "anthropic" || process.env.AVALIAR_LLM === "configurado" ? "configurado" : "extrativo";
 const dir = join(__dirname);
 
-const banco = JSON.parse(readFileSync(join(dir, "perguntas.json"), "utf8")) as { versao: string; perguntas: PerguntaAvaliacao[] };
+const ARQUIVO = process.env.AVALIAR_BANCO === "controle" ? "controle.json" : "perguntas.json";
+const banco = JSON.parse(readFileSync(join(dir, ARQUIVO), "utf8")) as { versao: string; perguntas: PerguntaAvaliacao[] };
 let perguntas = banco.perguntas;
 if (process.env.AVALIAR_CATEGORIA) perguntas = perguntas.filter((p) => p.categoria === process.env.AVALIAR_CATEGORIA);
 if (process.env.AVALIAR_LIMITE) perguntas = perguntas.slice(0, Number(process.env.AVALIAR_LIMITE));
@@ -71,12 +73,15 @@ it(`avaliação: ${perguntas.length} perguntas, base ${BASE}, ${LLM}`, async () 
   expect(quebrados, "perguntas cujo gabarito não existe na base").toEqual([]);
 
   const notas: NotaPergunta[] = [];
+  // Teto do caminho com IA: em quantas perguntas do escopo a fonte certa está entre as enviadas ao modelo.
+  let comFonteCerta = 0;
   let custo = 0;
   const inicio = Date.now();
   for (const p of perguntas) {
     let entrega: Entrega;
     try {
       const fontes = await recuperar(p);
+      if (p.esperado === "responder" && fontes.some((t) => !motivoDoErro(p, { ref: t.ref, trecho: "", dispositivo: t }))) comFonteCerta++;
       if (fontes.length === 0) entrega = { status: "sem_resultado" };
       else {
         const { resultado, bastidores } = await responder(llm, p.pergunta, p.data, fontes);
@@ -107,17 +112,18 @@ it(`avaliação: ${perguntas.length} perguntas, base ${BASE}, ${LLM}`, async () 
 
   const r = resumir(perguntas, notas);
   const quando = new Date().toISOString();
-  const nome = `${quando.slice(0, 16).replace(/[:T]/g, "-")}-${BASE}-${LLM === "extrativo" ? "extrativo" : llm.nome}`;
+  const nome = `${quando.slice(0, 16).replace(/[:T]/g, "-")}${ARQUIVO === "controle.json" ? "-controle" : ""}-${BASE}-${LLM === "extrativo" ? "extrativo" : llm.nome}`;
   const linhas = [
     `# Avaliação da pesquisa fundamentada`,
     ``,
-    `${quando.slice(0, 10)} · base **${BASE}** · ${LLM === "extrativo" ? "modo extrativo (sem IA)" : `IA: ${llm.nome}`} · banco de perguntas ${banco.versao}${incluir ? "" : " · só dispositivos publicados"}`,
+    `${quando.slice(0, 10)} · base **${BASE}** · ${LLM === "extrativo" ? "modo extrativo (sem IA)" : `IA: ${llm.nome}`} · banco ${ARQUIVO === "controle.json" ? "de controle" : "de perguntas"} ${banco.versao}${incluir ? "" : " · só dispositivos publicados"}`,
     ``,
     `| Métrica | Resultado |`,
     `|---|---|`,
     `| **Precisão de citação** (meta ≥ ${pct(META)}) | **${pct(r.precisao)}** (${r.corretas} de ${r.citadas}) ${r.precisao !== null && r.precisao >= META ? "✓" : "✗"} |`,
     `| Cobertura: perguntas do escopo com citação correta | ${pct(r.cobertura)} |`,
     `| Abstenção: perguntas fora do escopo sem resposta | ${pct(r.abstencao)} |`,
+    `| Fonte certa entre as enviadas à IA (teto do modo com IA) | ${pct(comFonteCerta / Math.max(1, perguntas.filter((p) => p.esperado === "responder").length))} |`,
     `| Respondidas · bloqueadas · sem resultado · erro | ${r.respondidas} · ${r.bloqueadas} · ${r.semResultado} · ${r.erros} |`,
     `| Tempo total | ${((Date.now() - inicio) / 1000).toFixed(1)} s${custo ? ` · custo R$ ${(custo / 1e6).toFixed(2)}` : ""} |`,
     ``,

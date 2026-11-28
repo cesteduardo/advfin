@@ -14,6 +14,8 @@ export interface Trecho {
   origem: "ingestao" | "semente";
   /** Fração das palavras da pergunta presentes no dispositivo (termos.ts). */
   aderencia?: number;
+  /** Nota da busca ampliada (termos raros pesam mais), relativa às demais fontes da pergunta. */
+  relevancia?: number;
 }
 
 /** O que o modelo devolve: texto com marcas [Dn] e as citações literais que as sustentam. */

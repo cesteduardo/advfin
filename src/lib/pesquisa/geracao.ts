@@ -143,9 +143,11 @@ export function trechoInicial(texto: string): string {
  * dele): citar o quarto colocado como "resposta" é citar norma que não responde.
  * Passa pelo mesmo verificador que a resposta redigida.
  */
-export function respostaExtrativa(trechos: Trecho[], max = 3): RespostaModelo {
-  const melhor = trechos[0]?.aderencia;
-  const usados = (melhor === undefined ? trechos.slice(0, 1) : trechos.filter((t) => (t.aderencia ?? 0) >= melhor * 0.8)).slice(0, max);
+export function respostaExtrativa(trechos: Trecho[], max = 1): RespostaModelo {
+  // Com nota da busca ampliada, só entra o que chega perto da melhor; senão, a aderência.
+  const nota = (t: Trecho) => t.relevancia ?? t.aderencia;
+  const melhor = trechos[0] ? nota(trechos[0]) : undefined;
+  const usados = (melhor === undefined ? trechos.slice(0, 1) : trechos.filter((t) => (nota(t) ?? 0) >= melhor * 0.8)).slice(0, max);
   return {
     paragrafos: usados.map((t) => `${t.norma}, ${t.rotulo}: “${trechoInicial(t.texto)}” [${t.ref}]`),
     citacoes: usados.map((t) => ({ ref: t.ref, trecho: trechoInicial(t.texto) })),

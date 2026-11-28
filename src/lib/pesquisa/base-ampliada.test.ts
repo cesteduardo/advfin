@@ -78,3 +78,22 @@ describe("base ampliada da demonstração", () => {
     expect(lista.map((a: { rotulo: string }) => a.rotulo)).toEqual(["ADCT, art. 125"]);
   });
 });
+
+describe("tema da pergunta", () => {
+  it("aponta a lei de referência pelo assunto", async () => {
+    const { normasDoTema } = await import("./base-ampliada");
+    expect([...normasDoTema("Quem é contribuinte do ICMS?")]).toContain("lc-87-1996");
+    expect([...normasDoTema("Qual o prazo para impetrar mandado de segurança?")]).toEqual(["lei-12016-2009"]);
+    expect([...normasDoTema("Qual a alíquota da CBS em 2026?")]).toContain("lc-214-2025");
+    expect(normasDoTema("Quantos dias de férias tem o empregado CLT?").size).toBe(0);
+  });
+
+  it("lê a parte da norma do tema mesmo quando outra norma tem mais termos", () => {
+    const ix: IndiceAmpliado = {
+      versao: 1, geradoEm: "", normas: [],
+      partes: [{ arquivo: "decreto-9580-2018-1.json", norma: "decreto-9580-2018", dispositivos: 1 }, { arquivo: "lc-116-2003-1.json", norma: "lc-116-2003", dispositivos: 1 }],
+      termos: { base: [0], calcu: [0], iss: [0] },
+    };
+    expect(escolherPartes(ix, "Qual a base de cálculo do ISS?")).toEqual([1, 0]);
+  });
+});

@@ -147,7 +147,12 @@ O relatório sai em `avaliacao/resultados/`. Linhas de base versionadas:
 - `linha-de-base-2026-11-27-local-extrativo.md`: semente de 9 artigos, sem IA: **50,9%**.
 - `linha-de-base-2026-11-28-ampliada-extrativo.md`: base oficial (38 normas), sem IA: **17,9%** (84 de 469 citações), com cobertura de 41,3% e abstenção de 18,2%. Das 98 perguntas do escopo sem citação correta, em 63 a busca nem abriu a norma do gabarito (a escolha das partes favorece normas longas, como a LC 214 e o RIR, que contêm quase toda palavra); nas outras 35 abriu e o dispositivo certo perdeu no ranking. O modo sem IA ainda cita até três fontes por resposta, o que derruba a precisão.
 
-A meta de 98% vale para o produto completo, com a IA ligada. O próximo passo é a busca: escolher a norma pelo tema (ICMS → LC 87, ISS → LC 116, mandado de segurança → Lei 12.016) e pesar termos raros. Cada rodada completa com a IA custa poucos reais.
+- `linha-de-base-2026-11-28b-busca-por-tema.md`: depois da nova busca, sem IA: **46,1%** (83 de 180), cobertura de 49,7%, abstenção de 31,8%. A fonte certa está entre as seis enviadas à IA em **75,4%** das perguntas do escopo (antes, 47,3%).
+- `linha-de-base-2026-11-28b-controle.md`: 12 perguntas de controle (`controle.json`), escritas depois do ajuste e nunca usadas para calibrá-lo: **50,0%** de precisão e 75,0% de fonte certa entre as enviadas (a busca antiga dava 16,0% e 33,3%). A melhora vale para perguntas novas, não só para o banco.
+
+O que mudou na busca (`src/lib/pesquisa/base-ampliada.ts`): a pergunta é ligada à lei de referência do tema (`TEMAS`: ICMS → LC 87, ISS → LC 116, mandado de segurança → Lei 12.016 etc.), as partes dessas leis sempre entram na leitura, termo raro pesa mais que termo comum (IDF), termo no começo do artigo vale mais, e pergunta sem tema conhecido precisa de mais aderência para ser respondida. Sem IA, a resposta cita só a fonte mais forte, porque citação errada é o risco que governa o produto.
+
+A meta de 98% vale para o produto completo. Sem IA, a busca por palavras chegou perto do teto: o próximo ganho vem da IA (que escolhe entre as seis fontes e se abstém) e, no servidor, da busca semântica. Para rodar com a IA: `AVALIAR_LLM=configurado LLM_PROVEDOR=anthropic LLM_CHAVE=... npm run avaliar`. Cada rodada completa custa poucos reais.
 
 Tarefa do curador: conferir cada gabarito e marcar `gabarito_conferido: true`. Hoje são 0 de 189.
 

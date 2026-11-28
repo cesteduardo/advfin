@@ -1,0 +1,299 @@
+{
+ "versao": "2026-11-28",
+ "descricao": "Perguntas de controle: escritas depois do ajuste da busca e nunca usadas para calibrá-la. Medem se a melhora vale para perguntas novas ou só para o banco principal. Não ajuste a busca olhando para elas; troque-as por novas a cada rodada de ajuste.",
+ "perguntas": [
+  {
+   "id": "C01",
+   "categoria": "ctn",
+   "pergunta": "Qual lei rege o lançamento: a da data do fato gerador ou a atual?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 144"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 144"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C02",
+   "categoria": "ctn",
+   "pergunta": "Como é concedido o parcelamento de débito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 155-A"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 155-A"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C03",
+   "categoria": "ctn",
+   "pergunta": "Um contrato entre particulares pode transferir a responsabilidade pelo tributo ao Fisco?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 123"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 123"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C04",
+   "categoria": "ctn",
+   "pergunta": "Como se imputa o pagamento quando há vários débitos vencidos?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 163"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 163"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C05",
+   "categoria": "iss",
+   "pergunta": "O que é estabelecimento prestador para o ISS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 4º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 4º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C06",
+   "categoria": "processo",
+   "pergunta": "Quando o juiz suspende a execução fiscal por falta de bens?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 6.830/1980 (LEF)"
+    ],
+    "rotulos": [
+     "art. 40"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 6.830/1980 (LEF)",
+      "rotulo": "art. 40"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C07",
+   "categoria": "processo",
+   "pergunta": "Cabe apelação da sentença em mandado de segurança?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 12.016/2009 (Mandado de Segurança)"
+    ],
+    "rotulos": [
+     "art. 14"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 12.016/2009 (Mandado de Segurança)",
+      "rotulo": "art. 14"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C08",
+   "categoria": "lc214",
+   "pergunta": "O adquirente pode recolher o IBS e a CBS no lugar do fornecedor?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 36"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 36"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C09",
+   "categoria": "federal",
+   "pergunta": "Qual a multa de mora sobre débitos de tributos federais pagos em atraso?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.430/1996"
+    ],
+    "rotulos": [
+     "art. 61"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.430/1996",
+      "rotulo": "art. 61"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C10",
+   "categoria": "icms",
+   "pergunta": "O ICMS incide sobre a exportação de mercadorias?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 32",
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 3º"
+     },
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 32"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C11",
+   "categoria": "pis_cofins",
+   "pergunta": "Quais receitas continuam no regime cumulativo da Cofins?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.833/2003"
+    ],
+    "rotulos": [
+     "art. 10"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.833/2003",
+      "rotulo": "art. 10"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "C12",
+   "categoria": "lc214",
+   "pergunta": "Quem realiza operações de modo habitual é contribuinte do IBS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 21"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 21"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  }
+ ]
+}

@@ -138,7 +138,11 @@ export function destinoDaAlteracao(texto) {
 export function artigos(texto) {
   // "Art. 1º" (federal) e "Artigo 1º" (leis e decretos de São Paulo).
   // Números com ponto de milhar ("Art. 2.046" no Código Civil, "Art. 1.072" no CPC).
-  const re = /(?:^|\n)\s*(["“]?)\s*Art(?:igo|\.)\s*(\d{1,3}(?:\.\d{3})+|\d+)\s*([º°o])?(-[A-Z])?\s*[.\-–—]?\s+/g;
+  // "Art. 8º -A." (com espaço antes do hífen, LC 116 e Lei 9.718) é o art. 8º-A, não o 8º.
+  // Algumas páginas (LC 214, Lei 4.502) trazem "Art . 2º" no meio da linha, com espaço antes
+  // do ponto: é cabeçalho de artigo (remissão escreve "art. 2º", em minúscula e sem espaço).
+  texto = texto.replace(/([^\n])[ \t]+(?=Art[ \t]+\.[ \t]*\d)/g, "$1\n");
+  const re = /(?:^|\n)\s*(["“]?)\s*Art(?:igo|\s*\.)\s*(\d{1,3}(?:\.\d{3})+|\d+)\s*([º°o])?(?:[ \t]*(-[A-Z])(?![a-zà-ú]))?\s*[.\-–—]?\s+/g;
   const marcas = [...texto.matchAll(re)];
   let destino = null;
   const lista = [];

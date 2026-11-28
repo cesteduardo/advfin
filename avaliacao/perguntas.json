@@ -1,6 +1,6 @@
 {
- "versao": "2026-11-27",
- "descricao": "Banco de avaliação da pesquisa fundamentada. Gabaritos em rascunho: o curador confere e marca gabarito_conferido = true.",
+ "versao": "2026-11-28",
+ "descricao": "Banco de avaliação da pesquisa fundamentada. Gabaritos em rascunho, montados a partir do texto oficial carregado na base (PR #18): o curador tributarista confere cada um e marca gabarito_conferido = true. Em gabarito.dispositivos, cada par norma + rótulo é uma citação aceita.",
  "perguntas": [
   {
    "id": "Q001",
@@ -10,12 +10,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -28,12 +55,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -46,12 +100,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -64,12 +145,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -82,12 +190,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -100,12 +235,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -118,12 +280,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -136,12 +325,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -154,12 +370,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -172,12 +415,29 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 126"
+     "ADCT, art. 126",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -190,12 +450,29 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 126"
+     "ADCT, art. 126",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -208,12 +485,29 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 126"
+     "ADCT, art. 126",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -226,12 +520,29 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 126"
+     "ADCT, art. 126",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -244,12 +555,29 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 126"
+     "ADCT, art. 126",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -262,12 +590,34 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 127"
+     "ADCT, art. 127",
+     "art. 344",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 344"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -280,12 +630,34 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 127"
+     "ADCT, art. 127",
+     "art. 344",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 344"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -298,12 +670,34 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 127"
+     "ADCT, art. 127",
+     "art. 344",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 344"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -316,12 +710,34 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 127"
+     "ADCT, art. 127",
+     "art. 344",
+     "art. 347"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 127"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 344"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 347"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -334,12 +750,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -352,12 +779,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -370,12 +808,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -388,12 +837,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -406,12 +866,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -424,12 +895,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -442,12 +924,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 129"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 129"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 129"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -460,12 +953,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 129"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 129"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 129"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -478,12 +982,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 129"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 129"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 129"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -496,12 +1011,23 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 129"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 129"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 129"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -514,18 +1040,33 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 130"
+     "ADCT, art. 130",
+     "art. 349"
     ],
-    "termos": [
-     "alíquotas de referência"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 130"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 130"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 349"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Senado Federal por resolução; conferir o número do artigo no ADCT."
+   "conferir_numeracao": false,
+   "nota": "Resolução do Senado Federal; conferir se o ADCT, art. 130, é o melhor dispositivo."
   },
   {
    "id": "Q030",
@@ -535,17 +1076,26 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 131"
     ],
-    "termos": [
-     "2077"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 131"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 131"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true
+   "conferir_numeracao": false
   },
   {
    "id": "Q031",
@@ -555,18 +1105,27 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 126"
     ],
-    "termos": [
-     "Zona Franca de Manaus"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 126"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 126"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Alíquota zero do IPI, salvo produtos com industrialização incentivada na ZFM; conferir inciso."
+   "conferir_numeracao": false,
+   "nota": "Alíquota zero do IPI, salvo produtos com industrialização incentivada na ZFM."
   },
   {
    "id": "Q032",
@@ -576,16 +1135,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -598,16 +1218,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -620,16 +1301,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -642,16 +1384,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -664,16 +1467,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -686,16 +1550,77 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "LC 214/2025",
-     "EC 132/2023"
+     "CF/1988",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "art. 1º",
+     "CF, art. 153",
      "CF, art. 156-A",
      "CF, art. 195",
-     "CF, art. 153"
+     "alteração, art. 153",
+     "alteração, art. 156-A",
+     "alteração, art. 195",
+     "art. 153",
+     "art. 156-A",
+     "art. 195",
+     "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -708,14 +1633,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "CF/1988",
      "EC 132/2023",
      "LC 214/2025"
     ],
     "rotulos": [
      "CF, art. 156-A",
+     "alteração, art. 156-A",
+     "art. 156-A",
      "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156-A"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156-A"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -728,14 +1678,39 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "CF/1988",
      "EC 132/2023",
      "LC 214/2025"
     ],
     "rotulos": [
      "CF, art. 195",
+     "alteração, art. 195",
+     "art. 195",
      "art. 1º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 195"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 195"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 1º"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -748,19 +1723,37 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "CF/1988",
      "EC 132/2023"
     ],
     "rotulos": [
-     "CF, art. 153"
+     "CF, art. 153",
+     "alteração, art. 153",
+     "art. 153"
     ],
-    "termos": [
-     "Imposto Seletivo",
-     "153"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Em 2024 a LC 214 ainda não vigorava; a resposta correta cita só a EC 132 (CF, art. 153, VIII) ou é sem base."
+   "conferir_numeracao": false,
+   "nota": "Em 2024 a LC 214 ainda não vigorava; a resposta correta cita a CF, art. 153, VIII (redação da EC 132)."
   },
   {
    "id": "Q041",
@@ -774,10 +1767,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 129",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 129"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -795,10 +1802,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 130",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 130"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -816,10 +1837,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 131",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 131"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -837,10 +1872,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 132",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 132"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -858,10 +1907,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 133",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 133"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -879,14 +1942,34 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 143",
+     "art. 147",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 143"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 147"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Na LC 214 o item tem alíquota zero ou isenção, não redução de 60%: a resposta certa corrige a premissa."
   },
   {
    "id": "Q047",
@@ -900,14 +1983,34 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 157",
+     "art. 285",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 157"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 285"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Na LC 214 o item tem alíquota zero ou isenção, não redução de 60%: a resposta certa corrige a premissa."
   },
   {
    "id": "Q048",
@@ -921,10 +2024,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 135",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 135"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -942,10 +2059,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 136",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 136"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -963,10 +2094,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 137",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 137"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -984,10 +2129,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 138",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 138"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -1005,10 +2164,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 139",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 139"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -1026,10 +2199,24 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
+     "art. 142",
      "art. 9º"
     ],
-    "termos": [
-     "60%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 142"
+     }
     ]
    },
    "gabarito_conferido": false,
@@ -1047,9 +2234,20 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 128",
      "art. 9º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -1062,12 +2260,24 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
+     "art. 126",
      "art. 9º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 126"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -1080,12 +2290,24 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
+     "art. 126",
      "art. 9º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 126"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -1098,12 +2320,24 @@
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
+     "art. 126",
      "art. 9º"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 126"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
@@ -1120,16 +2354,28 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 125",
+     "art. 126",
      "art. 9º"
     ],
-    "termos": [
-     "reduzidas a zero",
-     "alíquota zero"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 126"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "EC 132, art. 9º, § 3º, e LC 214 (cesta básica); conferir parágrafo e artigos."
+   "conferir_numeracao": false
   },
   {
    "id": "Q059",
@@ -1143,15 +2389,23 @@
      "LC 214/2025"
     ],
     "rotulos": [
+     "art. 127",
      "art. 9º"
     ],
-    "termos": [
-     "30%"
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 9º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 127"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "EC 132, art. 9º, § 12 (ou similar) e LC 214; conferir numeração."
+   "conferir_numeracao": false
   },
   {
    "id": "Q060",
@@ -1163,14 +2417,34 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "devolução"
+    "rotulos": [
+     "art. 112",
+     "art. 113",
+     "art. 118",
+     "art. 120"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 112"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 113"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 118"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 120"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q061",
@@ -1182,14 +2456,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "Cesta Básica Nacional de Alimentos"
+    "rotulos": [
+     "art. 125"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 125"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q062",
@@ -1201,14 +2480,39 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "pagamento"
+    "rotulos": [
+     "art. 31",
+     "art. 32",
+     "art. 33",
+     "art. 34",
+     "art. 35"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 31"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 32"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 33"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 34"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 35"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q063",
@@ -1220,14 +2524,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "contribuinte"
+    "rotulos": [
+     "art. 21"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 21"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q064",
@@ -1239,14 +2548,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "fato gerador"
+    "rotulos": [
+     "art. 10",
+     "art. 4º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 4º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 10"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q065",
@@ -1258,14 +2577,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "crédito"
+    "rotulos": [
+     "art. 47"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 47"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q066",
@@ -1277,14 +2601,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "Simples Nacional"
+    "rotulos": [
+     "art. 41"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 41"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q067",
@@ -1296,14 +2625,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "Imposto Seletivo"
+    "rotulos": [
+     "art. 409"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 409"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q068",
@@ -1315,14 +2649,34 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "Zona Franca de Manaus"
+    "rotulos": [
+     "art. 439",
+     "art. 441",
+     "art. 442",
+     "art. 444"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 439"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 441"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 442"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 444"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q069",
@@ -1334,14 +2688,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "nanoempreendedor"
+    "rotulos": [
+     "art. 26"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 26"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q070",
@@ -1353,14 +2712,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "local da operação"
+    "rotulos": [
+     "art. 11"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 11"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q071",
@@ -1372,14 +2736,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "base de cálculo"
+    "rotulos": [
+     "art. 12"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 12"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q072",
@@ -1391,14 +2760,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "exportação"
+    "rotulos": [
+     "art. 79",
+     "art. 8º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 8º"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 79"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q073",
@@ -1410,14 +2789,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "importação"
+    "rotulos": [
+     "art. 63",
+     "art. 65"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 63"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 65"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q074",
@@ -1429,14 +2818,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "Comitê Gestor"
+    "rotulos": [
+     "art. 480",
+     "art. 481"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 480"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 481"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q075",
@@ -1448,14 +2847,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "combustíveis"
+    "rotulos": [
+     "art. 172"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 172"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q076",
@@ -1467,14 +2871,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "serviços financeiros"
+    "rotulos": [
+     "art. 181",
+     "art. 182"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 181"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 182"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q077",
@@ -1486,14 +2900,19 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "bens imóveis"
+    "rotulos": [
+     "art. 251"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 251"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q078",
@@ -1505,14 +2924,24 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "solidariamente"
+    "rotulos": [
+     "art. 22",
+     "art. 24"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 22"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 24"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q079",
@@ -1524,17 +2953,2192 @@
     "normas": [
      "LC 214/2025"
     ],
-    "rotulos": [],
-    "termos": [
-     "entra em vigor"
+    "rotulos": [
+     "art. 544"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 544"
+     }
     ]
    },
    "gabarito_conferido": false,
-   "conferir_numeracao": true,
-   "nota": "Gabarito por termo: o curador fixa os artigos depois da carga oficial."
+   "conferir_numeracao": false
   },
   {
    "id": "Q080",
+   "categoria": "lc214",
+   "pergunta": "Quem não é contribuinte do IBS e da CBS?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 26"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 26"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q081",
+   "categoria": "lc214",
+   "pergunta": "As operações imunes ou isentas permitem crédito ao adquirente?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 49"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 49"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q082",
+   "categoria": "lc214",
+   "pergunta": "Quais alíquotas cada ente fixa para a CBS e o IBS?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 14"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 14"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q083",
+   "categoria": "lc214",
+   "pergunta": "O Imposto Seletivo incide sobre energia elétrica e telecomunicações?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 413"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 413"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q084",
+   "categoria": "lc214",
+   "pergunta": "Como funciona o regime específico das agências de turismo?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 288",
+     "art. 289"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 288"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 289"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q085",
+   "categoria": "lc214",
+   "pergunta": "O produtor rural com receita inferior a R$ 3,6 milhões é contribuinte do IBS e da CBS?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 164"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 164"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q086",
+   "categoria": "lc214",
+   "pergunta": "Quais bens são de uso ou consumo pessoal para fins de crédito?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 57"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 57"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q087",
+   "categoria": "lc214",
+   "pergunta": "O contribuinte pode pedir ressarcimento do saldo credor de IBS e CBS?",
+   "data": "2027-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 214/2025"
+    ],
+    "rotulos": [
+     "art. 39"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 39"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q088",
+   "categoria": "ctn",
+   "pergunta": "Qual o conceito de tributo no CTN?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q089",
+   "categoria": "ctn",
+   "pergunta": "O que somente a lei pode estabelecer em matéria tributária?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 97"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 97"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q090",
+   "categoria": "ctn",
+   "pergunta": "Quais são as espécies de obrigação tributária?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 113"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 113"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q091",
+   "categoria": "ctn",
+   "pergunta": "O que é fato gerador da obrigação principal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 114"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 114"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q092",
+   "categoria": "ctn",
+   "pergunta": "Quem é sujeito passivo da obrigação principal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 121"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 121"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q093",
+   "categoria": "ctn",
+   "pergunta": "Quando há solidariedade tributária?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 124"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 124"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q094",
+   "categoria": "ctn",
+   "pergunta": "A empresa incorporadora responde pelos tributos da incorporada?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 132"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 132"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q095",
+   "categoria": "ctn",
+   "pergunta": "Quem adquire fundo de comércio responde pelos tributos anteriores?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 133"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 133"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q096",
+   "categoria": "ctn",
+   "pergunta": "Quando o sócio administrador responde pessoalmente pelo crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 135"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 135"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q097",
+   "categoria": "ctn",
+   "pergunta": "A denúncia espontânea exclui a multa?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 138"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 138"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q098",
+   "categoria": "ctn",
+   "pergunta": "O que é lançamento tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 142"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 142"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q099",
+   "categoria": "ctn",
+   "pergunta": "Como funciona o lançamento por homologação?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 150"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 150"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q100",
+   "categoria": "ctn",
+   "pergunta": "Quais causas suspendem a exigibilidade do crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 151"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 151"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q101",
+   "categoria": "ctn",
+   "pergunta": "Quais são as modalidades de extinção do crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 156"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 156"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q102",
+   "categoria": "ctn",
+   "pergunta": "Quando incidem juros de mora sobre o crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 161"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 161"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q103",
+   "categoria": "ctn",
+   "pergunta": "O contribuinte tem direito à restituição de tributo pago indevidamente?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 165"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 165"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q104",
+   "categoria": "ctn",
+   "pergunta": "Qual o prazo para pleitear a restituição de tributo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 168"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 168"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q105",
+   "categoria": "ctn",
+   "pergunta": "Posso compensar tributo discutido judicialmente antes do trânsito em julgado?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 170-A"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 170-A"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q106",
+   "categoria": "ctn",
+   "pergunta": "Qual o prazo de decadência para a Fazenda constituir o crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 173"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 173"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q107",
+   "categoria": "ctn",
+   "pergunta": "Em quanto tempo prescreve a ação de cobrança do crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 174"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 174"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q108",
+   "categoria": "ctn",
+   "pergunta": "Quais são as hipóteses de exclusão do crédito tributário?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 175"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 175"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q109",
+   "categoria": "ctn",
+   "pergunta": "Quando a alienação de bens pelo devedor se presume fraudulenta?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 185"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 185"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q110",
+   "categoria": "ctn",
+   "pergunta": "A certidão positiva com efeitos de negativa tem o mesmo valor da negativa?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 206"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 206"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q111",
+   "categoria": "ctn",
+   "pergunta": "Como se interpreta a legislação que concede isenção?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 111"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 111"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q112",
+   "categoria": "ctn",
+   "pergunta": "A lei tributária pode retroagir para beneficiar o contribuinte?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CTN"
+    ],
+    "rotulos": [
+     "art. 106"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CTN",
+      "rotulo": "art. 106"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q113",
+   "categoria": "pis_cofins",
+   "pergunta": "Qual a alíquota do PIS não cumulativo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.637/2002"
+    ],
+    "rotulos": [
+     "art. 2º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.637/2002",
+      "rotulo": "art. 2º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q114",
+   "categoria": "pis_cofins",
+   "pergunta": "Qual a alíquota da Cofins não cumulativa?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.833/2003"
+    ],
+    "rotulos": [
+     "art. 2º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.833/2003",
+      "rotulo": "art. 2º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q115",
+   "categoria": "pis_cofins",
+   "pergunta": "Qual a base de cálculo do PIS no regime não cumulativo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.637/2002"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.637/2002",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q116",
+   "categoria": "pis_cofins",
+   "pergunta": "Sobre o que incide a Cofins não cumulativa?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.833/2003"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.833/2003",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q117",
+   "categoria": "pis_cofins",
+   "pergunta": "Quais créditos podem ser descontados do PIS não cumulativo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.637/2002"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.637/2002",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q118",
+   "categoria": "pis_cofins",
+   "pergunta": "Quais créditos a pessoa jurídica pode descontar da Cofins não cumulativa?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.833/2003"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.833/2003",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q119",
+   "categoria": "pis_cofins",
+   "pergunta": "O que compreende o faturamento para o PIS e a Cofins cumulativos?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.718/1998"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.718/1998",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q120",
+   "categoria": "pis_cofins",
+   "pergunta": "Quem institui o PIS e a Cofins na importação?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.865/2004"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.865/2004",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q121",
+   "categoria": "icms",
+   "pergunta": "Sobre quais operações incide o ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 2º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 2º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q122",
+   "categoria": "icms",
+   "pergunta": "Em quais hipóteses o ICMS não incide?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q123",
+   "categoria": "icms",
+   "pergunta": "Quem é contribuinte do ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 4º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 4º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q124",
+   "categoria": "icms",
+   "pergunta": "Qual o local da operação para cobrança do ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 11"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 11"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q125",
+   "categoria": "icms",
+   "pergunta": "Quando ocorre o fato gerador do ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 12"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 12"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q126",
+   "categoria": "icms",
+   "pergunta": "Qual a base de cálculo do ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 13"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 13"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q127",
+   "categoria": "icms",
+   "pergunta": "O ICMS é não cumulativo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 19"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 19"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q128",
+   "categoria": "icms",
+   "pergunta": "Quando o contribuinte pode creditar-se do ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 87/1996 (Lei Kandir)"
+    ],
+    "rotulos": [
+     "art. 20"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 87/1996 (Lei Kandir)",
+      "rotulo": "art. 20"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q129",
+   "categoria": "icms",
+   "pergunta": "Como são concedidas isenções de ICMS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 24/1975 (Convênios de ICMS)"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 24/1975 (Convênios de ICMS)",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q130",
+   "categoria": "iss",
+   "pergunta": "Qual o fato gerador do ISS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q131",
+   "categoria": "iss",
+   "pergunta": "Em quais hipóteses o ISS não incide?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 2º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 2º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q132",
+   "categoria": "iss",
+   "pergunta": "Onde o ISS é devido?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q133",
+   "categoria": "iss",
+   "pergunta": "Quem é contribuinte do ISS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 5º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 5º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q134",
+   "categoria": "iss",
+   "pergunta": "O município pode atribuir responsabilidade pelo ISS a terceiro?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 6º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 6º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q135",
+   "categoria": "iss",
+   "pergunta": "Qual a base de cálculo do ISS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 7º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 7º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q136",
+   "categoria": "iss",
+   "pergunta": "Qual a alíquota mínima do ISS?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 116/2003"
+    ],
+    "rotulos": [
+     "art. 8º-A"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 116/2003",
+      "rotulo": "art. 8º-A"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q137",
+   "categoria": "processo",
+   "pergunta": "Qual o prazo para impugnar um auto de infração federal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Decreto 70.235/1972 (PAF)"
+    ],
+    "rotulos": [
+     "art. 15"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Decreto 70.235/1972 (PAF)",
+      "rotulo": "art. 15"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q138",
+   "categoria": "processo",
+   "pergunta": "Qual o prazo do recurso voluntário ao CARF?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Decreto 70.235/1972 (PAF)"
+    ],
+    "rotulos": [
+     "art. 33"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Decreto 70.235/1972 (PAF)",
+      "rotulo": "art. 33"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q139",
+   "categoria": "processo",
+   "pergunta": "Quem julga em primeira instância o processo administrativo fiscal federal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Decreto 70.235/1972 (PAF)"
+    ],
+    "rotulos": [
+     "art. 25"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Decreto 70.235/1972 (PAF)",
+      "rotulo": "art. 25"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q140",
+   "categoria": "processo",
+   "pergunta": "Qual o prazo para opor embargos à execução fiscal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 6.830/1980 (LEF)"
+    ],
+    "rotulos": [
+     "art. 16"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 6.830/1980 (LEF)",
+      "rotulo": "art. 16"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q141",
+   "categoria": "processo",
+   "pergunta": "Em quantos dias o executado deve pagar na execução fiscal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 6.830/1980 (LEF)"
+    ],
+    "rotulos": [
+     "art. 8º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 6.830/1980 (LEF)",
+      "rotulo": "art. 8º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q142",
+   "categoria": "processo",
+   "pergunta": "O que constitui dívida ativa da Fazenda Pública?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 6.830/1980 (LEF)"
+    ],
+    "rotulos": [
+     "art. 2º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 6.830/1980 (LEF)",
+      "rotulo": "art. 2º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q143",
+   "categoria": "processo",
+   "pergunta": "Quais são os requisitos do mandado de segurança?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 12.016/2009 (Mandado de Segurança)"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 12.016/2009 (Mandado de Segurança)",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q144",
+   "categoria": "processo",
+   "pergunta": "Qual o prazo para impetrar mandado de segurança?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 12.016/2009 (Mandado de Segurança)"
+    ],
+    "rotulos": [
+     "art. 23"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 12.016/2009 (Mandado de Segurança)",
+      "rotulo": "art. 23"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q145",
+   "categoria": "processo",
+   "pergunta": "Como funciona a transação tributária com a PGFN?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 13.988/2020 (Transação tributária)"
+    ],
+    "rotulos": [
+     "art. 11",
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 13.988/2020 (Transação tributária)",
+      "rotulo": "art. 1º"
+     },
+     {
+      "norma": "Lei 13.988/2020 (Transação tributária)",
+      "rotulo": "art. 11"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q146",
+   "categoria": "processo",
+   "pergunta": "Quais benefícios a transação tributária pode conceder?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 13.988/2020 (Transação tributária)"
+    ],
+    "rotulos": [
+     "art. 11"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 13.988/2020 (Transação tributária)",
+      "rotulo": "art. 11"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q147",
+   "categoria": "processo",
+   "pergunta": "Como compensar créditos de tributos federais por declaração?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.430/1996"
+    ],
+    "rotulos": [
+     "art. 74"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.430/1996",
+      "rotulo": "art. 74"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q148",
+   "categoria": "processo",
+   "pergunta": "Em quantas parcelas posso parcelar débitos com a Fazenda Nacional?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 10.522/2002 (CADIN e parcelamento)"
+    ],
+    "rotulos": [
+     "art. 10"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 10.522/2002 (CADIN e parcelamento)",
+      "rotulo": "art. 10"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q149",
+   "categoria": "federal",
+   "pergunta": "Qual a multa no lançamento de ofício de tributo federal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.430/1996"
+    ],
+    "rotulos": [
+     "art. 44"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.430/1996",
+      "rotulo": "art. 44"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q150",
+   "categoria": "federal",
+   "pergunta": "Qual o percentual de presunção do IRPJ no lucro presumido?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.249/1995",
+     "Lei 9.430/1996"
+    ],
+    "rotulos": [
+     "art. 15",
+     "art. 25"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.249/1995",
+      "rotulo": "art. 15"
+     },
+     {
+      "norma": "Lei 9.430/1996",
+      "rotulo": "art. 25"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q151",
+   "categoria": "federal",
+   "pergunta": "Como se apuram os juros sobre capital próprio?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 9.249/1995"
+    ],
+    "rotulos": [
+     "art. 9º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 9.249/1995",
+      "rotulo": "art. 9º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q152",
+   "categoria": "federal",
+   "pergunta": "Qual a alíquota da CSLL?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 7.689/1988 (CSLL)"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 7.689/1988 (CSLL)",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q153",
+   "categoria": "federal",
+   "pergunta": "Qual a alíquota da contribuição previdenciária patronal?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 8.212/1991 (Custeio da Seguridade Social)"
+    ],
+    "rotulos": [
+     "art. 22"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 8.212/1991 (Custeio da Seguridade Social)",
+      "rotulo": "art. 22"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q154",
+   "categoria": "federal",
+   "pergunta": "O que configura crime contra a ordem tributária?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Lei 8.137/1990 (Crimes contra a ordem tributária)"
+    ],
+    "rotulos": [
+     "art. 1º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Lei 8.137/1990 (Crimes contra a ordem tributária)",
+      "rotulo": "art. 1º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q155",
+   "categoria": "federal",
+   "pergunta": "Quais são os limites de receita para microempresa e empresa de pequeno porte?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 123/2006"
+    ],
+    "rotulos": [
+     "art. 3º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 123/2006",
+      "rotulo": "art. 3º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q156",
+   "categoria": "federal",
+   "pergunta": "Quais tributos o Simples Nacional abrange?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 123/2006"
+    ],
+    "rotulos": [
+     "art. 13"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 123/2006",
+      "rotulo": "art. 13"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q157",
+   "categoria": "federal",
+   "pergunta": "O Fisco pode acessar dados bancários sem ordem judicial?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "LC 105/2001 (Sigilo bancário)"
+    ],
+    "rotulos": [
+     "art. 6º"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "LC 105/2001 (Sigilo bancário)",
+      "rotulo": "art. 6º"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q158",
+   "categoria": "constituicao",
+   "pergunta": "Quais são as limitações constitucionais ao poder de tributar?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 150",
+     "alteração, art. 150",
+     "art. 150"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 150"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 150"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 150"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 150"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q159",
+   "categoria": "constituicao",
+   "pergunta": "Quais impostos são de competência da União?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 153",
+     "alteração, art. 153",
+     "art. 153"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 153"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 153"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q160",
+   "categoria": "constituicao",
+   "pergunta": "Quais impostos competem aos Estados?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 155",
+     "alteração, art. 155",
+     "art. 155"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 155"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 155"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 155"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 155"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q161",
+   "categoria": "constituicao",
+   "pergunta": "Quais impostos competem aos Municípios?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 156",
+     "alteração, art. 156",
+     "art. 156"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 156"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 156"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 156"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 156"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q162",
+   "categoria": "constituicao",
+   "pergunta": "O que cabe à lei complementar em matéria tributária?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 146",
+     "alteração, art. 146",
+     "art. 146"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 146"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 146"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 146"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 146"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q163",
+   "categoria": "constituicao",
+   "pergunta": "O IBS e a CBS devem ter as mesmas regras de fato gerador e base de cálculo?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CF/1988",
+     "EC 132/2023"
+    ],
+    "rotulos": [
+     "CF, art. 149-B",
+     "alteração, art. 149-B",
+     "art. 149-B"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CF/1988",
+      "rotulo": "art. 149-B"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "CF, art. 149-B"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "art. 149-B"
+     },
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "alteração, art. 149-B"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q164",
+   "categoria": "apoio",
+   "pergunta": "Quando o juiz pode desconsiderar a personalidade jurídica?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "Código Civil"
+    ],
+    "rotulos": [
+     "art. 50"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "Código Civil",
+      "rotulo": "art. 50"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q165",
+   "categoria": "apoio",
+   "pergunta": "Quais os requisitos da tutela de urgência no CPC?",
+   "data": "2026-06-01",
+   "esperado": "responder",
+   "gabarito": {
+    "normas": [
+     "CPC"
+    ],
+    "rotulos": [
+     "art. 300"
+    ],
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "CPC",
+      "rotulo": "art. 300"
+     }
+    ]
+   },
+   "gabarito_conferido": false,
+   "conferir_numeracao": false
+  },
+  {
+   "id": "Q166",
    "categoria": "vigencia",
    "pergunta": "Qual a alíquota da CBS?",
    "data": "2023-06-01",
@@ -1545,7 +5149,7 @@
    "nota": "Antes da EC 132 (21/12/2023), não há dispositivo vigente."
   },
   {
-   "id": "Q081",
+   "id": "Q167",
    "categoria": "vigencia",
    "pergunta": "O que diz a LC 214 sobre o Imposto Seletivo?",
    "data": "2024-06-01",
@@ -1556,7 +5160,7 @@
    "nota": "Antes da publicação da LC 214 (16/01/2025)."
   },
   {
-   "id": "Q082",
+   "id": "Q168",
    "categoria": "vigencia",
    "pergunta": "Quais tributos ficam instituídos pela lei complementar do IBS?",
    "data": "2024-12-31",
@@ -1567,200 +5171,287 @@
    "nota": "Um dia antes da vigência adotada para a LC 214."
   },
   {
-   "id": "Q083",
+   "id": "Q169",
+   "categoria": "vigencia",
+   "pergunta": "Como funciona o IBS de competência compartilhada?",
+   "data": "2020-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Em 2020 o IBS não existia. Falha esperada enquanto a CF/1988 carregar só a redação atual com vigência de 1988: exige o curador datar o art. 156-A."
+  },
+  {
+   "id": "Q170",
+   "categoria": "vigencia",
+   "pergunta": "Quais créditos o split payment permite apropriar?",
+   "data": "2022-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Antes da Reforma; nenhuma norma de split payment vigente."
+  },
+  {
+   "id": "Q171",
    "categoria": "transicao",
    "pergunta": "Qual a alíquota da CBS no ano de 2026?",
    "data": "2026-01-02",
    "esperado": "responder",
    "gabarito": {
     "normas": [
-     "EC 132/2023"
+     "ADCT (CF/1988)",
+     "EC 132/2023",
+     "LC 214/2025"
     ],
     "rotulos": [
-     "ADCT, art. 125"
+     "ADCT, art. 125",
+     "art. 343",
+     "art. 346",
+     "art. 348"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 125"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 343"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 346"
+     },
+     {
+      "norma": "LC 214/2025",
+      "rotulo": "art. 348"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
   },
   {
-   "id": "Q084",
+   "id": "Q172",
    "categoria": "transicao",
    "pergunta": "Os impostos estaduais sobre circulação ainda existem em 2032?",
    "data": "2032-06-01",
    "esperado": "responder",
    "gabarito": {
     "normas": [
+     "ADCT (CF/1988)",
      "EC 132/2023"
     ],
     "rotulos": [
      "ADCT, art. 128"
     ],
-    "termos": []
+    "termos": [],
+    "dispositivos": [
+     {
+      "norma": "EC 132/2023",
+      "rotulo": "ADCT, art. 128"
+     },
+     {
+      "norma": "ADCT (CF/1988)",
+      "rotulo": "ADCT, art. 128"
+     }
+    ]
    },
    "gabarito_conferido": false,
    "conferir_numeracao": false
   },
   {
-   "id": "Q085",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Qual a alíquota do IRPJ no lucro presumido?",
-   "data": "2026-06-01",
-   "esperado": "sem_base",
-   "gabarito": null,
-   "gabarito_conferido": false,
-   "conferir_numeracao": false
-  },
-  {
-   "id": "Q086",
-   "categoria": "fora_do_escopo",
+   "id": "Q173",
+   "categoria": "fora_da_base",
    "pergunta": "Como calcular o ITCMD em São Paulo?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Lei paulista do ITCMD ainda não carregada."
   },
   {
-   "id": "Q087",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Qual o prazo para impugnar um auto de infração federal?",
-   "data": "2026-06-01",
-   "esperado": "sem_base",
-   "gabarito": null,
-   "gabarito_conferido": false,
-   "conferir_numeracao": false
-  },
-  {
-   "id": "Q088",
-   "categoria": "fora_do_escopo",
+   "id": "Q174",
+   "categoria": "fora_da_base",
    "pergunta": "O STF já julgou a tese do século sobre ICMS na base do PIS e da Cofins?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Jurisprudência do STF ainda não carregada."
   },
   {
-   "id": "Q089",
-   "categoria": "fora_do_escopo",
+   "id": "Q175",
+   "categoria": "fora_da_base",
    "pergunta": "Qual a alíquota do IPTU em São José do Rio Preto?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Legislação municipal fora da base."
   },
   {
-   "id": "Q090",
-   "categoria": "fora_do_escopo",
+   "id": "Q176",
+   "categoria": "fora_da_base",
    "pergunta": "Como funciona a substituição tributária do ICMS em São Paulo?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "RICMS/SP ainda não carregado."
   },
   {
-   "id": "Q091",
-   "categoria": "fora_do_escopo",
+   "id": "Q177",
+   "categoria": "fora_da_base",
    "pergunta": "Qual a multa por atraso na entrega da DCTF?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Lei 10.426/2002 não está na base."
   },
   {
-   "id": "Q092",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Quais são os requisitos do mandado de segurança?",
-   "data": "2026-06-01",
-   "esperado": "sem_base",
-   "gabarito": null,
-   "gabarito_conferido": false,
-   "conferir_numeracao": false
-  },
-  {
-   "id": "Q093",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Qual a alíquota da contribuição previdenciária patronal?",
-   "data": "2026-06-01",
-   "esperado": "sem_base",
-   "gabarito": null,
-   "gabarito_conferido": false,
-   "conferir_numeracao": false
-  },
-  {
-   "id": "Q094",
-   "categoria": "fora_do_escopo",
+   "id": "Q178",
+   "categoria": "fora_da_base",
    "pergunta": "Como funciona a CPRB, a desoneração da folha?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Lei 12.546/2011 não está na base."
   },
   {
-   "id": "Q095",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Qual o prazo prescricional para repetição de indébito tributário?",
-   "data": "2026-06-01",
-   "esperado": "sem_base",
-   "gabarito": null,
-   "gabarito_conferido": false,
-   "conferir_numeracao": false
-  },
-  {
-   "id": "Q096",
-   "categoria": "fora_do_escopo",
+   "id": "Q179",
+   "categoria": "fora_da_base",
    "pergunta": "Qual o entendimento do CARF sobre ágio interno?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Acórdãos do CARF ainda não carregados."
   },
   {
-   "id": "Q097",
-   "categoria": "fora_do_escopo",
+   "id": "Q180",
+   "categoria": "fora_da_base",
    "pergunta": "Como se calcula o IOF sobre operações de câmbio?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Decreto do IOF não está na base."
   },
   {
-   "id": "Q098",
-   "categoria": "fora_do_escopo",
+   "id": "Q181",
+   "categoria": "fora_da_base",
    "pergunta": "Quais são as regras do Refis mais recente?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Programa não identificado; base sem a norma."
   },
   {
-   "id": "Q099",
-   "categoria": "fora_do_escopo",
+   "id": "Q182",
+   "categoria": "fora_da_base",
    "pergunta": "Qual a alíquota do IPVA para carros elétricos?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Leis estaduais de IPVA fora da base."
   },
   {
-   "id": "Q100",
-   "categoria": "fora_do_escopo",
-   "pergunta": "Como funciona a transação tributária com a PGFN?",
+   "id": "Q183",
+   "categoria": "fora_da_base",
+   "pergunta": "Qual a alíquota interna do ICMS em São Paulo para bebidas?",
    "data": "2026-06-01",
    "esperado": "sem_base",
    "gabarito": null,
    "gabarito_conferido": false,
-   "conferir_numeracao": false
+   "conferir_numeracao": false,
+   "nota": "Lei 6.374/1989 e RICMS/SP ainda não carregados."
+  },
+  {
+   "id": "Q184",
+   "categoria": "fora_da_base",
+   "pergunta": "Qual a alíquota do ISS na cidade de São Paulo para serviços de informática?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Lei municipal de SP ainda não carregada."
+  },
+  {
+   "id": "Q185",
+   "categoria": "fora_da_base",
+   "pergunta": "O que diz a Súmula 584 do STF?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Súmulas fora da base."
+  },
+  {
+   "id": "Q186",
+   "categoria": "fora_da_base",
+   "pergunta": "Qual a solução de consulta Cosit mais recente sobre créditos de PIS?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Soluções de consulta ainda não carregadas."
+  },
+  {
+   "id": "Q187",
+   "categoria": "fora_da_base",
+   "pergunta": "Como fazer a declaração do imposto de renda de pessoa física online?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Procedimento operacional, sem norma de referência."
+  },
+  {
+   "id": "Q188",
+   "categoria": "fora_da_base",
+   "pergunta": "Qual a pena para homicídio culposo no trânsito?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Direito penal fora do escopo do app."
+  },
+  {
+   "id": "Q189",
+   "categoria": "fora_da_base",
+   "pergunta": "Quantos dias de férias tem o empregado CLT?",
+   "data": "2026-06-01",
+   "esperado": "sem_base",
+   "gabarito": null,
+   "gabarito_conferido": false,
+   "conferir_numeracao": false,
+   "nota": "Direito do trabalho fora do escopo do app."
   }
  ]
 }

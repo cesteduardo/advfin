@@ -21,6 +21,16 @@ describe("pontuação da avaliação", () => {
     expect(rotuloConfere("art. 90", "art. 9º")).toBe(false);
   });
 
+  it("com gabarito por dispositivos, só vale o par norma + rótulo", () => {
+    const g = { normas: ["CTN", "LC 214/2025"], rotulos: ["art. 1º", "art. 174"], dispositivos: [{ norma: "CTN", rotulo: "art. 174" }, { norma: "LC 214/2025", rotulo: "art. 1º" }] };
+    const n = pontuar(P(g), {
+      status: "respondida",
+      citacoes: [disp("art. 174, § 1º", "CTN", "prescreve", "1966-10-25"), disp("art. 1º", "CTN", "x", "1966-10-25"), disp("art. 9º", "EC 132/2023")],
+    });
+    expect(n).toMatchObject({ citadas: 3, corretas: 1, acerto: true });
+    expect(n.erradas.map((e) => e.motivo)).toEqual(["dispositivo fora do gabarito (art. 174)", "norma fora do gabarito (CTN ou LC 214/2025)"]);
+  });
+
   it("conta citação certa, errada, fora de vigência e por termo", () => {
     const n = pontuar(P({ normas: ["EC 132/2023"], rotulos: ["ADCT, art. 125"] }), {
       status: "respondida",

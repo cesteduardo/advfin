@@ -58,6 +58,7 @@ export function NavegacaoMesa({
   foto,
   perfilHref,
   hrefConsulta,
+  conversas,
 }: {
   nome: string;
   escritorio: string;
@@ -68,6 +69,8 @@ export function NavegacaoMesa({
   foto?: string | null;
   perfilHref?: string;
   hrefConsulta?: (id: string) => string;
+  /** Histórico de conversas no lugar das consultas recentes (na demonstração, salvo no navegador). */
+  conversas?: ReactNode;
 }) {
   const caminho = usePathname();
   const ativo = (href: string) => ativoEm(caminho, href);
@@ -105,26 +108,36 @@ export function NavegacaoMesa({
 
   return (
     <>
-      <aside id="mesa-menu" className="mesa-lateral" data-aberto={menu ? "" : undefined}>
+      <aside
+        id="mesa-menu"
+        className="mesa-lateral"
+        data-aberto={menu ? "" : undefined}
+        // Abrir uma conversa pode não mudar o caminho (só o ?conversa=), então a gaveta fecha no clique.
+        onClick={(e) => (e.target as HTMLElement).closest("a, [data-fecha-menu]") && setMenu(false)}
+      >
         <Marca href="/app" />
         <nav aria-label="Ferramentas">
           {LINKS.map(link)}
           {extras.map(link)}
           {dev && link({ href: "/app/dev", nome: "Laboratório", icone: "auditoria" })}
         </nav>
-        <p className="mesa-rotulo">Consultas recentes</p>
-        {recentes.length ? (
-          <ul>
-            {recentes.map((r) => (
-              <li key={r.id}>
-                <Dica texto={r.pergunta} classe="mesa-recente">
-                  {hrefConsulta ? <Link href={hrefConsulta(r.id)}>{r.pergunta}</Link> : r.pergunta}
-                </Dica>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="mesa-vazio">Suas perguntas aparecem aqui.</p>
+        {conversas ?? (
+          <>
+          <p className="mesa-rotulo">Consultas recentes</p>
+          {recentes.length ? (
+            <ul>
+              {recentes.map((r) => (
+                <li key={r.id}>
+                  <Dica texto={r.pergunta} classe="mesa-recente">
+                    {hrefConsulta ? <Link href={hrefConsulta(r.id)}>{r.pergunta}</Link> : r.pergunta}
+                  </Dica>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mesa-vazio">Suas perguntas aparecem aqui.</p>
+          )}
+          </>
         )}
         <div className="tema-linha">
           <span>Tema</span>
@@ -148,7 +161,7 @@ export function NavegacaoMesa({
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h11M4 17h16" /></svg>
         </button>
         <Marca href="/app" />
-        <Link href="/app/pesquisa" className="mesa-topo-botao" aria-label="Nova conversa" title={`Nova conversa · vigência ${hoje}`}>
+        <Link href="/app/pesquisa" className="mesa-topo-botao" onClick={() => window.dispatchEvent(new Event("advfin-nova-conversa"))} aria-label="Nova conversa" title={`Nova conversa · vigência ${hoje}`}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h8M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
         </Link>
       </header>

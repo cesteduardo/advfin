@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Seletor } from "@/components/ui/Seletor";
 import { CamposChave, useChave } from "@/components/app/ChaveAnthropic";
 import { PesquisaMesa, type TurnoSalvo } from "@/components/app/PesquisaMesa";
-import { guardarConversa, lerConversa } from "./conversas";
+import { NOVA_CONVERSA, guardarConversa, lerConversa, marcarConversaAtiva } from "./conversas";
 import { revisarComModelo, rodarLab } from "@/lib/pesquisa/laboratorio";
 import type { DocumentoAnexo, TurnoAnterior } from "@/lib/pesquisa/geracao";
 import { agora, alterar, euDe, novoId, useDemo } from "./estado";
@@ -69,15 +70,51 @@ export function PesquisaDemo() {
   const e = useDemo();
   const eu = e ? euDe(e) : null;
   // O caso vem pelo endereço (?caso=...) quando a pessoa clica em "Pesquisar neste caso".
-  // Pela barra do caso vem também a pergunta (?q=...); por uma conversa salva, ?conversa=...
+  // Pela barra do caso vem também a pergunta (?q=...); pelo histórico, ?conversa=...
+  // O endereço muda sem recarregar (menu lateral), então a conversa aberta acompanha.
+  const params = useSearchParams();
+  const busca = params.toString();
   const [casoInicial, setCasoInicial] = useState<string | undefined>(undefined);
   const [endereco, setEndereco] = useState<{ conversa: string; turnos?: TurnoSalvo[]; q?: string } | null>(null);
+  const aberta = useRef<string | null>(null);
+  // Conversa nova pedida com uma conversa no endereço: espera a navegação limpar o ?conversa=.
+  const esperaLimpar = useRef(false);
+  const [pedido, setPedido] = useState(0);
   useEffect(() => {
-    const u = new URLSearchParams(location.search);
-    const salva = u.get("conversa") ? lerConversa(u.get("conversa")!) : undefined;
-    setCasoInicial(salva?.caso ?? u.get("caso") ?? undefined);
-    setEndereco({ conversa: salva?.id ?? novoId(), turnos: salva?.turnos, q: salva ? undefined : (u.get("q") ?? undefined) });
+    const nova = () => {
+      aberta.current = null;
+      esperaLimpar.current = new URLSearchParams(location.search).has("conversa");
+      setPedido((n) => n + 1);
+    };
+    window.addEventListener(NOVA_CONVERSA, nova);
+    return () => window.removeEventListener(NOVA_CONVERSA, nova);
   }, []);
+  useEffect(() => {
+    const u = new URLSearchParams(busca);
+    const id = u.get("conversa");
+    if (id && esperaLimpar.current) return;
+    esperaLimpar.current = false;
+    // A própria conversa acabou de ganhar endereço (replaceState): nada a reabrir.
+    if (id && id === aberta.current) return;
+    const salva = id ? lerConversa(id) : undefined;
+    const conversa = salva?.id ?? novoId();
+    aberta.current = salva ? conversa : null;
+    setCasoInicial(salva?.caso ?? u.get("caso") ?? undefined);
+    setEndereco({ conversa, turnos: salva?.turnos, q: salva ? undefined : (u.get("q") ?? undefined) });
+  }, [busca, pedido]);
+  useEffect(() => {
+    marcarConversaAtiva(endereco?.conversa ?? null);
+  }, [endereco?.conversa]);
+  useEffect(() => () => marcarConversaAtiva(null), []);
+  /** Guarda a conversa e põe o endereço dela na barra, para recarregar sem perder. */
+  const guardar = (turnos: TurnoSalvo[]) => {
+    if (!endereco) return;
+    guardarConversa({ id: endereco.conversa, caso: casoDaConversa.current ?? casoInicial ?? null, turnos });
+    if (aberta.current !== endereco.conversa) {
+      aberta.current = endereco.conversa;
+      window.history.replaceState(null, "", `${location.pathname}?conversa=${encodeURIComponent(endereco.conversa)}`);
+    }
+  };
   const casoDaConversa = useRef<string | null>(null);
 
   const executar = async (pergunta: string, data: string, caso?: string | null, documentos: DocumentoAnexo[] = [], historico: TurnoAnterior[] = []) => {
@@ -104,7 +141,7 @@ export function PesquisaDemo() {
         key={endereco.conversa}
         turnosIniciais={endereco.turnos}
         perguntaInicial={endereco.q}
-        aoMudar={(turnos) => guardarConversa({ id: endereco.conversa, caso: casoDaConversa.current ?? casoInicial ?? null, turnos })}
+        aoMudar={guardar}
         executar={executar}
         falhaRede="Não foi possível montar a resposta neste navegador."
         dataInicial={vigencia}

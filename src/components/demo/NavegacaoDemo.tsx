@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { NavegacaoMesa } from "@/components/app/NavegacaoMesa";
 import { euDe, useDemo } from "./estado";
+import { ConversasLateral } from "./HistoricoConversas";
 
 /** Menu da demonstração: a pessoa entra como Titular, então vê Casos e Escritório além das ferramentas. */
 export function NavegacaoDemo() {
@@ -16,6 +17,7 @@ export function NavegacaoDemo() {
       perfilHref={e ? "/app/perfil" : undefined}
       recentes={(e?.consultas ?? []).slice(0, 5).map((c) => ({ id: c.id, pergunta: c.pergunta }))}
       dev={false}
+      conversas={e ? <ConversasLateral /> : undefined}
       extras={
         e
           ? [

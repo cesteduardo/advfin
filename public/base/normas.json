@@ -49,9 +49,9 @@
   "vigenciaInicio": "2026-01-13",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 327,
-  "hash": "3490052801e0",
-  "partes": 2
+  "dispositivos": 189,
+  "hash": "6b1f568f64a5",
+  "partes": 1
  },
  {
   "id": "decreto-12955-2026",
@@ -85,8 +85,8 @@
   "vigenciaInicio": "2026-08-27",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 18,
-  "hash": "372e6f752b39",
+  "dispositivos": 16,
+  "hash": "2977df8e4125",
   "partes": 1
  },
  {
@@ -697,8 +697,8 @@
   "vigenciaInicio": "2026-01-08",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 58,
-  "hash": "552750c816d8",
+  "dispositivos": 54,
+  "hash": "7769b6462341",
   "partes": 1
  },
  {
@@ -715,8 +715,8 @@
   "vigenciaInicio": "2025-11-26",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 10,
-  "hash": "cc8ac21e12ef",
+  "dispositivos": 6,
+  "hash": "3f4c05581e8f",
   "partes": 1
  },
  {
@@ -751,8 +751,8 @@
   "vigenciaInicio": "2023-09-20",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 25,
-  "hash": "5d058df8b88c",
+  "dispositivos": 16,
+  "hash": "d8ba49a34d82",
   "partes": 1
  },
  {
@@ -823,8 +823,8 @@
   "vigenciaInicio": "2001-08-24",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 106,
-  "hash": "3ecfb0ca87f2",
+  "dispositivos": 103,
+  "hash": "98a407972387",
   "partes": 1
  },
  {
@@ -877,8 +877,8 @@
   "vigenciaInicio": "1997-12-10",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 77,
-  "hash": "9226513049ab",
+  "dispositivos": 74,
+  "hash": "4b5ce2860a52",
   "partes": 1
  },
  {
@@ -913,8 +913,8 @@
   "vigenciaInicio": "2009-05-27",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 136,
-  "hash": "d1b5ef31c775",
+  "dispositivos": 71,
+  "hash": "00a77deeca65",
   "partes": 1
  },
  {
@@ -931,8 +931,8 @@
   "vigenciaInicio": "2023-12-12",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 49,
-  "hash": "80a4ff88cdca",
+  "dispositivos": 48,
+  "hash": "d3768900314b",
   "partes": 1
  },
  {
@@ -949,8 +949,8 @@
   "vigenciaInicio": "2023-12-29",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 24,
-  "hash": "69f4282e1ed6",
+  "dispositivos": 23,
+  "hash": "a2d4d66d45c5",
   "partes": 1
  },
  {
@@ -985,8 +985,8 @@
   "vigenciaInicio": "2022-01-04",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 3,
-  "hash": "081501d1651a",
+  "dispositivos": 2,
+  "hash": "5693d298b49a",
   "partes": 1
  },
  {
@@ -1021,8 +1021,8 @@
   "vigenciaInicio": "2022-06-23",
   "vigenciaProvisoria": true,
   "curadoria": "em_revisao",
-  "dispositivos": 20,
-  "hash": "505a2e25100c",
+  "dispositivos": 12,
+  "hash": "9f6659c72c2d",
   "partes": 1
  },
  {

@@ -144,6 +144,14 @@ export async function reconstruirIndice(pasta = PASTA_BASE) {
   return saida;
 }
 
+/** Nome de destino que o leitor dá ao texto inserido ("LC 214/2025", "Lei 5.172/1966", "DL 1.598/1977"). */
+const milhar = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, ".");
+const NA_BASE = new Set(
+  CATALOGO.filter((n) => ["LC", "LEI", "DECRETO_LEI"].includes(n.tipo) && (n.esfera ?? "federal") === "federal").map(
+    (n) => `${n.tipo === "LC" ? "LC" : n.tipo === "LEI" ? "Lei" : "DL"} ${milhar(n.numero)}/${n.ano}`,
+  ),
+);
+
 async function principal() {
   const { values: a } = parseArgs({ options: { grupo: { type: "string", default: "todas" }, pasta: { type: "string" }, fonte: { type: "string" }, normas: { type: "string" } } });
   const grupos = a.grupo === "todas" ? ["reforma", "federal", "apoio"] : a.grupo.split(",");
@@ -163,7 +171,12 @@ async function principal() {
     try {
       const chave = meta.url ?? meta.pagina ?? meta.arquivo;
       if (!paginas.has(chave)) paginas.set(chave, await abrir(meta, a.pasta));
-      const { lista } = lerNorma(paginas.get(chave), meta);
+      const { lista: lida } = lerNorma(paginas.get(chave), meta);
+      // Texto atualizado da Câmara: o que a norma insere em outra que já está na base (LC 227 →
+      // LC 214, CTN, Lei 9.430...) já aparece, atualizado, na própria norma de destino. Repetido
+      // aqui, disputaria a busca com o original e levaria a citar "LC 227, LC 214 art. 517" em vez
+      // de "LC 214, art. 517". Fica só o que vai para norma fora da base.
+      const lista = meta.fonte === "camara" ? lida.filter((x) => !(x.citado && x.destino && NA_BASE.has(x.destino))) : lida;
       if (lista.length === 0) throw new Error("nenhum artigo lido: a página mudou ou não é o texto da norma");
       const { id, dispositivos, partes } = montarNorma(meta, lista);
       const antiga = porId.get(id);

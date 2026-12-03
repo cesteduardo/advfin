@@ -108,10 +108,10 @@ Deputados abre: a **Legislação Informatizada** (`www2.camara.leg.br/legin`) pu
 atualizado" de cada norma, com as alterações já incorporadas, a redação antiga retirada e uma nota
 de alteração ao lado de cada dispositivo. É fonte oficial e entra no catálogo com `fonte: "camara"`.
 
-Entraram 22 normas (60 no total, 10.172 dispositivos):
+Entraram 22 normas (60 no total, 9.933 dispositivos):
 
-- **Reforma**: LC 227/2026 (182 artigos próprios e 145 dispositivos que ela insere na LC 214, no
-  CTN, na LC 123, na Lei 9.430 e em outras), Regulamento da CBS (Decreto 12.955/2026, 620 artigos,
+- **Reforma**: LC 227/2026 (182 artigos próprios; o que ela insere na LC 214, no CTN, na LC 123 e
+  na Lei 9.430 já está nessas normas), Regulamento da CBS (Decreto 12.955/2026, 620 artigos,
   já com as alterações dos Decretos 13.075, 13.133 e 13.194/2026) e LC 235/2026;
 - **federal**: LC 225/2026, Lei 15.270/2025, Decreto 7.574/2011, Lei 14.689/2023, Lei 8.397/1992,
   LC 7/1970, LC 70/1991, MP 2.158-35/2001, DL 1.598/1977, Leis 8.981/1995, 9.532/1997,
@@ -146,3 +146,17 @@ o Regulamento do IBS (Resolução CGIBS 6/2026, no portal do Comitê Gestor, blo
 Ato Conjunto RFB/CGIBS 1/2025, ICMS e ISS de São Paulo e a jurisprudência. Os portais da Sefaz-SP,
 da Prefeitura de SP e do CGIBS recusam o ambiente de nuvem; dá para salvar as páginas no Mac e
 rodar com `--pasta`.
+
+**Busca.** Com mais normas, a disputa no ranking muda. Para que a norma própria do assunto ganhe,
+`TEMAS` (`src/lib/pesquisa/base-ampliada.ts`) passou a apontar Comitê Gestor/ITCMD → LC 227,
+devedor contumaz → LC 225, altas rendas e dividendos → Lei 15.270, cautelar fiscal, voto de
+qualidade, ITR, subvenções, fundos e trusts, DIFAL e ICMS de combustíveis; e os anos da transição
+(2026 a 2033), "ano-teste", "regimes diferenciados" e "alíquota de referência" levam à Reforma.
+O texto que a norma da Câmara insere em outra já presente na base não é gravado de novo (a LC 214,
+o CTN e a Lei 9.430 da base já trazem esse texto atualizado), para não citar "LC 227, LC 214 art.
+517" no lugar de "LC 214, art. 517".
+
+Avaliação sem IA (189 perguntas): precisão de citação 46,1% → 47,0%, fonte certa entre as
+enviadas à IA 75,4% → 76,6%, abstenção fora do escopo 31,8% → 36,4%. Perguntas de controle: a
+precisão ficou igual (6 de 12); a fonte certa entre as enviadas caiu de 9 para 8 de 12.
+Relatórios: `avaliacao/resultados/linha-de-base-2026-12-03-*.md`.

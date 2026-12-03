@@ -8,6 +8,7 @@ import { CampoData } from "@/components/ui/CampoData";
 import { Seletor } from "@/components/ui/Seletor";
 import { ROTULO_NIVEL } from "@/lib/auth/niveis";
 import { alterar, apagarDemo, euDe, useDemo } from "./estado";
+import { zerarRoteiro } from "./roteiro";
 
 const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
 
@@ -165,7 +166,7 @@ export function PerfilDemo() {
             <div className="mesa-form-pe inicio">
               {confirmando ? (
                 <>
-                  <button type="button" className="mesa-botao perigo" onClick={apagarDemo}>Sim, apagar tudo</button>
+                  <button type="button" className="mesa-botao perigo" onClick={() => { zerarRoteiro(); apagarDemo(); }}>Sim, apagar tudo</button>
                   <button type="button" className="mesa-botao secundario" onClick={() => setConfirmando(false)}>Cancelar</button>
                 </>
               ) : (

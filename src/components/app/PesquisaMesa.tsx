@@ -170,6 +170,7 @@ export function PesquisaMesa({
   turnosIniciais,
   aoMudar,
   perguntaInicial,
+  sugestoes = SUGESTOES,
   conectarIa,
   revisarDitado,
 }: {
@@ -207,6 +208,8 @@ export function PesquisaMesa({
   aoMudar?: (turnos: TurnoSalvo[]) => void;
   /** Pergunta que já vai sozinha ao abrir (ex.: a barra do caso). */
   perguntaInicial?: string;
+  /** Perguntas de exemplo da tela inicial (a demonstração sem IA usa as que a busca literal responde bem). */
+  sugestoes?: string[];
 }) {
   const [pergunta, setPergunta] = useState("");
   const [anexos, setAnexos] = useState<Anexo[]>([]);
@@ -620,7 +623,7 @@ export function PesquisaMesa({
         {opcoes}
         {abaixoDoCampo}
         <div className="pesquisa-sugestoes" role="list" aria-label="Sugestões de pergunta">
-          {SUGESTOES.map((sug, i) => (
+          {sugestoes.map((sug, i) => (
             <button type="button" role="listitem" key={sug} className="pesquisa-sugestao" style={{ "--i": i } as CSSProperties} onClick={() => enviar(sug)}>
               <Icone nome="pesquisa" />
               <span>{sug}</span>

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, type CSSProperties, type FormEvent } from "react";
+import { useEffect, useState, type CSSProperties, type FormEvent } from "react";
 import { Cabeca } from "@/components/app/Cabeca";
 import { Avatar } from "@/components/app/NavegacaoMesa";
 import { Seletor } from "@/components/ui/Seletor";
@@ -11,6 +11,8 @@ import { alterar, agora, euDe, nomeDe, novoId, useDemo } from "./estado";
 import { useConversas } from "./conversas";
 import { Icone } from "@/components/app/Icone";
 import { useAviso } from "./PerfilDemo";
+import { marcarPasso } from "./roteiro";
+import { CASO_EXEMPLO } from "./exemplo";
 
 const dia = (s: string) => new Date(s).toLocaleDateString("pt-BR");
 const quando = (s: string) => new Date(s).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
@@ -23,6 +25,14 @@ export function CasosDemo() {
   const [aviso, avisar] = useAviso();
   const conversasTodas = useConversas();
   const router = useRouter();
+  // O roteiro de teste chega com ?caso=…: o caso já abre.
+  useEffect(() => {
+    const id = new URLSearchParams(location.search).get("caso");
+    if (id) setAberto(id);
+  }, []);
+  useEffect(() => {
+    if (aberto === CASO_EXEMPLO) marcarPasso("caso");
+  }, [aberto]);
   if (!e) return null;
   const eu = euDe(e);
   const caso = e.casos.find((c) => c.id === aberto);

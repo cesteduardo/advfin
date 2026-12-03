@@ -8,7 +8,8 @@ import { PesquisaMesa, type TurnoSalvo } from "@/components/app/PesquisaMesa";
 import { NOVA_CONVERSA, guardarConversa, lerConversa, marcarConversaAtiva } from "./conversas";
 import { revisarComModelo, rodarLab } from "@/lib/pesquisa/laboratorio";
 import type { DocumentoAnexo, TurnoAnterior } from "@/lib/pesquisa/geracao";
-import { agora, alterar, euDe, novoId, useDemo } from "./estado";
+import { agora, alterar, chamadoDe, euDe, novoId, useDemo } from "./estado";
+import { marcarPasso } from "./roteiro";
 
 const STATUS: Record<string, string> = { respondida: "Respondida", conversa: "Conversa sem fonte", bloqueada_citacao: "Bloqueada pelo verificador", sem_resultado: "Sem dispositivos", erro: "Erro" };
 
@@ -21,6 +22,14 @@ const MODOS: { id: Modo; nome: string }[] = [
 ];
 
 const GUARDA_MODO = "advfin-demo-resposta";
+
+/** Sem IA, a busca é literal: estas são perguntas que ela responde com o dispositivo certo. */
+const SUGESTOES_SEM_IA = [
+  "Qual a alíquota da CBS e do IBS em 2026?",
+  "Qual a alíquota da CBS em 2027?",
+  "Como fica a alíquota do ICMS de 2029 a 2032?",
+  "O que é a Cesta Básica Nacional de Alimentos?",
+];
 
 /** Pesquisa da demonstração: mesma mesa do app, com a resposta montada no navegador. */
 export function PesquisaDemo() {
@@ -124,6 +133,7 @@ export function PesquisaDemo() {
     }
     casoDaConversa.current = caso ?? null;
     const desfecho = (await rodarLab({ pergunta, data, modo, chave: c.chave.trim(), modelo: c.modelo, documentos, historico })).desfecho;
+    marcarPasso("pesquisa");
     {
       alterar(
         (x) => ({ ...x, consultas: [{ id: novoId(), pergunta, data, caso: caso ?? null, status: STATUS[desfecho.status] ?? desfecho.status, criadoEm: agora() }, ...x.consultas].slice(0, 200) }),
@@ -147,7 +157,8 @@ export function PesquisaDemo() {
         dataInicial={vigencia}
         casos={e?.casos.map((x) => ({ id: x.id, titulo: x.titulo }))}
         casoInicial={casoInicial && e?.casos.some((x) => x.id === casoInicial) ? casoInicial : ""}
-        nome={eu?.nome.split(" ")[0]}
+        nome={eu ? chamadoDe(eu.nome) : undefined}
+        sugestoes={modo === "extrativo" ? SUGESTOES_SEM_IA : undefined}
         minimo={modo === "extrativo" ? 8 : 2}
         conectarIa={modo === "extrativo" ? ligarIa : undefined}
         revisarDitado={modo !== "extrativo" && modo !== "groq" && c.lembrar && c.chave.trim() ? (t) => revisarComModelo(modo, c.chave.trim(), c.modelo, t) : undefined}
@@ -163,10 +174,11 @@ export function PesquisaDemo() {
             <div className="demo-ia-desligada" role="note">
               <span aria-hidden="true" />
               <p>
-                <strong>IA desligada.</strong> Agora eu só busco trechos das normas da Reforma: não converso nem respondo a outros assuntos.
+                <strong>Modo literal.</strong> Nesta versão de teste, a resposta traz o trecho exato da norma, sem redação por IA. A resposta redigida, com
+                a mesma verificação de fonte, entra no beta.
               </p>
-              <button type="button" className="mesa-botao" onClick={ligarIa}>
-                Ligar a IA grátis
+              <button type="button" className="mesa-botao secundario" onClick={ligarIa}>
+                Tenho uma chave de IA
               </button>
             </div>
           ) : (

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { NavegacaoDemo } from "@/components/demo/NavegacaoDemo";
 import { Portao } from "@/components/demo/Portao";
+import { RoteiroFaixa } from "@/components/demo/roteiro";
 import "@/styles/mesa.css";
 import "@/styles/celular.css";
 import "@/styles/tema.css";
@@ -14,7 +14,7 @@ import { TemaApp } from "@/components/app/Tema";
  * inteiro fica no localStorage do navegador (components/demo/estado.ts).
  */
 export const metadata: Metadata = {
-  title: "Demonstração — AdvFin",
+  title: "Versão de teste — AdvFin",
   robots: { index: false, follow: false },
 };
 
@@ -25,15 +25,7 @@ export default function LayoutDemo({ children }: { children: React.ReactNode }) 
       <div className="mesa">
         <NavegacaoDemo />
         <main className="mesa-principal" id="conteudo">
-          <p className="alerta aviso demo-faixa">
-            <strong>Demonstração.</strong>{" "}
-            <span className="demo-faixa-longa">
-              Você entra como Titular, com acesso de administrador. Tudo fica salvo só neste navegador, e a base tem 9 dispositivos
-              ainda não conferidos: nada aqui serve para parecer.
-            </span>
-            <span className="demo-faixa-curta">Salva só neste navegador; não serve para parecer.</span>{" "}
-            <Link href="/lab">Laboratório do chat</Link>
-          </p>
+          <RoteiroFaixa />
           <Portao>{children}</Portao>
         </main>
       </div>

@@ -4,21 +4,65 @@ import { useState, type FormEvent, type ReactNode } from "react";
 import { Seletor } from "@/components/ui/Seletor";
 import { Simbolo } from "@/components/app/Marca";
 import { criarDemo, useDemo } from "./estado";
+import { criarVisita } from "./exemplo";
+import { PASSOS } from "./roteiro";
 
 const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
 
 /**
- * Na primeira visita, antes de tudo, a pessoa cria o próprio perfil e o do escritório e entra
- * como Titular. Depois disso, a demonstração abre direto, com os dados guardados no navegador.
+ * Na primeira visita, a pessoa entra num escritório de exemplo com um toque (só o nome, se
+ * quiser) ou cria o próprio do zero. Depois disso, a demonstração abre direto, com os dados
+ * guardados no navegador.
  */
 export function Portao({ children }: { children: ReactNode }) {
   const e = useDemo();
+  const [doZero, setDoZero] = useState(false);
   if (e === undefined) return <div className="demo-carregando" aria-hidden="true" />;
-  if (e === null) return <Cadastro />;
+  if (e === null) return doZero ? <Cadastro voltar={() => setDoZero(false)} /> : <Boasvindas doZero={() => setDoZero(true)} />;
   return <>{children}</>;
 }
 
-function Cadastro() {
+function Boasvindas({ doZero }: { doZero: () => void }) {
+  const entrar = (ev: FormEvent<HTMLFormElement>) => {
+    ev.preventDefault();
+    criarVisita(String(new FormData(ev.currentTarget).get("nome") ?? "").trim().slice(0, 60));
+  };
+  return (
+    <div className="demo-cadastro boasvindas mesa-entra">
+      <form className="mesa-cartao" onSubmit={entrar}>
+        <p className="mesa-autor">
+          <Simbolo /> AdvFin · versão de teste
+        </p>
+        <h2>
+          A IA do tributarista, com a norma ao lado.
+          <span>Teste em uns 5 minutos, sem cadastro.</span>
+        </h2>
+        <p>
+          Você entra num escritório de exemplo, com um caso de uma distribuidora de alimentos na transição para IBS e CBS. Um roteiro curto
+          mostra o essencial; depois, fique à vontade para perguntar o que quiser.
+        </p>
+        <ol className="boasvindas-passos">
+          {PASSOS.map((p) => (
+            <li key={p.id}>{p.titulo}</li>
+          ))}
+        </ol>
+        <div className="campo">
+          <label htmlFor="v-nome">Como quer ser chamado? (opcional)</label>
+          <input id="v-nome" name="nome" autoComplete="given-name" placeholder="Ex.: Dra. Helena" maxLength={60} />
+        </div>
+        <div className="mesa-form-pe boasvindas-pe">
+          <button type="button" className="boasvindas-zero" onClick={doZero}>
+            Prefiro criar o meu escritório do zero
+          </button>
+          <button className="mesa-botao">Entrar na versão de teste</button>
+        </div>
+        <p className="mesa-nota">Dados fictícios, salvos só neste navegador. Nenhum dado seu é enviado.</p>
+      </form>
+    </div>
+  );
+}
+
+function Cadastro({ voltar }: { voltar: () => void }) {
   const [erro, setErro] = useState<string | null>(null);
   const enviar = (ev: FormEvent<HTMLFormElement>) => {
     ev.preventDefault();
@@ -84,7 +128,10 @@ function Cadastro() {
             <small>Três pessoas fictícias, uma de cada nível, para ver pessoas, níveis e casos funcionando.</small>
           </span>
         </label>
-        <div className="mesa-form-pe">
+        <div className="mesa-form-pe boasvindas-pe">
+          <button type="button" className="boasvindas-zero" onClick={voltar}>
+            Voltar ao escritório de exemplo
+          </button>
           <button className="mesa-botao">Criar e entrar</button>
         </div>
       </form>

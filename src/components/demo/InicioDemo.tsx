@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AgendaReforma } from "@/components/app/AgendaReforma";
 import { Icone, type NomeIcone } from "@/components/app/Icone";
-import { euDe, useDemo } from "./estado";
+import { chamadoDe, euDe, useDemo } from "./estado";
+import { RoteiroCartao } from "./roteiro";
 
 const quando = (s: string) => new Date(s).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" });
 
@@ -23,7 +24,7 @@ export function InicioDemo() {
     setHojeTxt(agora.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Sao_Paulo" }));
   }, []);
   if (!e) return null;
-  const primeiro = euDe(e).nome.split(" ")[0];
+  const primeiro = chamadoDe(euDe(e).nome);
   const semana = Date.now() - 7 * 86_400_000;
   const convites = e.pessoas.filter((p) => p.situacao === "convidado").length;
   const numeros: { rotulo: string; valor: number; nota: string; href: string; icone: NomeIcone }[] = [
@@ -44,6 +45,8 @@ export function InicioDemo() {
           <Icone nome="pesquisa" /> Abrir o chat
         </Link>
       </header>
+
+      <RoteiroCartao />
 
       <div className="inicio-numeros">
         {numeros.map((n, i) => (

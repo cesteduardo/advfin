@@ -146,3 +146,9 @@ export function criarDemo(d: { nome: string; email: string; cargo: string; oab: 
 
 export const euDe = (e: EstadoDemo) => e.pessoas.find((p) => p.id === e.eu)!;
 export const nomeDe = (e: EstadoDemo, id: string) => e.pessoas.find((p) => p.id === id)?.nome ?? "ex-membro";
+
+/** Como chamar a pessoa na saudação: o primeiro nome, ou "Dra. Helena" quando vem com tratamento. */
+export function chamadoDe(nome: string) {
+  const p = nome.trim().split(/\s+/);
+  return /^(dra?|prof[ae]?|sra?)\.?$/i.test(p[0] ?? "") && p[1] ? `${p[0]} ${p[1]}` : (p[0] ?? "");
+}

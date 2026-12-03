@@ -9,7 +9,7 @@ import { pesquisar, type DesfechoPesquisa, type Diagnostico } from "./orquestrad
 import { MAX_DOCUMENTOS, MAX_TEXTO_DOCUMENTO, type DocumentoAnexo } from "./geracao";
 
 const Pedido = z.object({
-  pergunta: z.string().trim().min(8, "Escreva a pergunta com um pouco mais de contexto.").max(2000),
+  pergunta: z.string().trim().min(8, "Escreva a pergunta com um pouco mais de contexto.").max(20000),
   data: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   caso: z.string().uuid().nullable().optional(),
   documentos: z

@@ -524,7 +524,6 @@ export function PesquisaMesa({
           }
         }}
         placeholder={revisando ? "Revisando a ortografia…" : ditado.transcrevendo ? "Transcrevendo o que você disse…" : ditado.ouvindo ? "Pode falar, estou ouvindo…" : turnos.length ? "Responder ou perguntar outra coisa…" : "Pergunte sobre a transição…"}
-        maxLength={2000}
       />
       <div className="mesa-campo-pe">
         <span className="compositor-esq">
@@ -902,8 +901,7 @@ function TurnoChat({
             ref={caixa}
             rows={2}
             value={rascunho}
-            maxLength={2000}
-            onChange={(e) => setRascunho(e.target.value)}
+                onChange={(e) => setRascunho(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === "Escape") {
                 setEditando(false);

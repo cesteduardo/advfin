@@ -21,7 +21,6 @@ export function PerguntaCaso({ caso }: { caso: string }) {
       <textarea
         id="caso-q"
         rows={1}
-        maxLength={2000}
         value={q}
         onChange={(e) => setQ(e.target.value)}
         placeholder="Pergunte sobre este caso…"

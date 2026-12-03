@@ -207,6 +207,19 @@ export async function recuperarAmpliada(pergunta: string, data: string, limite =
   return ordem.map(({ d, nota, a }, i): Trecho => ({ ...d, ref: `D${i + 1}`, aderencia: Math.round(a * 100) / 100, relevancia: nota < base ? 0 : Math.round(((nota - base) / Math.max(1e-9, topo - base)) * 100) / 100 }));
 }
 
+/** Um dispositivo pelo id da norma no índice e pelo rótulo (respostas prontas da demonstração). */
+export async function carregarDispositivo(normaId: string, rotulo: string, buscar: typeof fetch = fetch): Promise<Omit<Trecho, "ref"> | null> {
+  const ix = await carregarIndice(buscar);
+  const n = ix?.normas.find((x) => x.id === normaId);
+  if (!ix || !n) return null;
+  for (const p of ix.partes) {
+    if (p.norma !== normaId) continue;
+    const d = (await carregarParte(p.arquivo, buscar)).find((x) => x.rotulo === rotulo);
+    if (d) return { id: d.id, norma: n.norma, ementa: n.ementa, url: n.url, rotulo: d.rotulo, texto: d.texto, vigenciaInicio: n.vigenciaInicio, vigenciaFim: null, curadoria: "em_revisao", origem: "ingestao" };
+  }
+  return null;
+}
+
 /** Só para testes: esquece índice e partes já baixados. */
 export function _limparCache() {
   indice = null;

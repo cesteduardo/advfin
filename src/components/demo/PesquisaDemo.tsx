@@ -7,6 +7,7 @@ import { CamposChave, useChave } from "@/components/app/ChaveAnthropic";
 import { PesquisaMesa, type TurnoSalvo } from "@/components/app/PesquisaMesa";
 import { NOVA_CONVERSA, guardarConversa, lerConversa, marcarConversaAtiva } from "./conversas";
 import { revisarComModelo, rodarLab } from "@/lib/pesquisa/laboratorio";
+import { acharRespostaPronta, responderPronta } from "@/lib/pesquisa/respostas-prontas";
 import type { DocumentoAnexo, TurnoAnterior } from "@/lib/pesquisa/geracao";
 import { agora, alterar, chamadoDe, euDe, novoId, useDemo } from "./estado";
 import { marcarPasso } from "./roteiro";
@@ -23,12 +24,12 @@ const MODOS: { id: Modo; nome: string }[] = [
 
 const GUARDA_MODO = "advfin-demo-resposta";
 
-/** Sem IA, a busca é literal: estas são perguntas que ela responde com o dispositivo certo. */
+/** Sem IA, as sugestões são perguntas com resposta pronta (redigida e conferida na base). */
 const SUGESTOES_SEM_IA = [
-  "Qual a alíquota da CBS e do IBS em 2026?",
-  "Qual a alíquota da CBS em 2027?",
-  "Como fica a alíquota do ICMS de 2029 a 2032?",
-  "O que é a Cesta Básica Nacional de Alimentos?",
+  "O que muda em 2027?",
+  "Advogados têm redução no IBS e na CBS?",
+  "Como funciona o split payment na Reforma?",
+  "Quais alimentos têm alíquota zero?",
 ];
 
 /** Pesquisa da demonstração: mesma mesa do app, com a resposta montada no navegador. */
@@ -132,7 +133,9 @@ export function PesquisaDemo() {
       return { status: "invalida" as const, mensagem: `Cole ${quem} no quadro abaixo do campo, ou volte ao modo sem IA.` };
     }
     casoDaConversa.current = caso ?? null;
-    const desfecho = (await rodarLab({ pergunta, data, modo, chave: c.chave.trim(), modelo: c.modelo, documentos, historico })).desfecho;
+    // Sem IA, as perguntas frequentes têm resposta pronta, conferida pelo mesmo verificador.
+    const pronta = modo === "extrativo" && !documentos.length ? acharRespostaPronta(pergunta) : null;
+    const desfecho = (pronta && (await responderPronta(pronta, data))) || (await rodarLab({ pergunta, data, modo, chave: c.chave.trim(), modelo: c.modelo, documentos, historico })).desfecho;
     marcarPasso("pesquisa");
     {
       alterar(
@@ -159,7 +162,7 @@ export function PesquisaDemo() {
         casoInicial={casoInicial && e?.casos.some((x) => x.id === casoInicial) ? casoInicial : ""}
         nome={eu ? chamadoDe(eu.nome) : undefined}
         sugestoes={modo === "extrativo" ? SUGESTOES_SEM_IA : undefined}
-        minimo={modo === "extrativo" ? 8 : 2}
+        minimo={2}
         conectarIa={modo === "extrativo" ? ligarIa : undefined}
         revisarDitado={modo !== "extrativo" && modo !== "groq" && c.lembrar && c.chave.trim() ? (t) => revisarComModelo(modo, c.chave.trim(), c.modelo, t) : undefined}
         notaAnexos={modo === "extrativo" ? "Sem IA, o texto do anexo é lido mas não entra na resposta. Escolha um modelo em Resposta para ele ser considerado." : undefined}
@@ -174,8 +177,8 @@ export function PesquisaDemo() {
             <div className="demo-ia-desligada" role="note">
               <span aria-hidden="true" />
               <p>
-                <strong>Modo literal.</strong> Nesta versão de teste, a resposta traz o trecho exato da norma, sem redação por IA. A resposta redigida, com
-                a mesma verificação de fonte, entra no beta.
+                <strong>Versão de teste.</strong> As perguntas frequentes da Reforma e do contencioso têm resposta redigida, com cada citação conferida na
+                base; as demais trazem o trecho literal da norma. A IA que redige qualquer resposta entra no beta.
               </p>
               <button type="button" className="mesa-botao secundario" onClick={ligarIa}>
                 Tenho uma chave de IA

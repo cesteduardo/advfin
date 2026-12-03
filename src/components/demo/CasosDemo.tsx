@@ -65,7 +65,7 @@ export function CasosDemo() {
       const form = ev.currentTarget;
       const texto = String(new FormData(form).get("nota") ?? "").trim();
       if (!texto) return avisar("Escreva a nota antes de salvar.");
-      const nota = { id: novoId(), autor: eu.id, texto: texto.slice(0, 4000), criadoEm: agora() };
+      const nota = { id: novoId(), autor: eu.id, texto, criadoEm: agora() };
       alterar((x) => ({ ...x, casos: x.casos.map((c) => (c.id === caso.id ? { ...c, notas: [...(c.notas ?? []), nota] } : c)) }), "nota_caso", caso.titulo);
       form.reset();
     };
@@ -81,7 +81,6 @@ export function CasosDemo() {
             id="caso-q"
             name="q"
             rows={1}
-            maxLength={2000}
             placeholder="Pergunte sobre este caso…"
             onKeyDown={(ev) => {
               if (ev.key === "Enter" && !ev.shiftKey) {
@@ -159,7 +158,7 @@ export function CasosDemo() {
             )}
             <form className="caso-nota-nova" onSubmit={anotar}>
               <label htmlFor="nota" className="so-leitor">Nova nota</label>
-              <textarea id="nota" name="nota" rows={2} maxLength={4000} placeholder="Escreva uma nota para a equipe… (só texto; documentos ficam fora, por sigilo)" />
+              <textarea id="nota" name="nota" rows={2} placeholder="Escreva uma nota para a equipe… (só texto; documentos ficam fora, por sigilo)" />
               <div className="mesa-form-pe"><button className="mesa-botao">Salvar nota</button></div>
             </form>
           </section>

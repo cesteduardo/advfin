@@ -1,6 +1,7 @@
 "use client";
 
 import { rodarLab } from "@/lib/pesquisa/laboratorio";
+import { acharRespostaPronta, responderPronta } from "@/lib/pesquisa/respostas-prontas";
 import { guardarConversa } from "./conversas";
 import { alterar, criarDemo, novoId, type EstadoDemo } from "./estado";
 
@@ -13,8 +14,8 @@ import { alterar, criarDemo, novoId, type EstadoDemo } from "./estado";
 export const CASO_EXEMPLO = "caso-exemplo";
 
 const PERGUNTAS_DO_CASO = [
-  "O que é a Cesta Básica Nacional de Alimentos?",
-  "Qual a alíquota da CBS em 2027?",
+  "Quais alimentos têm alíquota zero?",
+  "O que muda em 2027?",
 ];
 
 const diasAtras = (n: number, h = 10) => {
@@ -108,7 +109,8 @@ async function semearConversas() {
   const data = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
   for (const [i, pergunta] of PERGUNTAS_DO_CASO.entries()) {
     try {
-      const { desfecho } = await rodarLab({ pergunta, data, modo: "extrativo", chave: "", documentos: [], historico: [] });
+      const pronta = acharRespostaPronta(pergunta);
+      const desfecho = (pronta && (await responderPronta(pronta, data))) || (await rodarLab({ pergunta, data, modo: "extrativo", chave: "", documentos: [], historico: [] })).desfecho;
       const quando = diasAtras(4 - i * 2, 14);
       guardarConversa({
         id: novoId(),

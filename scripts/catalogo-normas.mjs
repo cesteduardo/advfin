@@ -24,6 +24,10 @@ const P = "https://www.planalto.gov.br/ccivil_03";
 const RECEITA = "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action";
 const SEFAZ_SP = "https://legislacao.fazenda.sp.gov.br/";
 const PREFEITURA_SP = "https://legislacao.prefeitura.sp.gov.br/";
+// Legislação Informatizada da Câmara dos Deputados: "texto atualizado" (normaatualizada), com as
+// alterações já incorporadas e as notas de alteração. Usada quando o Planalto não abre (o ambiente
+// de nuvem padrão recusa o Planalto). fonte: "camara" liga o leitor das notas da Câmara.
+const CAMARA = "https://www2.camara.leg.br/legin/fed";
 
 export const CATALOGO = [
   // ── Reforma Tributária ──
@@ -38,6 +42,26 @@ export const CATALOGO = [
     tipo: "LC", numero: "214", ano: "2025", publicada: "2025-01-16",
     ementa: "Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS).",
     url: `${P}/leis/lcp/lcp214.htm`,
+  },
+
+  // ── Reforma Tributária: regulamentação (Câmara, texto atualizado) ──
+  {
+    grupo: "reforma", fonte: "camara", arquivo: "leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html",
+    tipo: "LC", numero: "227", ano: "2026", publicada: "2026-01-13", apelido: "LC 227/2026 (Comitê Gestor do IBS)",
+    ementa: "Institui o Comitê Gestor do IBS (CGIBS); dispõe sobre o processo administrativo tributário do IBS e a distribuição do produto da arrecadação do IBS; institui normas gerais do ITCMD; altera o CTN, a LC 214/2025, a LC 87/1996, a LC 123/2006, a Lei 9.430/1996 e o Decreto 70.235/1972, entre outras.",
+    url: `${CAMARA}/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "reforma", fonte: "camara", arquivo: "decreto-12955-29-abril-2026-799019-normaatualizada-pe.html",
+    tipo: "DECRETO", numero: "12955", ano: "2026", publicada: "2026-04-29", apelido: "Regulamento da CBS (Decreto 12.955/2026)",
+    ementa: "Regulamenta a Contribuição Social sobre Bens e Serviços (CBS). O Livro I traz as disposições comuns ao IBS e à CBS.",
+    url: `${CAMARA}/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html`,
+  },
+  {
+    grupo: "reforma", fonte: "camara", arquivo: "leicomplementar-235-27-agosto-2026-799870-normaatualizada-pl.html",
+    tipo: "LC", numero: "235", ano: "2026", publicada: "2026-08-27", apelido: "LC 235/2026",
+    ementa: "Dispõe sobre regras para renúncias de receita diante do choque no mercado internacional de energia e excepcionaliza benefícios tributários (minerais críticos, fertilizantes, Copa do Mundo Feminina).",
+    url: `${CAMARA}/leicom/2026/leicomplementar-235-27-agosto-2026-799870-normaatualizada-pl.html`,
   },
 
   // ── Constituição e normas gerais ──
@@ -256,6 +280,122 @@ export const CATALOGO = [
     url: `${P}/leis/l6404consol.htm`,
   },
 
+  // ── Federal: normas acrescentadas em 03/12/2026 (Câmara, texto atualizado) ──
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-225-8-janeiro-2026-798639-publicacaooriginal-177736-pl.html",
+    tipo: "LC", numero: "225", ano: "2026", publicada: "2026-01-08", apelido: "LC 225/2026 (Código de Defesa do Contribuinte)",
+    ementa: "Institui o Código de Defesa do Contribuinte (direitos, garantias e deveres do contribuinte; devedor contumaz).",
+    url: `${CAMARA}/leicom/2026/leicomplementar-225-8-janeiro-2026-798639-publicacaooriginal-177736-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html",
+    tipo: "LEI", numero: "15270", ano: "2025", publicada: "2025-11-26", apelido: "Lei 15.270/2025 (IRPF: redução e tributação mínima de altas rendas)",
+    ementa: "Altera as Leis 9.250/1995 e 9.249/1995 para instituir a redução do IRPF nas bases mensal e anual e a tributação mínima das pessoas físicas de altas rendas, inclusive sobre lucros e dividendos.",
+    url: `${CAMARA}/lei/2025/lei-15270-26-novembro-2025-798354-publicacaooriginal-177117-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "decreto-7574-29-setembro-2011-611525-normaatualizada-pe.html",
+    tipo: "DECRETO", numero: "7574", ano: "2011", publicada: "2011-09-29", apelido: "Decreto 7.574/2011 (Regulamento do PAF)",
+    ementa: "Regulamenta o processo de determinação e de exigência de créditos tributários da União, o processo de consulta e outros processos administrativos fiscais.",
+    url: `${CAMARA}/decret/2011/decreto-7574-29-setembro-2011-611525-normaatualizada-pe.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-14689-20-setembro-2023-794729-normaatualizada-pl.html",
+    tipo: "LEI", numero: "14689", ano: "2023", publicada: "2023-09-20", apelido: "Lei 14.689/2023 (CARF: voto de qualidade)",
+    ementa: "Disciplina a proclamação de resultados no CARF em caso de empate (voto de qualidade), a autorregularização e a conformidade tributária, e altera o Decreto 70.235/1972 e a Lei 9.430/1996.",
+    url: `${CAMARA}/lei/2023/lei-14689-20-setembro-2023-794729-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-8397-6-janeiro-1992-363717-normaatualizada-pl.html",
+    tipo: "LEI", numero: "8397", ano: "1992", publicada: "1992-01-06", apelido: "Lei 8.397/1992 (Medida cautelar fiscal)",
+    ementa: "Institui medida cautelar fiscal.",
+    url: `${CAMARA}/lei/1992/lei-8397-6-janeiro-1992-363717-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-7-7-setembro-1970-365193-normaatualizada-pl.html",
+    tipo: "LC", numero: "7", ano: "1970", publicada: "1970-09-07", apelido: "LC 7/1970 (PIS)",
+    ementa: "Institui o Programa de Integração Social (PIS).",
+    url: `${CAMARA}/leicom/1970-1979/leicomplementar-7-7-setembro-1970-365193-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-70-30-dezembro-1991-354945-normaatualizada-pl.html",
+    tipo: "LC", numero: "70", ano: "1991", publicada: "1991-12-30", apelido: "LC 70/1991 (Cofins)",
+    ementa: "Institui contribuição para financiamento da Seguridade Social (Cofins).",
+    url: `${CAMARA}/leicom/1991/leicomplementar-70-30-dezembro-1991-354945-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html",
+    tipo: "MP", numero: "2158-35", ano: "2001", publicada: "2001-08-24", apelido: "MP 2.158-35/2001",
+    ementa: "Altera a legislação das contribuições para a Seguridade Social (Cofins, PIS/Pasep) e do Imposto sobre a Renda.",
+    url: `${CAMARA}/medpro/2001/medidaprovisoria-2158-35-24-agosto-2001-390566-normaatualizada-pe.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "decreto-lei-1598-26-dezembro-1977-367436-normaatualizada-pe.html",
+    tipo: "DECRETO_LEI", numero: "1598", ano: "1977", publicada: "1977-12-26", apelido: "Decreto-Lei 1.598/1977 (IRPJ)",
+    ementa: "Altera a legislação do imposto sobre a renda (lucro real, lucro da exploração, ágio e avaliação de investimentos).",
+    url: `${CAMARA}/declei/1970-1979/decreto-lei-1598-26-dezembro-1977-367436-normaatualizada-pe.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-8981-20-janeiro-1995-374786-normaatualizada-pl.html",
+    tipo: "LEI", numero: "8981", ano: "1995", publicada: "1995-01-20", apelido: "Lei 8.981/1995",
+    ementa: "Altera a legislação tributária federal (IRPJ, lucro presumido e arbitrado, operações financeiras).",
+    url: `${CAMARA}/lei/1995/lei-8981-20-janeiro-1995-374786-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-9532-10-dezembro-1997-372088-normaatualizada-pl.html",
+    tipo: "LEI", numero: "9532", ano: "1997", publicada: "1997-12-10", apelido: "Lei 9.532/1997",
+    ementa: "Altera a legislação tributária federal (JCP, incorporação com ágio, imunidade e isenção de entidades).",
+    url: `${CAMARA}/lei/1997/lei-9532-10-dezembro-1997-372088-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-10426-24-abril-2002-404256-normaatualizada-pl.html",
+    tipo: "LEI", numero: "10426", ano: "2002", publicada: "2002-04-24", apelido: "Lei 10.426/2002 (multas por atraso de declarações)",
+    ementa: "Altera a legislação tributária federal (multas por atraso ou incorreção de declarações e demonstrativos).",
+    url: `${CAMARA}/lei/2002/lei-10426-24-abril-2002-404256-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-11941-27-maio-2009-588492-normaatualizada-pl.html",
+    tipo: "LEI", numero: "11941", ano: "2009", publicada: "2009-05-27", apelido: "Lei 11.941/2009",
+    ementa: "Altera a legislação tributária federal relativa ao parcelamento ordinário de débitos tributários e institui regime tributário de transição.",
+    url: `${CAMARA}/lei/2009/lei-11941-27-maio-2009-588492-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-14754-12-dezembro-2023-795058-normaatualizada-pl.html",
+    tipo: "LEI", numero: "14754", ano: "2023", publicada: "2023-12-12", apelido: "Lei 14.754/2023 (Fundos e aplicações no exterior)",
+    ementa: "Dispõe sobre a tributação de aplicações em fundos de investimento no País e da renda de pessoas físicas residentes em aplicações financeiras, entidades controladas e trusts no exterior.",
+    url: `${CAMARA}/lei/2023/lei-14754-12-dezembro-2023-795058-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-14789-29-dezembro-2023-795198-normaatualizada-pl.html",
+    tipo: "LEI", numero: "14789", ano: "2023", publicada: "2023-12-29", apelido: "Lei 14.789/2023 (Subvenções para investimento)",
+    ementa: "Dispõe sobre o crédito fiscal decorrente de subvenção para implantação ou expansão de empreendimento econômico.",
+    url: `${CAMARA}/lei/2023/lei-14789-29-dezembro-2023-795198-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "lei-9393-19-dezembro-1996-372239-normaatualizada-pl.html",
+    tipo: "LEI", numero: "9393", ano: "1996", publicada: "1996-12-19", apelido: "Lei 9.393/1996 (ITR)",
+    ementa: "Dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR).",
+    url: `${CAMARA}/lei/1996/lei-9393-19-dezembro-1996-372239-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-190-4-janeiro-2022-792209-publicacaooriginal-164316-pl.html",
+    tipo: "LC", numero: "190", ano: "2022", publicada: "2022-01-04", apelido: "LC 190/2022 (DIFAL do ICMS)",
+    ementa: "Altera a LC 87/1996 para regulamentar a cobrança do ICMS nas operações e prestações interestaduais destinadas a consumidor final não contribuinte (DIFAL).",
+    url: `${CAMARA}/leicom/2022/leicomplementar-190-4-janeiro-2022-792209-publicacaooriginal-164316-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-192-11-marco-2022-792369-normaatualizada-pl.html",
+    tipo: "LC", numero: "192", ano: "2022", publicada: "2022-03-11", apelido: "LC 192/2022 (ICMS monofásico de combustíveis)",
+    ementa: "Define os combustíveis sobre os quais incidirá uma única vez o ICMS.",
+    url: `${CAMARA}/leicom/2022/leicomplementar-192-11-marco-2022-792369-normaatualizada-pl.html`,
+  },
+  {
+    grupo: "federal", fonte: "camara", arquivo: "leicomplementar-194-23-junho-2022-792887-normaatualizada-pl.html",
+    tipo: "LC", numero: "194", ano: "2022", publicada: "2022-06-23", apelido: "LC 194/2022 (Essencialidade: combustíveis, energia, comunicações)",
+    ementa: "Altera o CTN e a LC 87/1996 para considerar essenciais os bens e serviços relativos a combustíveis, energia elétrica, comunicações e transporte coletivo.",
+    url: `${CAMARA}/leicom/2022/leicomplementar-194-23-junho-2022-792887-normaatualizada-pl.html`,
+  },
+
   // ── Apoio ao tributarista: Código Civil, CPC e processo administrativo ──
   {
     grupo: "apoio", arquivo: "l10406compilada.htm",
@@ -324,8 +464,8 @@ export const CATALOGO = [
 ];
 
 export const GRUPOS = {
-  reforma: "EC 132/2023, LC 214/2025 e o ADCT da Reforma (arts. 124 a 138)",
-  federal: "CF (arts. 145 a 162), CTN, PAF, LEF, PIS/Cofins, IPI, IRPJ/CSLL, RIR, RIPI, LC 123, LC 87, LC 116, LC 24, LC 160, LC 105, mandado de segurança, CADIN, transação, crimes tributários, custeio previdenciário, IRPF, preços de transferência, Regulamento Aduaneiro, Lei das S.A.",
+  reforma: "EC 132/2023, LC 214/2025, ADCT da Reforma (arts. 124 a 138), LC 227/2026 (Comitê Gestor do IBS), Regulamento da CBS (Decreto 12.955/2026) e LC 235/2026",
+  federal: "CF (arts. 145 a 162), CTN, PAF, LEF, PIS/Cofins, IPI, IRPJ/CSLL, RIR, RIPI, LC 123, LC 87, LC 116, LC 24, LC 160, LC 105, mandado de segurança, CADIN, transação, crimes tributários, custeio previdenciário, IRPF, preços de transferência, Regulamento Aduaneiro, Lei das S.A., Código de Defesa do Contribuinte (LC 225/2026), Lei 15.270/2025, Regulamento do PAF, CARF (Lei 14.689), medida cautelar fiscal, LC 7, LC 70, MP 2.158-35, DL 1.598, Leis 8.981, 9.532, 10.426, 11.941, 14.754, 14.789, ITR, LC 190, LC 192 e LC 194",
   apoio: "Código Civil, CPC e Lei 9.784/1999 (processo administrativo), usados pelo tributarista como apoio",
   receita: "instruções normativas da Receita (páginas salvas do Sijut)",
   sp: "ICMS do Estado de São Paulo e ISS da capital (páginas salvas dos portais)",

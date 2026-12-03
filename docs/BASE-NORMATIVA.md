@@ -17,6 +17,8 @@ fora do escopo.
 | Módulo | Conteúdo | Situação |
 | --- | --- | --- |
 | Reforma | EC 132/2023, LC 214/2025, ADCT da Reforma (arts. 124 a 138) | no catálogo, Planalto |
+| Reforma (regulamentação) | LC 227/2026 (Comitê Gestor do IBS, processo administrativo do IBS, ITCMD), Regulamento da CBS (Decreto 12.955/2026), LC 235/2026 | no catálogo, Câmara |
+| Tributário federal (acréscimos de 03/12) | Código de Defesa do Contribuinte (LC 225/2026), Lei 15.270/2025 (IRPF e altas rendas), Regulamento do PAF (Decreto 7.574/2011), CARF (Lei 14.689/2023), medida cautelar fiscal, LC 7, LC 70, MP 2.158-35, DL 1.598, Leis 8.981, 9.532, 10.426, 11.941, 14.754, 14.789, ITR, LC 190, 192 e 194 | no catálogo, Câmara |
 | Tributário federal | CF arts. 145 a 162, CTN, PAF, LEF, PIS/Cofins, IPI, IRPJ/CSLL, RIR, RIPI, LC 123, LC 87, LC 116, LC 24, LC 160, LC 105, mandado de segurança, CADIN, transação, crimes tributários, custeio previdenciário, IRPF, preços de transferência, Regulamento Aduaneiro, Lei das S.A. | no catálogo, Planalto |
 | Apoio | Código Civil, CPC, Lei 9.784/1999 | no catálogo, Planalto |
 | Receita | INs (PIS/Cofins, IRPJ/CSLL, compensação) e soluções de consulta | catálogo; páginas salvas do Sijut |
@@ -98,3 +100,49 @@ texto existente nos cabeçalhos, sem baixar nada:
 Outra pendência vista na avaliação: na EC 132, alguns artigos inseridos na Constituição saem como
 "art. 156-A" ou "alteração, art. 195" em vez de "CF, art. ...". O gabarito aceita as duas formas
 até o leitor reconhecer o destino.
+
+## Segunda carga (03/12/2026): regulamentação da Reforma e legislação federal
+
+O Planalto recusa a conexão do ambiente de nuvem padrão ("other side closed"). A Câmara dos
+Deputados abre: a **Legislação Informatizada** (`www2.camara.leg.br/legin`) publica o "texto
+atualizado" de cada norma, com as alterações já incorporadas, a redação antiga retirada e uma nota
+de alteração ao lado de cada dispositivo. É fonte oficial e entra no catálogo com `fonte: "camara"`.
+
+Entraram 22 normas (60 no total, 10.172 dispositivos):
+
+- **Reforma**: LC 227/2026 (182 artigos próprios e 145 dispositivos que ela insere na LC 214, no
+  CTN, na LC 123, na Lei 9.430 e em outras), Regulamento da CBS (Decreto 12.955/2026, 620 artigos,
+  já com as alterações dos Decretos 13.075, 13.133 e 13.194/2026) e LC 235/2026;
+- **federal**: LC 225/2026, Lei 15.270/2025, Decreto 7.574/2011, Lei 14.689/2023, Lei 8.397/1992,
+  LC 7/1970, LC 70/1991, MP 2.158-35/2001, DL 1.598/1977, Leis 8.981/1995, 9.532/1997,
+  10.426/2002, 11.941/2009, 14.754/2023, 14.789/2023 e 9.393/1996, LC 190, 192 e 194/2022.
+
+Três vieram da publicação original, porque a Câmara não tem texto atualizado delas (não foram
+alteradas até hoje): LC 225/2026, Lei 15.270/2025 e LC 190/2022.
+
+Rodar de novo só essas: `NODE_USE_ENV_PROXY=1 npm run base-estatica -- --fonte camara`
+(ou `--normas lc-227-2026,decreto-12955-2026`).
+
+O leitor ganhou, com testes em `planalto.test.ts`:
+
+- notas da Câmara ("Parágrafo acrescido pela...", "Inciso com redação dada pelo...", "Artigo vetado
+  ... mantido pelo Congresso", "declarado inconstitucional", "retificado", "republicado"), guardadas
+  em `notas` como as do Planalto;
+- quebras de linha do código-fonte (LibreOffice) no meio da frase, como "Art.\n127.";
+- páginas em UTF-8 que declaram windows-1252: UTF-8 válido vence a declaração;
+- citação aberta antes de um título ('..." "CAPÍTULO II-A ... Art. 323-G'): os artigos seguintes
+  continuam sendo texto inserido na outra norma até o fecho ("(NR)");
+- artigo que começa na mesma linha em que a citação anterior fecha; fecho "Senado Federal, ...".
+
+**Conferência.** A LC 214 e a Lei 9.430 estão nas duas fontes; comparei artigo por artigo o texto
+da Câmara com o do Planalto já gravado. LC 214: 579 artigos em comum, 460 idênticos e 54 com 99%
+ou mais das palavras iguais; o resto difere em tipografia ("R$1.000" × "R$ 1.000") e em restos de
+link do Planalto que o leitor antigo deixava ("Produção de efeitos", "Vigência"). Lei 9.430: a Câmara
+corrige erros de digitação da página do Planalto ("pela encerramento") e já não traz incisos
+revogados que o Planalto mostra sem tachado. Nenhuma diferença de conteúdo normativo.
+
+Seguem fora: atos da Receita (o Sijut virou aplicação de página única e não tem endereço por ato),
+o Regulamento do IBS (Resolução CGIBS 6/2026, no portal do Comitê Gestor, bloqueado aqui), o
+Ato Conjunto RFB/CGIBS 1/2025, ICMS e ISS de São Paulo e a jurisprudência. Os portais da Sefaz-SP,
+da Prefeitura de SP e do CGIBS recusam o ambiente de nuvem; dá para salvar as páginas no Mac e
+rodar com `--pasta`.

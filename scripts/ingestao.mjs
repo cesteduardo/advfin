@@ -10,9 +10,9 @@
  *   - mesma redação já carregada não duplica; redação diferente vira nova versão, e a
  *     anterior continua valendo até o curador fechar a vigência dela.
  */
-import { artigoDeVigencia, artigos, dentroDaFaixa, ementaDoDocumento, recortar, textoLimpo } from "./planalto.mjs";
+import { NOTA, NOTA_CAMARA, artigoDeVigencia, artigos, dentroDaFaixa, ementaDoDocumento, juntarLinhasDoFonte, recortar, textoLimpo } from "./planalto.mjs";
 
-const NOME = { CF: "CF", EC: "EC", LC: "LC", LEI: "Lei", DECRETO: "Decreto", DECRETO_LEI: "Decreto-Lei", LEI_ESTADUAL: "Lei estadual", DECRETO_ESTADUAL: "Decreto estadual", LEI_MUNICIPAL: "Lei municipal", DECRETO_MUNICIPAL: "Decreto municipal", INSTRUCAO_NORMATIVA: "IN", SOLUCAO_CONSULTA: "Solução de Consulta" };
+const NOME = { CF: "CF", EC: "EC", LC: "LC", LEI: "Lei", DECRETO: "Decreto", DECRETO_LEI: "Decreto-Lei", MP: "MP", LEI_ESTADUAL: "Lei estadual", DECRETO_ESTADUAL: "Decreto estadual", LEI_MUNICIPAL: "Lei municipal", DECRETO_MUNICIPAL: "Decreto municipal", INSTRUCAO_NORMATIVA: "IN", SOLUCAO_CONSULTA: "Solução de Consulta" };
 
 /**
  * meta.recorte = { ate, artigos: [de, até] } lê só parte da página (a CF inteira tem 250 artigos;
@@ -20,14 +20,16 @@ const NOME = { CF: "CF", EC: "EC", LC: "LC", LEI: "Lei", DECRETO: "Decreto", DEC
  * inteira como um dispositivo só (soluções de consulta, pareceres, atos declaratórios).
  */
 export function lerNorma(html, meta = {}) {
-  const limpo = textoLimpo(html, { manterNotas: true });
+  const camara = meta.fonte === "camara";
+  const nota = camara ? NOTA_CAMARA : NOTA;
+  const limpo = textoLimpo(camara ? juntarLinhasDoFonte(html) : html, { manterNotas: true, nota });
   if (meta.modo === "documento") {
     const texto = ementaDoDocumento(limpo);
     const lista = texto ? [{ rotulo: "ementa", numero: 0, texto, notas: [], citado: false, destino: null, introducao: false }] : [];
     return { lista, vigencia: null };
   }
   const { texto, faixa } = recortar(limpo, meta.recorte);
-  const todos = artigos(texto);
+  const todos = artigos(texto, { nota });
   const prefixo = meta.recorte?.prefixo;
   const lista = todos.filter((a) => dentroDaFaixa(a, faixa)).map((a) => (prefixo ? { ...a, rotulo: `${prefixo}, ${a.rotulo}` } : a));
   return { lista, vigencia: faixa ? null : artigoDeVigencia(todos) };
@@ -43,7 +45,7 @@ function notaDe(meta, item, vigencia, versaoNova) {
       ? `Vigência provisória: publicação. Conferir a produção de efeitos no ${vigencia.rotulo} da ${norma}.`
       : `Vigência provisória: publicação. Conferir a produção de efeitos na ${norma}.`,
   );
-  if (item.notas?.length) partes.push(`Planalto: ${item.notas.join(" ")}`);
+  if (item.notas?.length) partes.push(`${meta.fonte === "camara" ? "Câmara" : "Planalto"}: ${item.notas.join(" ")}`);
   if (versaoNova) partes.push("Nova redação no Planalto: fechar a vigência da versão anterior.");
   return partes.join(" ").slice(0, 1000);
 }

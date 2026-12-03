@@ -13,6 +13,16 @@ export function decodificar(bytes, contentType = "") {
   const ascii = new TextDecoder("latin1").decode(bytes.slice(0, 2048));
   const doHtml = /<meta[^>]+charset=["']?([\w-]+)/i.exec(ascii)?.[1];
   const declarado = (doCabecalho || doHtml || "").toLowerCase();
+  // A Câmara grava em UTF-8 páginas que declaram windows-1252 ("redaÃ§Ã£o"). Texto com acento em
+  // Windows-1252 quase nunca é UTF-8 válido; então UTF-8 válido vence a declaração.
+  if (declarado && declarado !== "utf-8") {
+    try {
+      const t = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+      if (/[^\x00-\x7f]/.test(t)) return t;
+    } catch {
+      /* não é UTF-8: vale o declarado */
+    }
+  }
   if (declarado) return new TextDecoder(declarado === "iso-8859-1" ? "windows-1252" : declarado).decode(bytes);
   // Sem charset declarado (caso de muitas páginas antigas do Planalto, feitas no FrontPage):
   // UTF-8 se os bytes forem UTF-8 válido; senão Windows-1252, que é o que essas páginas usam.
@@ -36,16 +46,32 @@ const caractere = (n) => (n >= 128 && n <= 159 ? CP1252.decode(new Uint8Array([n
  * ("Brasília, 10 de janeiro de 2002; 181º da Independência..."), as assinaturas, o aviso do
  * Planalto e o índice. Corta a partir do fecho.
  */
-const FECHO = /\s(?:Bras[ií]lia|Rio de Janeiro|S[aã]o Paulo|Pal[aá]cio dos Bandeirantes),?\s+(?:em\s+)?\d{1,2}\s*[º°o]?\s+de\s+[a-zç]+\s+de\s+\d{4}[\s\S]*$|\s*Este texto n[aã]o substitui o publicado[\s\S]*$/;
+const FECHO = /\s(?:Bras[ií]lia|Rio de Janeiro|S[aã]o Paulo|Pal[aá]cio dos Bandeirantes|Senado Federal),?\s+(?:em\s+)?\d{1,2}\s*[º°o]?\s+de\s+[a-zç]+\s+de\s+\d{4}[\s\S]*$|\s*Este texto n[aã]o substitui o publicado[\s\S]*$/;
 
 /**
  * Títulos da estrutura (CAPÍTULO V, Seção I...) que ficam colados no fim do artigo anterior.
  * Só sai o que vem depois da última pontuação e começa por um desses títulos.
  */
-const TITULOS_NO_FIM = /([.;:)])\s+(?:LIVRO|PARTE|T[IÍ]TULO|TITULO|SUBT[IÍ]TULO|CAP[IÍ]TULO|CAPITULO|SE[CÇ][AÃ]O|Se[cç][aã]o|SUBSE[CÇ][AÃ]O|Subse[cç][aã]o)\s+(?:[IVXLC]+\b|[ÚU]NIC[OA]\b|GERAL\b|ESPECIAL\b|COMPLEMENTAR\b)[^.;:]*$/;
+const TITULOS_NO_FIM = /([.;:)])["”]?\s+["“]?\s*(?:LIVRO|PARTE|T[IÍ]TULO|TITULO|SUBT[IÍ]TULO|CAP[IÍ]TULO|CAPITULO|SE[CÇ][AÃ]O|Se[cç][aã]o|SUBSE[CÇ][AÃ]O|Subse[cç][aã]o)\s+(?:[IVXLC]+\b|[ÚU]NIC[OA]\b|GERAL\b|ESPECIAL\b|COMPLEMENTAR\b)[^.;:]*$/;
 
 /** Notas de alteração do Planalto: "(Redação dada pela Lei Complementar nº 227, de 2026)". */
 export const NOTA = /\(\s*(?:Reda[cç][aã]o\s+dada|Inclu[ií]d[oa]|Revogad[oa]|Vide|Regulamento|Vig[eê]ncia|Produ[cç][aã]o\s+de\s+efeitos?)[^)]*\)/gi;
+
+/**
+ * Notas da Legislação Informatizada da Câmara (www2.camara.leg.br/legin, "texto atualizado"):
+ * "(Parágrafo acrescido pela Lei nº 12.973, de 13/5/2014)", "(Inciso com redação dada pelo
+ * Decreto nº 13.075, de 2026)", "(Revogado pela ...)", "(“Caput” do artigo com redação dada ...)",
+ * "(VETADO na Lei ...)", "(Inciso retificado no DOU ...)". A Câmara já tira a redação antiga do
+ * texto; o que sobra é a nota, que vai para "notas" como as do Planalto. Admite um nível de
+ * parênteses dentro da nota ("(... em vigor em 1/1/2015 (vide art. 119))").
+ */
+export const NOTA_CAMARA = /\(\s*(?:[^()]{0,60}?\s)?(?:acrescid[oa]s?|(?:com\s+)?(?:nova\s+)?reda[cç][aã]o\s+dada|com\s+reda[cç][aã]o|revogad[oa]s?|retificad[oa]s?|republicad[oa]s?|transformad[oa]s?|renumerad[oa]s?|VETAD[OA]S?\s+n[ao]|vetad[oa]s?\s+pel[oa]|declarad[oa]s?\s+inconstitucional|suspens[oa]s?\s+pel[oa]|Vide|Valores\s+alterados|Regulamento|Vig[eê]ncia|Produ[cç][aã]o\s+de\s+efeitos?)\b[^()]*(?:\([^()]*\)[^()]*)*\)/gi;
+
+/**
+ * A Câmara gera o texto atualizado pelo LibreOffice, que quebra a linha do código-fonte no meio
+ * da frase ("Art.\n127. O CGIBS..."). A quebra não é parágrafo: vira espaço antes da leitura.
+ */
+export const juntarLinhasDoFonte = (html) => html.replace(/[\r\n]+/g, " ");
 
 /**
  * HTML do Planalto em texto corrido. Com manterNotas, as notas de alteração ficam no
@@ -91,7 +117,7 @@ export function tirarTachadoPorEstilo(html) {
   return saida + html.slice(pos);
 }
 
-export function textoLimpo(html, { manterNotas = false } = {}) {
+export function textoLimpo(html, { manterNotas = false, nota = NOTA } = {}) {
   const t = tirarTachadoPorEstilo(html)
     .replace(/<(script|style|head)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<(strike|s|del)\b[\s\S]*?<\/\1>/gi, " ") // redação revogada
@@ -102,7 +128,7 @@ export function textoLimpo(html, { manterNotas = false } = {}) {
     .replace(/&([a-zA-Z])(acute|grave|circ|tilde|cedil|uml);/g, (_, l, d) => (l + DIACRITICOS[d]).normalize("NFC"))
     .replace(/&(\w+);/g, (m, n) => ENTIDADES[n.toLowerCase()] ?? m)
   ;
-  return (manterNotas ? t : t.replace(NOTA, " "))
+  return (manterNotas ? t : t.replace(nota, " "))
     .replace(/[ \t ]+/g, " ")
     .replace(/\n\s*\n+/g, "\n")
     .trim();
@@ -135,26 +161,34 @@ export function destinoDaAlteracao(texto) {
  *
  * Cada item traz as notas de alteração do Planalto quando o texto veio com manterNotas.
  */
-export function artigos(texto) {
+export function artigos(texto, { nota = NOTA } = {}) {
   // "Art. 1º" (federal) e "Artigo 1º" (leis e decretos de São Paulo).
   // Números com ponto de milhar ("Art. 2.046" no Código Civil, "Art. 1.072" no CPC).
   // "Art. 8º -A." (com espaço antes do hífen, LC 116 e Lei 9.718) é o art. 8º-A, não o 8º.
   // Algumas páginas (LC 214, Lei 4.502) trazem "Art . 2º" no meio da linha, com espaço antes
   // do ponto: é cabeçalho de artigo (remissão escreve "art. 2º", em minúscula e sem espaço).
   texto = texto.replace(/([^\n])[ \t]+(?=Art[ \t]+\.[ \t]*\d)/g, "$1\n");
+  // Artigo que começa na mesma linha em que a citação anterior fecha ('...regulamento." Art. 3º A Lei
+  // nº 9.249...', publicação original na Câmara): fecho de aspas seguido de "Art. N" e maiúscula.
+  texto = texto.replace(/(["”](?:[ \t]*\((?:NR|AC)\))?)[ \t]+(?=Art\.[ \t]*\d+[ \t]*[º°o]?[ \t.\-–]*[A-ZÀ-Ú])/g, "$1\n");
   const re = /(?:^|\n)\s*(["“]?)\s*Art(?:igo|\s*\.)\s*(\d{1,3}(?:\.\d{3})+|\d+)\s*([º°o])?(?:[ \t]*(-[A-Z])(?![a-zà-ú]))?\s*[.\-–—]?\s+/g;
   const marcas = [...texto.matchAll(re)];
   let destino = null;
+  // Citação aberta antes de um título ('..." "CAPÍTULO II-A ... Art. 323-G'): os artigos seguintes
+  // continuam dentro das aspas, embora não comecem por elas, até o que fecha ('...." (NR)').
+  let continuacao = false;
   const lista = [];
   marcas.forEach((m, i) => {
     const ini = m.index + m[0].length;
     const fim = i + 1 < marcas.length ? marcas[i + 1].index : texto.length;
     const n = Number(m[2].replace(/\./g, ""));
-    const citado = Boolean(m[1]);
     const bruto = texto.slice(ini, fim);
-    const notas = [...bruto.matchAll(NOTA)].map((x) => x[0].replace(/\s+/g, " ").trim());
+    const citado = Boolean(m[1]) || continuacao;
+    if (citado && /["”]\s*(?:\((?:NR|AC)\))?\s*$/.test(bruto.trim())) continuacao = false;
+    if (/(?:["”]|:|\((?:NR|AC)\))\s+["“]\s*(?:LIVRO|PARTE|T[IÍ]TULO|SUBT[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|Se[cç][aã]o|SUBSE[CÇ][AÃ]O|Subse[cç][aã]o)\s[^"“”]*$/.test(bruto)) continuacao = true;
+    const notas = [...bruto.matchAll(nota)].map((x) => x[0].replace(/\s+/g, " ").trim());
     const corpo = bruto
-      .replace(NOTA, " ")
+      .replace(nota, " ")
       .replace(/\s*\n\s*/g, " ")
       .replace(/\s+/g, " ")
       .replace(/["”]\s*\(NR\)\s*$/, "")

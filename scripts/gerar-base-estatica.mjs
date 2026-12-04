@@ -12,6 +12,8 @@
  *   node scripts/gerar-base-estatica.mjs                      baixa do Planalto tudo o que tem URL
  *   node scripts/gerar-base-estatica.mjs --grupo apoio        só um grupo do catálogo
  *   node scripts/gerar-base-estatica.mjs --pasta ~/Downloads/normas   usa páginas salvas
+ *   node scripts/gerar-base-estatica.mjs --fonte camara       só as normas lidas da Câmara
+ *   node scripts/gerar-base-estatica.mjs --normas lc-227-2026,decreto-12955-2026   só essas
  *
  * Regras de fidelidade (as mesmas do banco):
  *   - o texto é o literal da página oficial, sem paráfrase: só sai o que o Planalto mostra
@@ -33,7 +35,7 @@ const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const PASTA_BASE = join(RAIZ, "public", "base");
 const LIMITE_PARTE = 300_000; // bytes de texto por arquivo
 
-const NOME = { CF: "CF", EC: "EC", LC: "LC", LEI: "Lei", DECRETO: "Decreto", DECRETO_LEI: "Decreto-Lei" };
+const NOME = { CF: "CF", EC: "EC", LC: "LC", LEI: "Lei", DECRETO: "Decreto", DECRETO_LEI: "Decreto-Lei", MP: "MP" };
 
 /** Mesma normalização de src/lib/pesquisa/verificador.ts (caixa, acentos, ordinais, travessões). */
 export function normalizar(s) {
@@ -142,11 +144,22 @@ export async function reconstruirIndice(pasta = PASTA_BASE) {
   return saida;
 }
 
+/** Nome de destino que o leitor dá ao texto inserido ("LC 214/2025", "Lei 5.172/1966", "DL 1.598/1977"). */
+const milhar = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, ".");
+const NA_BASE = new Set(
+  CATALOGO.filter((n) => ["LC", "LEI", "DECRETO_LEI"].includes(n.tipo) && (n.esfera ?? "federal") === "federal").map(
+    (n) => `${n.tipo === "LC" ? "LC" : n.tipo === "LEI" ? "Lei" : "DL"} ${milhar(n.numero)}/${n.ano}`,
+  ),
+);
+
 async function principal() {
-  const { values: a } = parseArgs({ options: { grupo: { type: "string", default: "todas" }, pasta: { type: "string" } } });
+  const { values: a } = parseArgs({ options: { grupo: { type: "string", default: "todas" }, pasta: { type: "string" }, fonte: { type: "string" }, normas: { type: "string" } } });
   const grupos = a.grupo === "todas" ? ["reforma", "federal", "apoio"] : a.grupo.split(",");
   for (const g of grupos) if (!GRUPOS[g]) throw new Error(`Grupo desconhecido: ${g}. Use: ${Object.keys(GRUPOS).join(", ")}, todas.`);
-  const normas = CATALOGO.filter((n) => grupos.includes(n.grupo) && (n.url || a.pasta));
+  const so = a.normas ? new Set(a.normas.split(",")) : null;
+  const normas = CATALOGO.filter(
+    (n) => grupos.includes(n.grupo) && (n.url || a.pasta) && (!a.fonte || (n.fonte ?? "planalto") === a.fonte) && (!so || so.has(idDaNorma(n))),
+  );
   await mkdir(PASTA_BASE, { recursive: true });
   const registro = JSON.parse(await readFile(join(PASTA_BASE, "normas.json"), "utf8").catch(() => "[]"));
   const porId = new Map(registro.map((n) => [n.id, n]));
@@ -158,7 +171,12 @@ async function principal() {
     try {
       const chave = meta.url ?? meta.pagina ?? meta.arquivo;
       if (!paginas.has(chave)) paginas.set(chave, await abrir(meta, a.pasta));
-      const { lista } = lerNorma(paginas.get(chave), meta);
+      const { lista: lida } = lerNorma(paginas.get(chave), meta);
+      // Texto atualizado da Câmara: o que a norma insere em outra que já está na base (LC 227 →
+      // LC 214, CTN, Lei 9.430...) já aparece, atualizado, na própria norma de destino. Repetido
+      // aqui, disputaria a busca com o original e levaria a citar "LC 227, LC 214 art. 517" em vez
+      // de "LC 214, art. 517". Fica só o que vai para norma fora da base.
+      const lista = meta.fonte === "camara" ? lida.filter((x) => !(x.citado && x.destino && NA_BASE.has(x.destino))) : lida;
       if (lista.length === 0) throw new Error("nenhum artigo lido: a página mudou ou não é o texto da norma");
       const { id, dispositivos, partes } = montarNorma(meta, lista);
       const antiga = porId.get(id);

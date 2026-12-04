@@ -79,7 +79,18 @@ function radicaisDaPergunta(pergunta: string): string[] {
  * entram na leitura, com peso maior no ranking. Lista de domínio, mantida pelo curador.
  */
 export const TEMAS: { padrao: RegExp; normas: string[] }[] = [
-  { padrao: /\b(ibs|cbs|imposto seletivo|split payment|cashback|cesta basica|comite gestor|cgibs|nanoempreendedor|lc 214|reforma tributaria)\b/, normas: ["lc-214-2025", "ec-132-2023", "cf-1988-adct-1988"] },
+  { padrao: /\b(ibs|cbs|imposto seletivo|split payment|cashback|cesta basica|comite gestor|cgibs|nanoempreendedor|lc 214|reforma tributaria|regimes? diferenciados?|aliquotas? de referencia|ano[- ]teste|de teste|202[6-9]|203[0-3])\b/, normas: ["lc-214-2025", "ec-132-2023", "cf-1988-adct-1988"] },
+  { padrao: /\b(comite gestor|cgibs|itcmd|causa mortis|contencioso (administrativo )?do ibs|distribuicao do produto da arrecadacao)\b/, normas: ["lc-227-2026"] },
+  { padrao: /\b(regulamento da cbs|decreto 12\.?955)\b/, normas: ["decreto-12955-2026"] },
+  { padrao: /\b(codigo de defesa do contribuinte|devedor contumaz|bom pagador)\b/, normas: ["lc-225-2026"] },
+  { padrao: /\b(altas rendas|tributacao minima|imposto minimo|lucros e dividendos|dividendos)\b/, normas: ["lei-15270-2025", "lei-9250-1995", "lei-9249-1995"] },
+  { padrao: /\b(cautelar fiscal)\b/, normas: ["lei-8397-1992"] },
+  { padrao: /\b(voto de qualidade|empate no carf)\b/, normas: ["lei-14689-2023", "decreto-70235-1972"] },
+  { padrao: /\b(itr|territorial rural)\b/, normas: ["lei-9393-1996"] },
+  { padrao: /\b(subvenc\w*)\b/, normas: ["lei-14789-2023"] },
+  { padrao: /\b(offshore|trusts?|fundos? de investimento|aplicacoes financeiras no exterior)\b/, normas: ["lei-14754-2023"] },
+  { padrao: /\b(difal|diferencial de aliquota)\b/, normas: ["lc-190-2022", "lc-87-1996"] },
+  { padrao: /\b(icms\b.*\bcombustive\w*|combustive\w*.*\bicms|icms monofasico)\b/, normas: ["lc-192-2022", "lc-194-2022"] },
   { padrao: /\b(icms|circulacao de mercadorias|lei kandir)\b/, normas: ["lc-87-1996", "lc-24-1975", "lc-160-2017"] },
   { padrao: /\b(iss|issqn|imposto sobre servicos)\b/, normas: ["lc-116-2003"] },
   { padrao: /\b(pis|pasep|cofins)\b/, normas: ["lei-10637-2002", "lei-10833-2003", "lei-9718-1998", "lei-10865-2004"] },

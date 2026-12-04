@@ -167,3 +167,42 @@ describe("vade-mécum: formatos além da EC", () => {
     }
   });
 });
+
+describe("leitura da Câmara (texto atualizado da Legislação Informatizada)", () => {
+  it("lê UTF-8 mesmo quando a página declara windows-1252", () => {
+    const bytes = new TextEncoder().encode('<meta http-equiv=Content-Type content="text/html; charset=windows-1252"><p>Art. 1º Redação dada.</p>');
+    expect(decodificar(bytes)).toContain("Art. 1º Redação");
+    const cp1252 = new Uint8Array([...new TextEncoder().encode('<meta charset="windows-1252"><p>reda'), 0xe7, 0xe3, 0x6f]);
+    expect(decodificar(cp1252)).toContain("redação");
+  });
+
+  it("junta as linhas quebradas do fonte, separa artigos e guarda as notas da Câmara à parte", async () => {
+    // @ts-expect-error módulo .mjs sem tipos
+    const { lerNorma } = await import("../../../scripts/ingestao.mjs");
+    const html = `<p>Art.\n1º Fica instituído o CGIBS.\n(Artigo com redação dada pela Lei Complementar nº 235, de 27/8/2026)</p>
+<p>§ 1º O CGIBS tem sede no Distrito Federal. (Parágrafo acrescido pela Lei nº 1, de 2/1/2026)</p>
+<p>(“Caput”do artigo com nova redação dada pela Lei nº 9.532, de 10/12/1997)</p>
+<p>Art. 2º Texto do segundo. (Artigo vetado pelo Presidente da República, mantido pelo Congresso Nacional e promulgado no DOU de 22/12/2023)</p>
+<p>Art. 3º (Revogado pelo Decreto nº 13.133, de 9/10/2026)</p>
+<p>Art. 4º Esta Lei entra em vigor na data de sua publicação.</p>
+<p>Senado Federal, 20 de janeiro de 1995. SENADOR FULANO Presidente</p>`;
+    const { lista } = lerNorma(html, { fonte: "camara" });
+    expect(lista.map((a: any) => a.rotulo)).toEqual(["art. 1º", "art. 2º", "art. 4º"]);
+    expect(lista[0].texto).toBe("Fica instituído o CGIBS. § 1º O CGIBS tem sede no Distrito Federal.");
+    expect(lista[0].notas).toHaveLength(3);
+    expect(lista[1].texto).toBe("Texto do segundo.");
+    expect(lista[2].texto).toBe("Esta Lei entra em vigor na data de sua publicação.");
+  });
+
+  it("mantém dentro da citação os artigos que vêm depois de um título aberto entre aspas", () => {
+    const texto = [
+      "Art. 2º A Lei Complementar nº 214, de 16 de janeiro de 2025, passa a vigorar com as seguintes alterações:",
+      '"Art. 323-F. Não cabe recurso." "CAPÍTULO II-A DA INTEGRAÇÃO DO CONTENCIOSO',
+      "Art. 323-G. Cabe recurso especial.",
+      'Art. 323-H. É cabível o incidente." (NR) Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.',
+    ].join("\n");
+    const lista = artigos(texto);
+    expect(lista.map((a: any) => a.rotulo)).toEqual(["art. 2º", "LC 214/2025, art. 323-F", "LC 214/2025, art. 323-G", "LC 214/2025, art. 323-H", "art. 3º"]);
+    expect(lista[1].texto).toBe("Não cabe recurso.");
+  });
+});

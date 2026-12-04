@@ -8,12 +8,12 @@ import { CASO_EXEMPLO } from "./exemplo";
 import { useDemo } from "./estado";
 
 /*
- * Roteiro de teste para quem chega pelo link: cinco passos curtos que passam pelo que o
- * AdvFin promete (fonte verificável, caso, cálculo, classificação) e terminam pedindo a
+ * Roteiro de teste para quem chega pelo link: seis passos curtos que passam pelo que o
+ * AdvFin promete (fonte verificável, caso, cálculo, prazos e a pergunta do próprio advogado) e terminam pedindo a
  * opinião. O progresso fica neste navegador; cada tela marca o próprio passo ao abrir.
  */
 
-export type IdPasso = "pesquisa" | "caso" | "calculo" | "ncm" | "opiniao";
+export type IdPasso = "pesquisa" | "caso" | "calculo" | "prazos" | "pergunta" | "opiniao";
 
 export const PERGUNTA_ROTEIRO = "Qual a alíquota da CBS e do IBS em 2026?";
 
@@ -40,11 +40,18 @@ export const PASSOS: { id: IdPasso; titulo: string; texto: string; href: string;
     icone: "calculo",
   },
   {
-    id: "ncm",
-    titulo: "Classifique um produto",
-    texto: "Busque “arroz”, “1006.30” ou “advocacia” e veja o regime e o dispositivo que o sustenta.",
-    href: "/app/classificacao/",
-    icone: "classificacao",
+    id: "prazos",
+    titulo: "Calcule um prazo",
+    texto: "Impugnação, recurso ao CARF, mandado de segurança, embargos, decadência ou prescrição: a data de vencimento com a norma ao lado.",
+    href: "/app/prazos/",
+    icone: "prazos",
+  },
+  {
+    id: "pergunta",
+    titulo: "Traga a sua pergunta",
+    texto: "Pergunte algo do seu dia a dia, com as suas palavras. Quando não encontro fonte segura na base, digo que não encontrei.",
+    href: "/app/pesquisa/",
+    icone: "pesquisa",
   },
   {
     id: "opiniao",
@@ -66,7 +73,8 @@ interface EstadoRoteiro {
 function ler(): EstadoRoteiro {
   try {
     const j = JSON.parse(localStorage.getItem(CHAVE) ?? "{}");
-    return { feitos: Array.isArray(j.feitos) ? j.feitos : [], recolhido: j.recolhido === true };
+    const validos = new Set<string>(PASSOS.map((p) => p.id));
+    return { feitos: Array.isArray(j.feitos) ? j.feitos.filter((x: unknown) => typeof x === "string" && validos.has(x)) : [], recolhido: j.recolhido === true };
   } catch {
     return { feitos: [] };
   }
@@ -147,7 +155,7 @@ export function RoteiroFaixa() {
   );
 }
 
-/** Cartão do Início com os cinco passos e, no fim, o formulário de opinião. */
+/** Cartão do Início com os seis passos e, no fim, o formulário de opinião. */
 export function RoteiroCartao() {
   const r = useRoteiro();
   // O formulário de opinião só abre no passo 5 (ou chegando por #opiniao), para não empurrar o Início para baixo.
@@ -170,8 +178,8 @@ export function RoteiroCartao() {
     <section className="mesa-cartao roteiro mesa-entra" aria-labelledby="roteiro-titulo" data-recolhido={r.recolhido ? "" : undefined}>
       <div className="roteiro-topo">
         <div>
-          <p className="mesa-rotulo">Roteiro de teste · uns 5 minutos</p>
-          <h2 id="roteiro-titulo">{todos ? "Pronto. Obrigado por testar." : feitos ? `${feitos} de ${PASSOS.length} feitos. Siga do ponto em que parou.` : "Comece por aqui: cinco passos, na ordem."}</h2>
+          <p className="mesa-rotulo">Roteiro de teste · uns 10 minutos</p>
+          <h2 id="roteiro-titulo">{todos ? "Pronto. Obrigado por testar." : feitos ? `${feitos} de ${PASSOS.length} feitos. Siga do ponto em que parou.` : "Comece por aqui: seis passos, na ordem."}</h2>
         </div>
         <button type="button" className="mesa-botao secundario roteiro-recolher" onClick={() => recolherRoteiro(!r.recolhido)} aria-expanded={!r.recolhido}>
           {r.recolhido ? "Mostrar" : "Recolher"}

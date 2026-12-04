@@ -13,6 +13,7 @@ const LINKS: { href: string; nome: string; curto: string; icone: NomeIcone }[] =
   { href: "/app", nome: "Início", curto: "Início", icone: "inicio" },
   { href: "/app/pesquisa", nome: "Pesquisa", curto: "Pesquisa", icone: "pesquisa" },
   { href: "/app/calculo", nome: "Calculadora", curto: "Cálculo", icone: "calculo" },
+  { href: "/app/prazos", nome: "Prazos", curto: "Prazos", icone: "prazos" },
   { href: "/app/classificacao", nome: "NCM/NBS", curto: "NCM/NBS", icone: "classificacao" },
 ];
 

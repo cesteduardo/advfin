@@ -10,7 +10,7 @@ import { revisarComModelo, rodarLab } from "@/lib/pesquisa/laboratorio";
 import { acharRespostaPronta, responderPronta } from "@/lib/pesquisa/respostas-prontas";
 import type { DocumentoAnexo, TurnoAnterior } from "@/lib/pesquisa/geracao";
 import { agora, alterar, chamadoDe, euDe, novoId, useDemo } from "./estado";
-import { marcarPasso } from "./roteiro";
+import { PERGUNTA_ROTEIRO, marcarPasso } from "./roteiro";
 
 const STATUS: Record<string, string> = { respondida: "Respondida", conversa: "Conversa sem fonte", bloqueada_citacao: "Bloqueada pelo verificador", sem_resultado: "Sem resposta segura", erro: "Erro" };
 
@@ -137,6 +137,9 @@ export function PesquisaDemo() {
     const pronta = modo === "extrativo" && !documentos.length ? acharRespostaPronta(pergunta) : null;
     const desfecho = (pronta && (await responderPronta(pronta, data))) || (await rodarLab({ pergunta, data, modo, chave: c.chave.trim(), modelo: c.modelo, documentos, historico })).desfecho;
     marcarPasso("pesquisa");
+    // A pergunta do próprio advogado: nem a do roteiro nem uma sugestão pronta.
+    const propria = ![PERGUNTA_ROTEIRO, ...SUGESTOES_SEM_IA].some((x) => x.trim().toLowerCase() === pergunta.trim().toLowerCase());
+    if (propria) marcarPasso("pergunta");
     {
       alterar(
         (x) => ({ ...x, consultas: [{ id: novoId(), pergunta, data, caso: caso ?? null, status: STATUS[desfecho.status] ?? desfecho.status, criadoEm: agora() }, ...x.consultas].slice(0, 200) }),

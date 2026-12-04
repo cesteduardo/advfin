@@ -890,7 +890,7 @@ body:has(.dock-sec) .mesa-principal { padding-bottom: 112px; }
 .roteiro-topo { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
 .roteiro-topo h2 { margin: 4px 0 0; font-size: clamp(19px, 1.6vw, 23px); letter-spacing: -.025em; }
 .roteiro-recolher { flex: none; min-height: 36px; padding: 6px 16px; font-size: 13.5px; }
-.roteiro-passos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.roteiro-passos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .roteiro-passo { width: 100%; border: 0; font: inherit; text-align: left; cursor: pointer; display: grid; gap: 12px; align-content: start; height: 100%; padding: 16px; border-radius: 18px; background: var(--m-fundo); box-shadow: inset 0 0 0 1px var(--anel); color: inherit; text-decoration: none; transition: transform var(--t) var(--saida), box-shadow var(--t) var(--saida), background var(--t) var(--ease); }
 .roteiro-passo:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px var(--anel-forte, var(--anel)), 0 14px 28px -20px rgb(15 39 66 / .45); }
 .roteiro-numero { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 999px; background: var(--enfase); color: var(--sobre-enfase); font-size: 13.5px; font-weight: 700; }
@@ -929,3 +929,21 @@ body:has(.dock-sec) .mesa-principal { padding-bottom: 112px; }
 .pesquisa-leitura li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; padding: 8px 12px; border: 1px solid var(--anel); border-radius: 10px; }
 .pesquisa-leitura span { color: var(--ink-2); font-size: 13px; }
 .faixa-sens { color: var(--ink-2); font-size: 12.5px; font-weight: 500; }
+.prazo-opcao { display: flex; gap: 10px; align-items: center; font-size: 14px; color: var(--ink-2); }
+.prazo-resultado { display: grid; gap: 10px; }
+.mesa-cartao.prazo-resultado > .prazo-data { margin: 0; font-size: clamp(30px, 4vw, 42px); font-weight: 700; letter-spacing: -.02em; color: var(--ink); line-height: 1.1; }
+.prazo-resultado .prazo-data small { font-size: 15px; font-weight: 500; color: var(--ink-2); letter-spacing: 0; }
+.mesa-cartao.prazo-resultado > .prazo-linha { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.5; }
+.prazo-falta { font-weight: 600; color: var(--ink); }
+.prazo-falta.perto, .prazo-falta.hoje { color: var(--ouro); }
+.prazo-falta.vencido { color: #b4372f; }
+.mesa-cartao.prazo-resultado > .prazo-aviso { margin: 0; padding: 10px 14px; border-radius: 12px; background: var(--ouro-fundo); color: var(--ink-2); font-size: 13.5px; line-height: 1.5; }
+[data-tema="escuro"] .prazo-aviso { background: rgb(217 191 134 / .1); color: var(--ink); }
+.prazo-pulados summary { cursor: pointer; font-size: 13.5px; color: var(--ink-2); }
+.prazo-pulados ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+.prazo-fontes { display: grid; gap: 8px; padding-top: 10px; border-top: 1px solid var(--anel); }
+.prazo-fontes .mesa-rotulo { margin: 0; }
+.prazo-fontes blockquote { margin: 0; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--anel); }
+.prazo-fontes cite { display: block; font-style: normal; font-weight: 600; font-size: 13px; color: var(--ink); margin-bottom: 4px; }
+.prazo-fontes blockquote p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+.prazo-notas { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }

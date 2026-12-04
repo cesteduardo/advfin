@@ -1,4 +1,3 @@
-import { MarcarPasso } from "@/components/demo/roteiro";
 import { CabecaDemo } from "@/components/demo/ComEscritorio";
 import { Classificacao } from "@/components/app/Classificacao";
 
@@ -7,11 +6,10 @@ export const metadata = { title: "Classificação NCM/NBS — demonstração Adv
 export default function ClassificacaoDemo() {
   return (
     <>
-      <MarcarPasso id="ncm" />
       <CabecaDemo
         secao="NCM/NBS"
         titulo="Classificação NCM/NBS"
-        descricao="Busque pelo código (o prefixo mais específico vence) ou pela descrição. Nada aqui é escolhido por IA."
+        descricao="Tabela de exemplo, com poucas linhas e ainda não conferida pelo curador: serve para ver o formato, não para classificar. Os anexos da LC 214 entram em seguida."
       />
       <Classificacao />
     </>

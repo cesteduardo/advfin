@@ -218,6 +218,24 @@ export async function recuperarAmpliada(pergunta: string, data: string, limite =
   return ordem.map(({ d, nota, a }, i): Trecho => ({ ...d, ref: `D${i + 1}`, aderencia: Math.round(a * 100) / 100, relevancia: nota < base ? 0 : Math.round(((nota - base) / Math.max(1e-9, topo - base)) * 100) / 100 }));
 }
 
+/**
+ * Sem IA, a resposta é o trecho do primeiro dispositivo. Ele só vai como resposta quando a
+ * busca tem confiança: a pergunta tem tema reconhecido, o dispositivo cobre ao menos 60% dos
+ * termos e o segundo colocado fica claramente atrás (abaixo de 90% da relevância do primeiro).
+ * Fora disso, a pesquisa se abstém e mostra os dispositivos como leitura sugerida.
+ * Medido no banco de avaliação (04/12/2026): precisão sem IA de 47% para 67%, abstenção
+ * correta nas perguntas fora do escopo de 36% para 86%, ao custo de cobertura (51% para 27%).
+ * Para um advogado, "não encontrei com segurança" é aceitável; o artigo errado, não.
+ */
+export const CONFIANCA_EXTRATIVA = { aderencia: 0.6, empate: 0.9 };
+export function confiancaExtrativa(pergunta: string, fontes: Trecho[]): boolean {
+  const [d1, d2] = fontes;
+  if (!d1) return false;
+  if (normasDoTema(pergunta).size === 0) return false;
+  if ((d1.aderencia ?? 0) < CONFIANCA_EXTRATIVA.aderencia) return false;
+  return (d2?.relevancia ?? 0) < CONFIANCA_EXTRATIVA.empate;
+}
+
 /** Um dispositivo pelo id da norma no índice e pelo rótulo (respostas prontas da demonstração). */
 export async function carregarDispositivo(normaId: string, rotulo: string, buscar: typeof fetch = fetch): Promise<Omit<Trecho, "ref"> | null> {
   const ix = await carregarIndice(buscar);

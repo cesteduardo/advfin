@@ -549,8 +549,8 @@ tfoot td { border-bottom: 0; font-weight: 700; }
 .titulo-fontes { margin-top: 32px; }
 
 /* ── Planos ── */
-.planos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-@media (max-width: 1060px) { .planos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.planos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .planos { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 560px) { .planos { grid-template-columns: minmax(0, 1fr); } }
 .plano { display: flex; flex-direction: column; gap: 6px; padding: 26px; border-radius: var(--r-lg); background: var(--branco); box-shadow: var(--sombra), inset 0 0 0 1px var(--anel); }
 .plano.recomendado { background: var(--grao) 0 0 / 180px, radial-gradient(360px 260px at 100% 0%, rgb(217 191 134 / .2), transparent 70%), var(--marinho); background-blend-mode: soft-light, normal, normal; color: #fff; box-shadow: var(--sombra-alta), inset 0 0 0 1px rgb(255 255 255 / .08); }
@@ -808,3 +808,6 @@ html:has(.legal[open]) { overflow: hidden; }
 .cal-dica { margin-left: auto; color: var(--muted); font-size: 11.5px; }
 
 .balao-dica { max-width: 320px; padding: 8px 12px; border-radius: 12px; background: var(--marinho); color: #fff; font-size: 13.5px; line-height: 1.4; box-shadow: 0 14px 30px -14px rgb(15 39 66 / .6); }
+.plano li.em-breve { color: var(--ink-2); }
+.selo-breve { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; border: 1px solid rgb(16 36 64 / .18); color: var(--ink-2); font-size: 11px; font-weight: 600; letter-spacing: .02em; vertical-align: 1px; white-space: nowrap; }
+.plano.recomendado li.em-breve, .plano.recomendado .selo-breve { color: rgb(255 255 255 / .72); border-color: rgb(255 255 255 / .22); }

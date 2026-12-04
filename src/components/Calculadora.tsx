@@ -139,7 +139,7 @@ export function Calculadora() {
         </div>
 
         <details>
-          <summary>Alíquotas de referência (estimativa)</summary>
+          <summary>Alíquotas de referência: CBS 11,3% (TCU, 28/10/2026), resolução do Senado pendente</summary>
           <div className="dupla">
             <div className="campo">
               <label htmlFor={`${id}-rcbs`}>CBS (%)</label>
@@ -170,6 +170,11 @@ export function Calculadora() {
               <div>
                 <dt>Carga em {resultado.ano}</dt>
                 <dd>{formatarReais(resultado.ano_.total)}</dd>
+                {resultado.faixa && (
+                  <dd className="faixa-sens" title={resultado.faixa.rotulo}>
+                    faixa de {formatarReais(resultado.faixa.min)} a {formatarReais(resultado.faixa.max)}
+                  </dd>
+                )}
               </div>
               <div>
                 <dt>Diferença</dt>

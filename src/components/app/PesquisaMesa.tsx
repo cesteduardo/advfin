@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Fragment, useEffect, useRef, useState, useTransition, type CSSProperties, type ReactNode } from "react";
-import type { DesfechoPesquisa } from "@/lib/pesquisa/tipos";
+import { MODELO_PRONTA, type DesfechoPesquisa } from "@/lib/pesquisa/tipos";
 import type { Trecho } from "@/lib/pesquisa/tipos";
 import { normalizar, normalizarComMapa } from "@/lib/pesquisa/verificador";
 import { createPortal, flushSync } from "react-dom";
@@ -38,6 +38,17 @@ const SUGESTOES = [
 ];
 
 export type Desfecho = DesfechoPesquisa | { status: "invalida"; mensagem: string };
+
+/**
+ * Aviso de uso de IA ao pé de cada resposta (Recomendações do CFOAB sobre IA generativa,
+ * 11/11/2024: comunicar o uso de IA e manter a supervisão humana). Vai junto na impressão.
+ */
+function avisoUso(tipo: "ia" | "pronta" | "literal", modelo?: string) {
+  const fim = "Não é parecer: o advogado confere as fontes e responde pelo que assina.";
+  if (tipo === "ia") return `Aviso de uso de IA: texto redigido por inteligência artificial${modelo ? ` (${modelo})` : ""} a partir dos dispositivos citados, com cada citação conferida automaticamente na base. ${fim}`;
+  if (tipo === "pronta") return `Sem uso de IA: texto escrito pela equipe do AdvFin, com cada citação conferida automaticamente na base. ${fim}`;
+  return `Sem uso de IA: trecho literal da norma, escolhido por busca automática na base. ${fim}`;
+}
 
 const dataBR = (iso: string) => iso.split("-").reverse().join("/");
 const hoje = () => new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
@@ -814,6 +825,7 @@ function TurnoChat({
   const paragrafos = d?.status === "respondida" ? d.paragrafos : [];
   const { mostrados, total } = useDigitacao(paragrafos, digitar, aoDigitar, aoTerminar);
   const terminou = mostrados >= total;
+  const preConferida = d?.status === "respondida" && d.modelo === MODELO_PRONTA;
   const provisorio = d?.status === "respondida" && d.fontes.some((f) => f.origem === "semente" || f.curadoria !== "publicado");
 
   let resta = mostrados;
@@ -963,18 +975,20 @@ function TurnoChat({
         <>
           <article className="mesa-resposta pesquisa-resposta" aria-busy={!terminou}>
             <p className="mesa-autor">
-              <Simbolo /> AdvFin · {d.redigida ? "revisão pendente" : "trechos literais, sem redação"}
+              <Simbolo /> AdvFin · {preConferida ? "resposta pré-conferida" : d.redigida ? "redigida com IA, revisão pendente" : "trecho literal, sem redação"}
             </p>
-            {provisorio && <p className="alerta aviso pesquisa-surge">Fontes ainda não conferidas pelo tributarista curador. Use como ponto de partida, não em peça.</p>}
+            {preConferida && (
+              <p className="pesquisa-pre-conferida pesquisa-surge">
+                Pergunta frequente com resposta escrita pela equipe do AdvFin, sem IA. Cada citação foi conferida no texto da base; o curador tributarista ainda não revisou.
+              </p>
+            )}
+            {provisorio && !preConferida && <p className="alerta aviso pesquisa-surge">Fontes ainda não conferidas pelo tributarista curador. Use como ponto de partida, não em peça.</p>}
             {corpo}
             {terminou && !d.redigida && dicaSemIa && (
               <p className="mesa-nota pesquisa-surge pesquisa-sem-ia">Sem IA conectada, mostro só os trechos literais das normas. Para uma resposta redigida, que conversa e responde a perguntas de seguimento, escolha uma IA em Resposta, logo abaixo do campo.</p>
             )}
             {terminou && (
-              <p className="mesa-aviso-ia pesquisa-surge">
-                Ferramenta de apoio para advogados. Não é parecer e não substitui a análise do profissional, que confere as fontes e
-                responde pelo que assina.
-              </p>
+              <p className="mesa-aviso-ia pesquisa-surge">{avisoUso(preConferida ? "pronta" : d.redigida ? "ia" : "literal", d.modelo)}</p>
             )}
             {terminou && (
               <div className="mesa-acoes pesquisa-surge">
@@ -1055,10 +1069,40 @@ function TurnoChat({
           {d.paragrafos.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
+          <p className="mesa-aviso-ia">{avisoUso("ia", d.modelo)}</p>
         </article>
       )}
 
-      {d?.status === "sem_resultado" && conectarIa && (
+      {d?.status === "sem_resultado" && d.abstencao && d.fontes.length > 0 && (
+        <article className="mesa-resposta pesquisa-resposta pesquisa-surge">
+          <p className="mesa-autor">
+            <Simbolo /> AdvFin · sem resposta segura
+          </p>
+          <p>
+            Não encontrei, na base, um dispositivo que responda a isso com segurança. Prefiro não citar a citar o artigo errado. Estes são os
+            mais próximos que a busca achou, para você ler e julgar:
+          </p>
+          <ul className="pesquisa-leitura">
+            {d.fontes.map((f) => (
+              <li key={f.ref}>
+                <strong>{f.norma}, {f.rotulo}</strong>
+                <span>vigente desde {dataBR(f.vigenciaInicio)}{f.vigenciaFim ? ` até ${dataBR(f.vigenciaFim)}` : ""}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mesa-nota">
+            {conectarIa
+              ? "Tente com os termos da norma (por exemplo, “alíquota da CBS”, “crédito de IBS”, “prazo de impugnação”) ou ligue uma IA, que lê esses dispositivos e diz se algum responde."
+              : "Tente com os termos da norma, por exemplo “alíquota da CBS”, “crédito de IBS” ou “prazo de impugnação”, ou troque a data de vigência."}
+          </p>
+          <div className="mesa-acoes">
+            <button type="button" onClick={verFontes}>Ler os dispositivos · {d.fontes.length}</button>
+            {conectarIa && <button type="button" onClick={conectarIa}>Ligar a IA</button>}
+          </div>
+        </article>
+      )}
+
+      {d?.status === "sem_resultado" && !d.abstencao && conectarIa && (
         <article className="mesa-resposta pesquisa-resposta pesquisa-surge">
           <p className="mesa-autor">
             <Simbolo /> AdvFin
@@ -1066,7 +1110,7 @@ function TurnoChat({
           <div className="pesquisa-ligar-ia" role="note">
             <strong>A IA está desligada.</strong>
             <p>
-              Sem IA, eu só procuro trechos nas normas da Reforma, e para “{t.texto.length > 60 ? `${t.texto.slice(0, 60)}…` : t.texto}” não achei nenhum. Ligada,
+              Sem IA, eu só procuro trechos nas normas tributárias da base, e para “{t.texto.length > 60 ? `${t.texto.slice(0, 60)}…` : t.texto}” não achei nenhum. Ligada,
               a IA conversa sobre qualquer assunto: um cumprimento, uma conta, uma dúvida fora do tributário.
             </p>
             <button type="button" className="mesa-botao" onClick={conectarIa}>
@@ -1076,14 +1120,14 @@ function TurnoChat({
         </article>
       )}
 
-      {d?.status === "sem_resultado" && !conectarIa && (
+      {d?.status === "sem_resultado" && !d.abstencao && !conectarIa && (
         <article className="mesa-resposta pesquisa-resposta pesquisa-surge">
           <p className="mesa-autor">
             <Simbolo /> AdvFin
           </p>
           <p>
-            Não achei, na base verificada, um dispositivo vigente em {dataBR(t.data)} sobre isso. Por enquanto ela cobre o núcleo da Reforma: EC
-            132/2023 e LC 214/2025.
+            Não achei, na base verificada, um dispositivo vigente em {dataBR(t.data)} sobre isso. Ela cobre a Constituição, a Reforma (EC 132,
+            LC 214 e LC 227), o CTN e as principais leis tributárias federais; atos da Receita, súmulas e jurisprudência ainda não entraram.
           </p>
           <p>
             {dicaSemIa

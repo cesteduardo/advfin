@@ -36,6 +36,11 @@ export interface ResultadoCalculo {
   destacadoCompensado: Centavos;
   /** total do ano − total da base. Negativo = carga menor. */
   diferenca: Centavos;
+  /**
+   * Faixa de sensibilidade do total do ano quando a carga depende da alíquota de referência
+   * da CBS e o usuário não informou a sua: total com o piso e o teto da faixa oficial.
+   */
+  faixa?: { min: Centavos; max: Centavos; rotulo: string };
   fontes: Fonte[];
 }
 
@@ -148,9 +153,18 @@ export function calcular(e: EntradaCalculo): ResultadoCalculo {
   const totalBase = soma(linhasBase);
   const totalAno = soma(linhasAno) - destacadoCompensado;
 
+  let faixa: ResultadoCalculo["faixa"];
+  if (usaReferencia && !e.referencia && regra.cbs.tipo !== "fixa") {
+    const f = REFERENCIA_ESTIMADA.faixaCbs;
+    const a = calcular({ ...e, referencia: { cbs: f.min, ibs: ref.ibs } }).ano_.total;
+    const b = calcular({ ...e, referencia: { cbs: f.max, ibs: ref.ibs } }).ano_.total;
+    faixa = { min: Math.min(a, b), max: Math.max(a, b), rotulo: f.rotulo };
+  }
+
   return {
     ano: e.ano,
     regime: e.regime,
+    faixa,
     base: { linhas: linhasBase, total: totalBase },
     ano_: { linhas: linhasAno, total: totalAno },
     destacadoCompensado,

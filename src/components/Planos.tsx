@@ -6,11 +6,19 @@ import { formatarReais } from "@/lib/tax/money";
 
 type Periodo = "mensal" | "anual";
 
-const PLANOS: { nome: string; publico: string; centavos: number | null; unidade: string; itens: string[]; recomendado?: boolean }[] = [
-  { nome: "Essencial", publico: "Advogado autônomo", centavos: 19_700, unidade: "/mês", itens: ["Pesquisa fundamentada", "Copiloto da Reforma", "Exportação para Word e PDF", "Limite mensal de consultas"] },
-  { nome: "Escritório", publico: "3 a 20 usuários", centavos: 24_900, unidade: "/usuário/mês", itens: ["Tudo do Essencial", "Base privada do escritório", "Modelos e estilo próprios", "Colaboração e papéis"], recomendado: true },
-  { nome: "Tributário Pro", publico: "Escritórios e jurídicos de empresa", centavos: 44_900, unidade: "/usuário/mês", itens: ["Tudo do Escritório", "Simulador avançado de créditos", "Análise de SPED", "Monitoramento por cliente"] },
-  { nome: "Corporativo", publico: "Grandes bancas e empresas", centavos: null, unidade: "", itens: ["SSO e API", "Auditoria dedicada", "Contrato e SLA próprios"] },
+/** Item com `breve`: ainda não existe no produto e aparece marcado "em breve" (Provimento 205/2021 da OAB: não prometer o que não há). */
+type Item = string | { t: string; breve: true };
+const breve = (t: string): Item => ({ t, breve: true });
+
+/**
+ * Na fase de validação, a landing mostra só dois planos e "fale conosco" (menos opções, respostas
+ * mais claras na entrevista). Os demais ficam aqui, com `oculto`, para voltar quando o preço for validado.
+ */
+const PLANOS: { nome: string; publico: string; centavos: number | null; unidade: string; itens: Item[]; recomendado?: boolean; oculto?: boolean }[] = [
+  { nome: "Essencial", publico: "Advogado autônomo", centavos: 19_700, unidade: "/mês", itens: ["Pesquisa fundamentada", "Copiloto da Reforma", "Impressão e PDF da resposta", breve("Minuta em Word com as citações"), "Limite mensal de consultas"] },
+  { nome: "Escritório", publico: "3 a 20 usuários", centavos: 24_900, unidade: "/usuário/mês", itens: ["Tudo do Essencial", "Casos, notas e conversas da equipe", "Colaboração e papéis", breve("Base privada do escritório"), breve("Modelos e estilo próprios")], recomendado: true },
+  { nome: "Tributário Pro", publico: "Escritórios e jurídicos de empresa", centavos: 44_900, unidade: "/usuário/mês", itens: ["Tudo do Escritório", breve("Simulador avançado de créditos"), breve("Análise de SPED"), breve("Monitoramento por cliente")], oculto: true },
+  { nome: "Equipes maiores e empresas", publico: "Bancas, jurídicos e fiscais de empresa", centavos: null, unidade: "", itens: ["Proposta conforme o tamanho da equipe", breve("SSO, API e auditoria dedicada"), breve("Contrato e SLA próprios")] },
 ];
 
 /** Anual = 10 mensalidades (dois meses de desconto), exibido como equivalente mensal. */
@@ -33,7 +41,7 @@ export function Planos() {
         />
       </div>
       <div className="planos">
-        {PLANOS.map((p) => {
+        {PLANOS.filter((p) => !p.oculto).map((p) => {
           const preco = p.centavos === null ? null : periodo === "mensal" ? p.centavos : anualPorMes(p.centavos);
           return (
             <article key={p.nome} className={`plano${p.recomendado ? " recomendado" : ""}`}>
@@ -51,9 +59,15 @@ export function Planos() {
                     : "Cobrança mensal, sem fidelidade"}
               </p>
               <ul>
-                {p.itens.map((i) => (
-                  <li key={i}>{i}</li>
-                ))}
+                {p.itens.map((i) =>
+                  typeof i === "string" ? (
+                    <li key={i}>{i}</li>
+                  ) : (
+                    <li key={i.t} className="em-breve">
+                      {i.t} <span className="selo-breve">em breve</span>
+                    </li>
+                  ),
+                )}
               </ul>
               <a className={`botao${p.recomendado ? " ouro" : " secundario"}`} href="#lista">
                 {p.centavos === null ? "Falar conosco" : "Entrar no beta"}

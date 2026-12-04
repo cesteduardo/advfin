@@ -12,7 +12,7 @@
  * contra os arquivos da base.
  */
 import { carregarDispositivo } from "./base-ampliada";
-import type { DesfechoPesquisa, RespostaModelo, Trecho } from "./tipos";
+import { MODELO_PRONTA, type DesfechoPesquisa, type RespostaModelo, type Trecho } from "./tipos";
 import { verificarCitacoes } from "./verificador";
 
 export interface FontePronta {
@@ -576,6 +576,11 @@ export function normalizarPergunta(s: string) {
     .trim();
 }
 
+const SISTEMA_ATUAL = /\b(icms|iss|issqn|pis|cofins|ipi|irpj|irpf|csll|imposto de renda|substituicao tributaria|difal|itcmd|ipva|iptu|itbi)\b/;
+const REFORMA = /\b(ibs|cbs|reforma|iva|seletivo|split|cashback|lc 214|2027|2028|2029|2030|2031|2032|2033)\b/;
+/** Respostas que só tratam do IBS, da CBS e do Imposto Seletivo. */
+const SO_REFORMA = new Set(["incidencia", "contribuinte", "base-de-calculo", "creditos", "split-payment", "cashback", "cesta-basica", "reducao-60", "saude", "educacao", "profissionais-liberais", "simples-nacional", "exportacao", "destino-aliquota", "aliquota-referencia", "imposto-seletivo", "combustiveis", "produtor-rural", "imoveis"]);
+
 /**
  * A resposta pronta da pergunta, se houver. Vence a que casa com mais padrões; no empate,
  * a que vem antes na lista (as mais específicas estão primeiro em cada tema).
@@ -583,7 +588,11 @@ export function normalizarPergunta(s: string) {
 export function acharRespostaPronta(pergunta: string): RespostaPronta | null {
   const q = normalizarPergunta(pergunta);
   let melhor: RespostaPronta | null = null;
+  // Pergunta sobre tributo do sistema atual, sem falar da Reforma, não recebe resposta de IBS/CBS:
+  // "substituição tributária do ICMS para bebidas" não é pergunta sobre o Imposto Seletivo.
+  const sobreSistemaAtual = SISTEMA_ATUAL.test(q) && !REFORMA.test(q);
   for (const r of RESPOSTAS_PRONTAS) {
+    if (sobreSistemaAtual && SO_REFORMA.has(r.id)) continue;
     if (!r.casa.every((re) => re.test(q))) continue;
     if (!melhor || r.casa.length > melhor.casa.length) melhor = r;
   }
@@ -609,5 +618,5 @@ export async function responderPronta(r: RespostaPronta, data: string, buscar: t
     console.warn(`[respostas-prontas] ${r.id} bloqueada:`, v.motivos);
     return null;
   }
-  return { status: "respondida", id: `pronta-${r.id}-${Date.now()}`, paragrafos: r.paragrafos, citacoes: v.citacoes, fontes, redigida: true, modelo: "resposta curada" };
+  return { status: "respondida", id: `pronta-${r.id}-${Date.now()}`, paragrafos: r.paragrafos, citacoes: v.citacoes, fontes, redigida: true, modelo: MODELO_PRONTA };
 }

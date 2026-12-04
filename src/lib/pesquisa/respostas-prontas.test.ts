@@ -56,4 +56,11 @@ describe("respostas prontas", () => {
     expect(acharRespostaPronta("bom dia")).toBeNull();
     expect(acharRespostaPronta("qual a capital da França?")).toBeNull();
   });
+
+  it("pergunta do sistema atual não cai em resposta da Reforma", () => {
+    expect(acharRespostaPronta("Como funciona a substituição tributária do ICMS para bebidas?")).toBeNull();
+    expect(acharRespostaPronta("ICMS sobre medicamentos tem isenção?")).toBeNull();
+    expect(acharRespostaPronta("Bebidas alcoólicas pagam Imposto Seletivo?")?.id).toBe("imposto-seletivo");
+    expect(acharRespostaPronta("Medicamentos têm redução no IBS?")?.id).toBe("saude");
+  });
 });

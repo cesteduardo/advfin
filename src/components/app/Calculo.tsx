@@ -86,7 +86,12 @@ function Fontes({ fontes }: { fontes: Fonte[] }) {
 function Referencia({ c, id }: { c: ReturnType<typeof useEntradas>["campos"]; id: string }) {
   return (
     <details className="campo">
-      <summary className="nota-pequena" style={{ cursor: "pointer" }}>Alíquotas de referência (estimativa editável)</summary>
+      <summary className="nota-pequena" style={{ cursor: "pointer" }}>Alíquotas de referência: CBS 11,3% (TCU, 28/10/2026), editável</summary>
+      <p className="nota-pequena">
+        A CBS de referência de 11,3% foi calculada pelo TCU e enviada ao Senado em 28/10/2026; a resolução do Senado tem prazo até 15/12/2026.
+        Em 2027 e 2028 a CBS cobrada fica 0,1 ponto abaixo, cerca de 11,2%. O IBS de 17,7% é estimativa anterior da Fazenda e só pesa a partir de 2029.
+        Valores de 04/12/2026; troque se preferir outro cenário.
+      </p>
       <div className="duas-col">
         <Campo id={`${id}-rcbs`} rotulo="CBS" sufixo="%" valor={c.refCbs} muda={c.setRefCbs} />
         <Campo id={`${id}-ribs`} rotulo="IBS" sufixo="%" valor={c.refIbs} muda={c.setRefIbs} />
@@ -113,6 +118,11 @@ function GraficoTransicao({ tempo, foco, muda }: { tempo: ReturnType<typeof linh
         <p className="duo-dif">
           <span className={r0.diferenca < 0 ? "menos" : "mais"}>{formatarReais(r0.diferenca)}</span> em relação a hoje ({formatarReais(r0.base.total)})
         </p>
+        {r0.faixa && (
+          <p className="duo-dif faixa-sens">
+            Faixa de {formatarReais(r0.faixa.min)} a {formatarReais(r0.faixa.max)} com a CBS entre 11,03% e 11,42% (cenários da IFI do Senado)
+          </p>
+        )}
       </div>
       <div className="duo-grafico">
         <div className="duo-area">
@@ -299,6 +309,7 @@ export function Calculo({ trilha }: { trilha: string }) {
                     <span className={`aliq ${r.diferenca < 0 ? "menor" : ""}`}>
                       {r.diferenca > 0 ? "+" : ""}{formatarReais(r.diferenca)} frente à carga de hoje
                     </span>
+                    {r.faixa && <span className="aliq faixa-sens">faixa {formatarReais(r.faixa.min)} a {formatarReais(r.faixa.max)}</span>}
                   </article>
                 );
               })}

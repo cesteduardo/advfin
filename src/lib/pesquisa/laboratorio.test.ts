@@ -21,9 +21,18 @@ describe("base embutida do laboratório", () => {
 
 describe("laboratório no navegador", () => {
   it("o modo sem IA passa pelo verificador", async () => {
-    const { desfecho, diagnostico } = await rodarLab({ pergunta: "Quando o ICMS e o ISS deixam de existir?", data: "2026-11-26", modo: "extrativo" });
+    const { desfecho, diagnostico } = await rodarLab({ pergunta: "Qual a alíquota da CBS em 2026?", data: "2026-11-26", modo: "extrativo" });
     expect(desfecho.status).toBe("respondida");
     expect(diagnostico.ms.total).toBeGreaterThanOrEqual(0);
+  });
+
+  it("sem IA e sem confiança, a pesquisa se abstém e sugere a leitura", async () => {
+    const { desfecho } = await rodarLab({ pergunta: "Quando o ICMS e o ISS deixam de existir?", data: "2026-11-26", modo: "extrativo" });
+    expect(desfecho.status).toBe("sem_resultado");
+    if (desfecho.status === "sem_resultado") {
+      expect(desfecho.abstencao).toBe(true);
+      expect(desfecho.fontes.length).toBeGreaterThan(0);
+    }
   });
 
   it("a citação inventada é bloqueada", async () => {

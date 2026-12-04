@@ -168,3 +168,21 @@ describe("motor IBS/CBS — rastreabilidade e validação", () => {
     expect(t.map((r) => r.ano)).toEqual([2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033]);
   });
 });
+
+describe("referência oficial da CBS e faixa de sensibilidade", () => {
+  const sem = { valor: 10_000_000, regime: "padrao" as const, atual: servico };
+  it("sem referência informada, usa a CBS de 11,3% (TCU) e mostra a faixa da IFI", () => {
+    const r = calcular({ ...sem, ano: 2027 });
+    const cbs = r.ano_.linhas.find((l) => l.tributo === "CBS")!;
+    expect(cbs.aliquota).toBe(112_000); // 11,3% − 0,1 p.p. (ADCT, art. 127)
+    expect(r.faixa).toBeDefined();
+    expect(r.faixa!.min).toBeLessThan(r.ano_.total);
+    expect(r.faixa!.max).toBeGreaterThan(r.ano_.total);
+  });
+  it("em 2026, com alíquotas fixas, não há faixa", () => {
+    expect(calcular({ ...sem, ano: 2026 }).faixa).toBeUndefined();
+  });
+  it("com referência informada pelo usuário, não há faixa", () => {
+    expect(calcular({ ...sem, ano: 2027, referencia: ref }).faixa).toBeUndefined();
+  });
+});

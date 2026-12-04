@@ -1,3 +1,6 @@
+/** Valor de `modelo` nas respostas prontas (escritas pela equipe, sem IA). */
+export const MODELO_PRONTA = "resposta curada";
+
 /** Um dispositivo recuperado da base normativa, como o modelo e a interface o recebem. */
 export interface Trecho {
   /** Identificador curto usado na conversa com o modelo: D1, D2… */
@@ -47,7 +50,11 @@ export type DesfechoPesquisa =
       modelo: string;
     }
   | { status: "bloqueada_citacao"; id: string; motivos: string[]; fontes: Trecho[]; modelo: string }
-  | { status: "sem_resultado"; id: string; fontes: [] }
+  /**
+   * Nada seguro para citar. Com `abstencao`, a busca achou dispositivos, mas sem confiança
+   * bastante para apresentá-los como resposta: vão como leitura sugerida, nunca como citação.
+   */
+  | { status: "sem_resultado"; id: string; fontes: Trecho[]; abstencao?: boolean }
   /** Conversa livre do modelo, sem dispositivo da base por trás: nunca leva marca de fonte. */
   | { status: "conversa"; id: string; paragrafos: string[]; fontes: Trecho[]; modelo: string }
   | { status: "erro"; id: string; mensagem: string; fontes: Trecho[] };

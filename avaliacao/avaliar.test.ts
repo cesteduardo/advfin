@@ -18,7 +18,7 @@ import { Pool } from "pg";
 import { expect, it } from "vitest";
 import { ProvedorExtrativo, provedor } from "@/lib/llm/provedores";
 import { motivoDoErro, pontuar, resumir, type Entrega, type NotaPergunta, type PerguntaAvaliacao } from "@/lib/pesquisa/avaliacao";
-import { carregarIndice, escolherPartes, recuperarAmpliada } from "@/lib/pesquisa/base-ampliada";
+import { carregarIndice, confiancaExtrativa, escolherPartes, recuperarAmpliada } from "@/lib/pesquisa/base-ampliada";
 import { recuperarLocal } from "@/lib/pesquisa/base-local";
 import { responder } from "@/lib/pesquisa/responder";
 import { expandirPergunta, selecionarFontes } from "@/lib/pesquisa/termos";
@@ -82,7 +82,8 @@ it(`avaliação: ${perguntas.length} perguntas, base ${BASE}, ${LLM}`, async () 
     try {
       const fontes = await recuperar(p);
       if (p.esperado === "responder" && fontes.some((t) => !motivoDoErro(p, { ref: t.ref, trecho: "", dispositivo: t }))) comFonteCerta++;
-      if (fontes.length === 0) entrega = { status: "sem_resultado" };
+      // Sem IA, a demonstração se abstém quando não tem confiança (confiancaExtrativa): mede-se o mesmo.
+      if (fontes.length === 0 || (LLM === "extrativo" && BASE === "ampliada" && !confiancaExtrativa(p.pergunta, fontes))) entrega = { status: "sem_resultado" };
       else {
         const { resultado, bastidores } = await responder(llm, p.pergunta, p.data, fontes);
         custo += bastidores.tokens.custo ?? 0;

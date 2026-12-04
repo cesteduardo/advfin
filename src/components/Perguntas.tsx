@@ -17,7 +17,7 @@ const PERGUNTAS = [
   },
   {
     p: "De onde vêm as fontes citadas?",
-    r: "De uma base normativa versionada: Constituição, EC 132/2023, LC 214/2025 e os atos que as regulamentam, cada dispositivo com a data em que começou e a data em que deixou de valer. Citação que não existe na base bloqueia a resposta, em vez de passar adiante.",
+    r: "De uma base normativa versionada, lida do texto oficial: Constituição, EC 132/2023, LC 214/2025, LC 227/2026, o Regulamento da CBS, o CTN e as principais leis tributárias federais, cada norma com a data em que começou a valer. Atos da Receita, súmulas do CARF e jurisprudência entram em seguida. Citação que não existe na base bloqueia a resposta, em vez de passar adiante; quando não acha fonte segura, o AdvFin diz que não achou.",
     curta: "De uma base normativa versionada por vigência. Citação fora da base bloqueia a resposta.",
   },
   {
@@ -47,7 +47,7 @@ const PERGUNTAS = [
   },
   {
     p: "Posso cancelar quando quiser?",
-    r: "Sim. O plano mensal não tem fidelidade. Antes de sair, você pode exportar seus casos em Word ou PDF.",
+    r: "Sim. O plano mensal não tem fidelidade. Antes de sair, você pode imprimir ou salvar em PDF as respostas dos seus casos; a exportação em Word chega em breve.",
     curta: "Sim. O plano mensal não tem fidelidade.",
   },
 ];

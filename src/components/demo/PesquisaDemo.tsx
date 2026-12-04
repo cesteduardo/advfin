@@ -12,7 +12,7 @@ import type { DocumentoAnexo, TurnoAnterior } from "@/lib/pesquisa/geracao";
 import { agora, alterar, chamadoDe, euDe, novoId, useDemo } from "./estado";
 import { marcarPasso } from "./roteiro";
 
-const STATUS: Record<string, string> = { respondida: "Respondida", conversa: "Conversa sem fonte", bloqueada_citacao: "Bloqueada pelo verificador", sem_resultado: "Sem dispositivos", erro: "Erro" };
+const STATUS: Record<string, string> = { respondida: "Respondida", conversa: "Conversa sem fonte", bloqueada_citacao: "Bloqueada pelo verificador", sem_resultado: "Sem resposta segura", erro: "Erro" };
 
 type Modo = "extrativo" | "anthropic" | "groq" | "openrouter";
 const MODOS: { id: Modo; nome: string }[] = [
@@ -177,8 +177,9 @@ export function PesquisaDemo() {
             <div className="demo-ia-desligada" role="note">
               <span aria-hidden="true" />
               <p>
-                <strong>Versão de teste.</strong> As perguntas frequentes da Reforma e do contencioso têm resposta redigida, com cada citação conferida na
-                base; as demais trazem o trecho literal da norma. A IA que redige qualquer resposta entra no beta.
+                <strong>Versão de teste, sem IA.</strong> As perguntas frequentes da Reforma e do contencioso têm resposta pré-conferida, escrita pela
+                equipe e com cada citação conferida na base. Nas demais, mostro o trecho literal da norma só quando a busca tem confiança; quando
+                não tem, digo que não encontrei e indico o que ler. A IA que redige qualquer resposta entra no beta.
               </p>
               <button type="button" className="mesa-botao secundario" onClick={ligarIa}>
                 Tenho uma chave de IA

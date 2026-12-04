@@ -7,7 +7,7 @@
  * Uso exclusivo para teste: chave no navegador é aceitável só para quem é dono dela.
  */
 import Anthropic from "@anthropic-ai/sdk";
-import { recuperarAmpliada } from "./base-ampliada";
+import { confiancaExtrativa, recuperarAmpliada } from "./base-ampliada";
 import { SISTEMA_CONVERSA, SISTEMA_PESQUISA, lerResposta, montarMensagem, respostaExtrativa, type DocumentoAnexo, type TurnoAnterior } from "./geracao";
 import type { DesfechoPesquisa, Diagnostico, RespostaModelo, Trecho } from "./tipos";
 import { verificarCitacoes } from "./verificador";
@@ -218,6 +218,10 @@ export async function rodarLab(p: PedidoLab): Promise<{ desfecho: DesfechoPesqui
   if (fontes.length === 0) {
     if (usaModelo(p.modo) && p.chave) return fim(await conversar(p, diag, id, []));
     return fim({ status: "sem_resultado", id, fontes: [] });
+  }
+  // Sem IA, só responde com confiança; senão se abstém e sugere a leitura dos dispositivos.
+  if (p.modo === "extrativo" && !confiancaExtrativa(anterior && fontes.length && seguimento ? `${p.pergunta} ${anterior}` : p.pergunta, fontes)) {
+    return fim({ status: "sem_resultado", id, fontes: fontes.slice(0, 3).map((f, i) => ({ ...f, ref: `D${i + 1}` })), abstencao: true });
   }
 
   let resposta: RespostaModelo | null;
